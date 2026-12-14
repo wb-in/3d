@@ -1,8 +1,34 @@
 {
   "schemaVersion": 1,
-  "updatedAtIso": "2026-12-14T21:39:49Z",
+  "updatedAtIso": "2026-12-14T21:43:12Z",
   "reassembleScript": "assets/reassemble.py",
   "packs": [
+    {
+      "packName": "Universal_Animation_Library_Standard",
+      "manifestPath": "assets/Universal_Animation_Library_Standard/manifest.json",
+      "readmePath": "assets/Universal_Animation_Library_Standard/README_AI.md",
+      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/3408034/17958403?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=3edfcce40115d057d0b5606758e7e9ee%2F20261214%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261214T214258Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=085c09ef3673ef71f0482c1f8ea79854d5ac8ceaba9f1527fa5d3f1236f91be5",
+      "updatedAtIso": "2026-12-14T21:43:11Z",
+      "totalOriginalFiles": 9,
+      "totalOriginalBytes": 63648179,
+      "totalChunkFiles": 93,
+      "categories": [
+        "data",
+        "model_3d",
+        "sprite"
+      ],
+      "samplePaths": [
+        "Universal Animation Library[Standard]/Godot_Setup.png",
+        "Universal Animation Library[Standard]/License.txt",
+        "Universal Animation Library[Standard]/README.txt",
+        "Universal Animation Library[Standard]/Unity/UAL1_Standard.fbx",
+        "Universal Animation Library[Standard]/Unity/UAL1_Standard_RM.fbx",
+        "Universal Animation Library[Standard]/Unity_Setup.png",
+        "Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard.glb",
+        "Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard_RM.glb",
+        "Universal Animation Library[Standard]/Unreal_Setup.png"
+      ]
+    },
     {
       "packName": "Ultimate_Modular_Women_Pack-glb",
       "manifestPath": "assets/Ultimate_Modular_Women_Pack-glb/manifest.json",
