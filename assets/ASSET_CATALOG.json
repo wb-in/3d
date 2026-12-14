@@ -1,8 +1,33 @@
 {
   "schemaVersion": 1,
-  "updatedAtIso": "2026-12-14T21:34:54Z",
+  "updatedAtIso": "2026-12-14T21:39:49Z",
   "reassembleScript": "assets/reassemble.py",
   "packs": [
+    {
+      "packName": "Ultimate_Modular_Women_Pack-glb",
+      "manifestPath": "assets/Ultimate_Modular_Women_Pack-glb/manifest.json",
+      "readmePath": "assets/Ultimate_Modular_Women_Pack-glb/README_AI.md",
+      "sourceUrl": "https://static.poly.pizza/list/aCBDXDdTNN-glb--54521596.zip",
+      "updatedAtIso": "2026-12-14T21:39:48Z",
+      "totalOriginalFiles": 10,
+      "totalOriginalBytes": 15694268,
+      "totalChunkFiles": 30,
+      "categories": [
+        "model_3d"
+      ],
+      "samplePaths": [
+        "Adventurer.glb",
+        "Animated Woman-nIItLV9nxS.glb",
+        "Animated Woman.glb",
+        "Medieval.glb",
+        "Punk.glb",
+        "Sci Fi Character.glb",
+        "Soldier.glb",
+        "Suit.glb",
+        "Witch.glb",
+        "Worker.glb"
+      ]
+    },
     {
       "packName": "kenney_animated-characters-protagonists",
       "manifestPath": "assets/kenney_animated-characters-protagonists/manifest.json",

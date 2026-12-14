@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "packName": "Ultimate_Modular_Women_Pack-glb",
+  "sourceUrl": "https://static.poly.pizza/list/aCBDXDdTNN-glb--54521596.zip",
+  "createdAtIso": "2026-12-14T21:39:48Z",
+  "chunkMaxBytes": 972800,
+  "encoding": "base64-concat",
+  "totalOriginalFiles": 10,
+  "totalOriginalBytes": 15694268,
+  "totalChunkFiles": 30,
+  "files": [
+    {
+      "originalPath": "Adventurer.glb",
+      "fileName": "Adventurer.glb",
+      "byteSize": 1585676,
+      "sha256": "38e4e6429d8af5849bb23e9585266f8c17dfe3e987bda89dec58f606aaedcf31",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 3,
+      "chunkPaths": [
+        "chunks/Adventurer.glb.part0001.txt",
+        "chunks/Adventurer.glb.part0002.txt",
+        "chunks/Adventurer.glb.part0003.txt"
+      ]
+    },
+    {
+      "originalPath": "Animated Woman-nIItLV9nxS.glb",
+      "fileName": "Animated Woman-nIItLV9nxS.glb",
+      "byteSize": 1491780,
+      "sha256": "a6522fe53d15de21130a957d1bf2b8a9a58d4e4e9a12af646645b667a9bb2d17",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 3,
+      "chunkPaths": [
+        "chunks/Animated Woman-nIItLV9nxS.glb.part0001.txt",
+        "chunks/Animated Woman-nIItLV9nxS.glb.part0002.txt",
+        "chunks/Animated Woman-nIItLV9nxS.glb.part0003.txt"
+      ]
+    },
+    {
+      "originalPath": "Animated Woman.glb",
+      "fileName": "Animated Woman.glb",
+      "byteSize": 1530616,
+      "sha256": "a2212729826b718e59e698211ed3951c22459b48733b1ee6a24fac0abf74dca8",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 3,
+      "chunkPaths": [
+        "chunks/Animated Woman.glb.part0001.txt",
+        "chunks/Animated Woman.glb.part0002.txt",
+        "chunks/Animated Woman.glb.part0003.txt"
+      ]
+    },
+    {
+      "originalPath": "Medieval.glb",
+      "fileName": "Medieval.glb",
+      "byteSize": 1598564,
+      "sha256": "703d20f529f7bc46763c4abc59db7df636d1a018e74e348c53341b4a1083608b",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 3,
+      "chunkPaths": [
+        "chunks/Medieval.glb.part0001.txt",
+        "chunks/Medieval.glb.part0002.txt",
+        "chunks/Medieval.glb.part0003.txt"
+      ]
+    },
+    {
+      "originalPath": "Punk.glb",
+      "fileName": "Punk.glb",
+      "byteSize": 1474996,
+      "sha256": "77cbb6838bf207fc948848ddb389ea43d4bb30c52ec62c5a2fc84bbf35c88c52",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 3,
+      "chunkPaths": [
+        "chunks/Punk.glb.part0001.txt",
+        "chunks/Punk.glb.part0002.txt",
+        "chunks/Punk.glb.part0003.txt"
+      ]
+    },
+    {
+      "originalPath": "Sci Fi Character.glb",
+      "fileName": "Sci Fi Character.glb",
+      "byteSize": 1681600,
+      "sha256": "6f8680e5c9afe2c23a30ca093a97601e2a08715f7fe13ab1bb94600031687092",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 3,
+      "chunkPaths": [
+        "chunks/Sci Fi Character.glb.part0001.txt",
+        "chunks/Sci Fi Character.glb.part0002.txt",
+        "chunks/Sci Fi Character.glb.part0003.txt"
+      ]
+    },
+    {
+      "originalPath": "Soldier.glb",
+      "fileName": "Soldier.glb",
+      "byteSize": 1703996,
+      "sha256": "8df8a98f513dd2236789992f575dbab9552a724e6dd9ce9d2e061690eccfa439",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 3,
+      "chunkPaths": [
+        "chunks/Soldier.glb.part0001.txt",
+        "chunks/Soldier.glb.part0002.txt",
+        "chunks/Soldier.glb.part0003.txt"
+      ]
+    },
+    {
+      "originalPath": "Suit.glb",
+      "fileName": "Suit.glb",
+      "byteSize": 1537776,
+      "sha256": "12aece21fecd08fb079d2fa390faa40c705e26ea8f779b5005b8bf6cbe501837",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 3,
+      "chunkPaths": [
+        "chunks/Suit.glb.part0001.txt",
+        "chunks/Suit.glb.part0002.txt",
+        "chunks/Suit.glb.part0003.txt"
+      ]
+    },
+    {
+      "originalPath": "Witch.glb",
+      "fileName": "Witch.glb",
+      "byteSize": 1589544,
+      "sha256": "173aba7ebb1cda1252d2e96e1310dd90248746a9cc167936be2d5f289527be39",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 3,
+      "chunkPaths": [
+        "chunks/Witch.glb.part0001.txt",
+        "chunks/Witch.glb.part0002.txt",
+        "chunks/Witch.glb.part0003.txt"
+      ]
+    },
+    {
+      "originalPath": "Worker.glb",
+      "fileName": "Worker.glb",
+      "byteSize": 1499720,
+      "sha256": "078e459440ae30ce6aa186f5fc1a5db075f308387c34eec4ada8c8f538ae2646",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 3,
+      "chunkPaths": [
+        "chunks/Worker.glb.part0001.txt",
+        "chunks/Worker.glb.part0002.txt",
+        "chunks/Worker.glb.part0003.txt"
+      ]
+    }
+  ]
+}
