@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "updatedAtIso": "2026-12-14T21:34:54Z",
+  "reassembleScript": "assets/reassemble.py",
+  "packs": [
+    {
+      "packName": "kenney_animated-characters-protagonists",
+      "manifestPath": "assets/kenney_animated-characters-protagonists/manifest.json",
+      "readmePath": "assets/kenney_animated-characters-protagonists/README_AI.md",
+      "sourceUrl": "https://kenney.nl/download/6173736574732f616e696d617465642d636861726163746572732d70726f7461676f6e69737473/bb0ba9384f452c643ff5070c9bafc9edb2a5ce44567c9a2df7cd86470563d9c6?expires=1797284350",
+      "updatedAtIso": "2026-12-14T21:34:54Z",
+      "totalOriginalFiles": 43,
+      "totalOriginalBytes": 9097336,
+      "totalChunkFiles": 43,
+      "categories": [
+        "data",
+        "model_3d",
+        "other",
+        "sprite"
+      ],
+      "samplePaths": [
+        "Animations/FBX format/attack.fbx",
+        "Animations/FBX format/crouch.fbx",
+        "Animations/FBX format/death.fbx",
+        "Animations/FBX format/idle.fbx",
+        "Animations/FBX format/jump.fbx",
+        "Animations/FBX format/kick.fbx",
+        "Animations/FBX format/punch.fbx",
+        "Animations/FBX format/run.fbx",
+        "Animations/FBX format/shoot.fbx",
+        "Animations/FBX format/walk.fbx",
+        "Animations/GLB format/attack.glb",
+        "Animations/GLB format/crouch.glb"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,529 @@
+{
+  "schemaVersion": 1,
+  "packName": "kenney_animated-characters-protagonists",
+  "sourceUrl": "https://kenney.nl/download/6173736574732f616e696d617465642d636861726163746572732d70726f7461676f6e69737473/bb0ba9384f452c643ff5070c9bafc9edb2a5ce44567c9a2df7cd86470563d9c6?expires=1797284350",
+  "createdAtIso": "2026-12-14T21:34:54Z",
+  "chunkMaxBytes": 972800,
+  "encoding": "base64-concat",
+  "totalOriginalFiles": 43,
+  "totalOriginalBytes": 9097336,
+  "totalChunkFiles": 43,
+  "files": [
+    {
+      "originalPath": "Animations/FBX format/attack.fbx",
+      "fileName": "attack.fbx",
+      "byteSize": 631116,
+      "sha256": "6eac7a8194dd01647efbd940faa92bbb1c3ec5bc32cb8f6a9bc03d2c122f13fd",
+      "mimeType": "application/octet-stream",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Animations/FBX format/attack.fbx.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Animations/FBX format/crouch.fbx",
+      "fileName": "crouch.fbx",
+      "byteSize": 552876,
+      "sha256": "a8fd86d091e20fde9411248eea913738618dd608ec604c57b9e7a605d9571dd3",
+      "mimeType": "application/octet-stream",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Animations/FBX format/crouch.fbx.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Animations/FBX format/death.fbx",
+      "fileName": "death.fbx",
+      "byteSize": 597164,
+      "sha256": "08d72eb26918772a3ae0feb0388aa330a98fc895349299d8c4c6874268ee01bc",
+      "mimeType": "application/octet-stream",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Animations/FBX format/death.fbx.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Animations/FBX format/idle.fbx",
+      "fileName": "idle.fbx",
+      "byteSize": 608188,
+      "sha256": "c8a24e0294376ee5a195c56752a13310e1c0b5f8588a4db50e094120e3e4cc74",
+      "mimeType": "application/octet-stream",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Animations/FBX format/idle.fbx.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Animations/FBX format/jump.fbx",
+      "fileName": "jump.fbx",
+      "byteSize": 562796,
+      "sha256": "b88429077a7a1af5d3f55f43cfd8ce0f7441b4f6f7bb15a8070d7ed15d275f74",
+      "mimeType": "application/octet-stream",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Animations/FBX format/jump.fbx.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Animations/FBX format/kick.fbx",
+      "fileName": "kick.fbx",
+      "byteSize": 605852,
+      "sha256": "0b77f8b11ff84e58fa621b0697d6226bfdc2c826870de1f33d301fde11038943",
+      "mimeType": "application/octet-stream",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Animations/FBX format/kick.fbx.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Animations/FBX format/punch.fbx",
+      "fileName": "punch.fbx",
+      "byteSize": 605852,
+      "sha256": "f1cd6862051117a0f55320c665bd2fe4796c26f735e3ea1840a77e90a1302e1a",
+      "mimeType": "application/octet-stream",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Animations/FBX format/punch.fbx.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Animations/FBX format/run.fbx",
+      "fileName": "run.fbx",
+      "byteSize": 572732,
+      "sha256": "e635461fc8dace85ec67a7f7941e949a7c3f108b51ae4d2da1557e6e01749df8",
+      "mimeType": "application/octet-stream",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Animations/FBX format/run.fbx.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Animations/FBX format/shoot.fbx",
+      "fileName": "shoot.fbx",
+      "byteSize": 610508,
+      "sha256": "fae75d689095ad7f9c728adecf89ee3cc0094da3b34fd55f832cbfaf080ab627",
+      "mimeType": "application/octet-stream",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Animations/FBX format/shoot.fbx.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Animations/FBX format/walk.fbx",
+      "fileName": "walk.fbx",
+      "byteSize": 614444,
+      "sha256": "6a34267233587ccd3a0e0fb0582a4c8aa37720cc65d5c549abdf3839fbbe9991",
+      "mimeType": "application/octet-stream",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Animations/FBX format/walk.fbx.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Animations/GLB format/attack.glb",
+      "fileName": "attack.glb",
+      "byteSize": 162812,
+      "sha256": "05120793555ee10de54ee674bea79b39d2a7dcc8c0ca84654edc82bf3662a38d",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Animations/GLB format/attack.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Animations/GLB format/crouch.glb",
+      "fileName": "crouch.glb",
+      "byteSize": 158664,
+      "sha256": "e44934ded6535de19e1e6857d81ad6bc4f7b2fbfcf610949fb051f768c9db4be",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Animations/GLB format/crouch.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Animations/GLB format/death.glb",
+      "fileName": "death.glb",
+      "byteSize": 164124,
+      "sha256": "bcbdcfc1caa8981b66efa16b93d0a7e2e277ccfa792c5c705878b7a7022bd3fd",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Animations/GLB format/death.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Animations/GLB format/idle.glb",
+      "fileName": "idle.glb",
+      "byteSize": 161200,
+      "sha256": "45bc722046efc633090650bd43bfc5394c24712cb06ecff94f1e91a61838c90a",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Animations/GLB format/idle.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Animations/GLB format/jump.glb",
+      "fileName": "jump.glb",
+      "byteSize": 149056,
+      "sha256": "b62fe3b8d09d3d14caca88255d7002108caa6063405658940b2b4807f1fc081a",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Animations/GLB format/jump.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Animations/GLB format/kick.glb",
+      "fileName": "kick.glb",
+      "byteSize": 161200,
+      "sha256": "68ac2de373ef913bb6045bd4339503dcb0285be695bbe5fe2d96c347371c362b",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Animations/GLB format/kick.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Animations/GLB format/punch.glb",
+      "fileName": "punch.glb",
+      "byteSize": 160380,
+      "sha256": "333743b52885214b428b0ac53b7cb6a125fee87a9714c6380e00c53a61d06413",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Animations/GLB format/punch.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Animations/GLB format/run.glb",
+      "fileName": "run.glb",
+      "byteSize": 154316,
+      "sha256": "8a4decd4e28cd500c4023d453e83a13f1eb37aa53d3e5ea55675569aafbd2a0e",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Animations/GLB format/run.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Animations/GLB format/shoot.glb",
+      "fileName": "shoot.glb",
+      "byteSize": 162536,
+      "sha256": "f4c260118fead5cf6ef4b60e9ea0283880b8505800aa7d117252ec0807bffcec",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Animations/GLB format/shoot.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Animations/GLB format/walk.glb",
+      "fileName": "walk.glb",
+      "byteSize": 167232,
+      "sha256": "0220ea93dfdb92cecf475657c35a1fb61ca7f4140465afe028e43762055e96ad",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Animations/GLB format/walk.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "License.txt",
+      "fileName": "License.txt",
+      "byteSize": 724,
+      "sha256": "f7b073ad629a0ca6da2fe2a1bfe0a5cbcf8f5fab7c364628189135737a7bf1f3",
+      "mimeType": "text/plain",
+      "category": "data",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/License.txt.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Models/FBX format/character-feminine.fbx",
+      "fileName": "character-feminine.fbx",
+      "byteSize": 173548,
+      "sha256": "55b9782bc22a10e7b36e8e1bde9021ce7d8b4a3a9584aa807d1fea0c3f78c561",
+      "mimeType": "application/octet-stream",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Models/FBX format/character-feminine.fbx.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Models/FBX format/character-large.fbx",
+      "fileName": "character-large.fbx",
+      "byteSize": 173676,
+      "sha256": "160e6b52e6e696fe363e64ea126b0c49bb410e558808f6a96b18322d519f8448",
+      "mimeType": "application/octet-stream",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Models/FBX format/character-large.fbx.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Models/FBX format/character-medium.fbx",
+      "fileName": "character-medium.fbx",
+      "byteSize": 167212,
+      "sha256": "18835fef534eede635b081ee7fe647d01a885550a591d2e6bf071010906167d8",
+      "mimeType": "application/octet-stream",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Models/FBX format/character-medium.fbx.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Models/FBX format/character-small.fbx",
+      "fileName": "character-small.fbx",
+      "byteSize": 165372,
+      "sha256": "56f8d5f798add0e953ac6a8fb5aec73cce0792ed0fc1a71b411e2265523e2580",
+      "mimeType": "application/octet-stream",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Models/FBX format/character-small.fbx.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Models/GLB format/character-feminine.glb",
+      "fileName": "character-feminine.glb",
+      "byteSize": 99236,
+      "sha256": "fe60ec103e17295503ed9848876ea96fe297d7104e4266702f36816ec18a73e1",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Models/GLB format/character-feminine.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Models/GLB format/character-large.glb",
+      "fileName": "character-large.glb",
+      "byteSize": 99344,
+      "sha256": "f9eeefcd3a1516bc70aede8135cdb05dbc9d5b041fdd4618e315f28d9869179b",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Models/GLB format/character-large.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Models/GLB format/character-medium.glb",
+      "fileName": "character-medium.glb",
+      "byteSize": 91612,
+      "sha256": "ddcc2dc4e18f6a6b850978ec993de901d62047e3c67550f00d0b585301febaac",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Models/GLB format/character-medium.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Models/GLB format/character-small.glb",
+      "fileName": "character-small.glb",
+      "byteSize": 89392,
+      "sha256": "1b1e55db79d3ddf68c419e892a342c46e1073195e52355f4e7b63cfa2711a60e",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Models/GLB format/character-small.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Preview.png",
+      "fileName": "Preview.png",
+      "byteSize": 82272,
+      "sha256": "e559d8f874c8b91de88480238a46e7fa0224d115ff3538a8d7a213d7e308b433",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Preview.png.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Sample.png",
+      "fileName": "Sample.png",
+      "byteSize": 79562,
+      "sha256": "51e15acb0eec4397e491126423e58f3e4fd85acba41daccbed1170adbe45a44f",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Sample.png.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Skins/Source/adventurer.svg",
+      "fileName": "adventurer.svg",
+      "byteSize": 39796,
+      "sha256": "56993ecd73d86a5ada6323f5265ca25e236b331b3ab68f8b81e3052064346a53",
+      "mimeType": "image/svg+xml",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Skins/Source/adventurer.svg.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Skins/Source/criminal-masculine.svg",
+      "fileName": "criminal-masculine.svg",
+      "byteSize": 22524,
+      "sha256": "b95b529111d74351bc1a0bcb73f4d5ff812d54de31144c52a7d836deb49429ab",
+      "mimeType": "image/svg+xml",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Skins/Source/criminal-masculine.svg.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Skins/Source/cyborg-feminine.svg",
+      "fileName": "cyborg-feminine.svg",
+      "byteSize": 38211,
+      "sha256": "3e2935470910a093ab696e28502eac0ae6248c288e0ae0b32077bbbc23a2d065",
+      "mimeType": "image/svg+xml",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Skins/Source/cyborg-feminine.svg.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Skins/Source/skater-feminine.svg",
+      "fileName": "skater-feminine.svg",
+      "byteSize": 28777,
+      "sha256": "320ecfca92011e7c27baa9e195d5f1003ee3ad78e7b6190b9791d124206862e5",
+      "mimeType": "image/svg+xml",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Skins/Source/skater-feminine.svg.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Skins/Source/skater-masculine.svg",
+      "fileName": "skater-masculine.svg",
+      "byteSize": 30488,
+      "sha256": "50b0cd5ca91c1bbed42d15dba159977e8bca1aa8f0b360401aaecda9b5c3ded6",
+      "mimeType": "image/svg+xml",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Skins/Source/skater-masculine.svg.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Skins/adventurer.png",
+      "fileName": "adventurer.png",
+      "byteSize": 54680,
+      "sha256": "548cb35f9216ffa0e38530a79e1a383cec13b241dd114125e054145bc1abe375",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Skins/adventurer.png.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Skins/criminal-masculine.png",
+      "fileName": "criminal-masculine.png",
+      "byteSize": 16595,
+      "sha256": "aa2b2d543fd61b6b781ffc23c173eda4baeb026dabb53af5ff3e781ba77ecf68",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Skins/criminal-masculine.png.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Skins/cyborg-feminine.png",
+      "fileName": "cyborg-feminine.png",
+      "byteSize": 41054,
+      "sha256": "29ca47ba6d5bfec3682bb8b266d67aa5f724dc1108132403a7b91436a077342d",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Skins/cyborg-feminine.png.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Skins/skater-feminine.png",
+      "fileName": "skater-feminine.png",
+      "byteSize": 19950,
+      "sha256": "e2ab4c1a05eb2f709e9d6545f529ceab5d0cae1c560ddbdf8e51bf18c3702b33",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Skins/skater-feminine.png.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Skins/skater-masculine.png",
+      "fileName": "skater-masculine.png",
+      "byteSize": 20090,
+      "sha256": "dec30f8ca7c3cc9594ca0588612ec850a679906cbfbb3c26592c5f7b8fe2055b",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Skins/skater-masculine.png.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Visit Kenney.url",
+      "fileName": "Visit Kenney.url",
+      "byteSize": 118,
+      "sha256": "773515aff299de98f621b769e3ad1ac5552eed54ea686791f75000014911e203",
+      "mimeType": "application/octet-stream",
+      "category": "other",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Visit Kenney.url.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Visit Patreon.url",
+      "fileName": "Visit Patreon.url",
+      "byteSize": 55,
+      "sha256": "84be5ef26b07905fa7e196e943c9807bf84138c3a71d87f51c6fd57b85c48c34",
+      "mimeType": "application/octet-stream",
+      "category": "other",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Visit Patreon.url.part0001.txt"
+      ]
+    }
+  ]
+}

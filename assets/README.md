@@ -1,0 +1,14 @@
+# Game Asset Bridge Vault (`assets/`)
+
+This directory contains game development assets uploaded in `< 1 MB` Base64 `.txt` chunks with full folder structure and SHA-256 verification metadata.
+
+## For AI Coding Agents & Developers
+1. Inspect `ASSET_CATALOG.json` to discover all available asset packs and sample file paths.
+2. Read any pack's `manifest.json` or `README_AI.md` for the full original directory tree.
+3. Run the zero-dependency Python reassembler to restore all original binaries (`.png`, `.wav`, `.ogg`, `.glb`, `.ttf`, etc.) into their exact original folders:
+```bash
+python3 assets/reassemble.py --root assets --out ./game_assets
+```
+
+## Synced Asset Packs (1)
+- **kenney_animated-characters-protagonists** — 43 files (8.68 MB), 43 chunks • [data, model_3d, other, sprite] • [`manifest.json`](kenney_animated-characters-protagonists/manifest.json)
