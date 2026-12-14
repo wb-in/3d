@@ -1,8 +1,38 @@
 {
   "schemaVersion": 1,
-  "updatedAtIso": "2026-12-14T21:43:12Z",
+  "updatedAtIso": "2026-12-14T21:49:33Z",
   "reassembleScript": "assets/reassemble.py",
   "packs": [
+    {
+      "packName": "Universal_Base_Characters_Standard",
+      "manifestPath": "assets/Universal_Base_Characters_Standard/manifest.json",
+      "readmePath": "assets/Universal_Base_Characters_Standard/README_AI.md",
+      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/3822259/15861669?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=3edfcce40115d057d0b5606758e7e9ee%2F20261214%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261214T214543Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=fd73d61f1af1b0121033b81ed5c2c8e6d48c9f746cadf50b03fde8c95848e541",
+      "updatedAtIso": "2026-12-14T21:46:41Z",
+      "totalOriginalFiles": 112,
+      "totalOriginalBytes": 132571039,
+      "totalChunkFiles": 263,
+      "categories": [
+        "data",
+        "model_3d",
+        "other",
+        "sprite"
+      ],
+      "samplePaths": [
+        "Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.bin",
+        "Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.gltf",
+        "Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Male_FullBody.bin",
+        "Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Male_FullBody.gltf",
+        "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Brown.png",
+        "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal.png",
+        "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_BaseColor.png",
+        "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_BaseColor_png.png",
+        "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal.png",
+        "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_2_BaseColor.png",
+        "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_2_BaseColor_png.png",
+        "Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_2_Normal.png"
+      ]
+    },
     {
       "packName": "Universal_Animation_Library_Standard",
       "manifestPath": "assets/Universal_Animation_Library_Standard/manifest.json",

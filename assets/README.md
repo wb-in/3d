@@ -10,7 +10,8 @@ This directory contains game development assets uploaded in `< 1 MB` Base64 `.tx
 python3 assets/reassemble.py --root assets --out ./game_assets
 ```
 
-## Synced Asset Packs (3)
+## Synced Asset Packs (4)
+- **Universal_Base_Characters_Standard** — 112 files (126.43 MB), 263 chunks • [data, model_3d, other, sprite] • [`manifest.json`](Universal_Base_Characters_Standard/manifest.json)
 - **Universal_Animation_Library_Standard** — 9 files (60.70 MB), 93 chunks • [data, model_3d, sprite] • [`manifest.json`](Universal_Animation_Library_Standard/manifest.json)
 - **Ultimate_Modular_Women_Pack-glb** — 10 files (14.97 MB), 30 chunks • [model_3d] • [`manifest.json`](Ultimate_Modular_Women_Pack-glb/manifest.json)
 - **kenney_animated-characters-protagonists** — 43 files (8.68 MB), 43 chunks • [data, model_3d, other, sprite] • [`manifest.json`](kenney_animated-characters-protagonists/manifest.json)
