@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "packName": "Aetheria_LowPoly_World_Props_GLB",
+  "sourceUrl": "generated://aetheria-lowpoly-pbr-world-pack",
+  "createdAtIso": "2026-12-15T07:19:00Z",
+  "chunkMaxBytes": 972800,
+  "encoding": "base64-concat",
+  "totalOriginalFiles": 15,
+  "totalOriginalBytes": 597344,
+  "totalChunkFiles": 15,
+  "files": [
+    {
+      "originalPath": "bush_berry.glb",
+      "fileName": "bush_berry.glb",
+      "byteSize": 18696,
+      "sha256": "9ec086288be9d01964e0d006cd0f29c5f00d067542de846cfb7147af18d79155",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/bush_berry.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "campfire.glb",
+      "fileName": "campfire.glb",
+      "byteSize": 31388,
+      "sha256": "6e026957d1c445cf44ec1f0e5c00943079b748242c609a43bd42a3f63153e43e",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/campfire.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "chest_loot.glb",
+      "fileName": "chest_loot.glb",
+      "byteSize": 8304,
+      "sha256": "af954ddf85466f5c1c7b9dcd5e9efe94d5c00d50a2f0fb9119e6cb365a824811",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/chest_loot.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "cottage_medieval.glb",
+      "fileName": "cottage_medieval.glb",
+      "byteSize": 21180,
+      "sha256": "aeaf9e9e4eb786660d1a2783d95afc093e85c8386fbdeaeb9fb91fdb666e2955",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/cottage_medieval.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "crate_supply.glb",
+      "fileName": "crate_supply.glb",
+      "byteSize": 15520,
+      "sha256": "49e317a075b33107a612e44d583e3b44fb379b5d05ee87fe4d8000df77ebad29",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/crate_supply.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "obelisk_shrine.glb",
+      "fileName": "obelisk_shrine.glb",
+      "byteSize": 12328,
+      "sha256": "9550d99d6eafdcf1cc7468c58573d9556d7eec71fc111bd8e3a3b8a7ee79afaf",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/obelisk_shrine.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "ore_crystal.glb",
+      "fileName": "ore_crystal.glb",
+      "byteSize": 7428,
+      "sha256": "c7b399c69074200879887cbddda8f96dfd942538aea7c5f523f7b46bd70f9d1d",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/ore_crystal.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "quest_beacon.glb",
+      "fileName": "quest_beacon.glb",
+      "byteSize": 2784,
+      "sha256": "5600fb2cd2fc8f6bdd76d48519289c946a14c968008b3712b54c53d04edb80fc",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/quest_beacon.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "rock_boulder.glb",
+      "fileName": "rock_boulder.glb",
+      "byteSize": 5068,
+      "sha256": "9cd829fc58b232b0c1e713518ff9afb0b47efd16422f1b78e898ddf7c0c3f948",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/rock_boulder.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "ruin_pillar.glb",
+      "fileName": "ruin_pillar.glb",
+      "byteSize": 8288,
+      "sha256": "1ad4c7a7329801a6bd22b5f7238f25e5c219595e69e39dabbbf6da251405e8ab",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/ruin_pillar.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "terrain_world.glb",
+      "fileName": "terrain_world.glb",
+      "byteSize": 430548,
+      "sha256": "7074ebfdd6965680cbf4f2f1a6727935970b238aad0bf8785c60083e853b32c5",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/terrain_world.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "timber_log.glb",
+      "fileName": "timber_log.glb",
+      "byteSize": 5236,
+      "sha256": "33c75a91de0734e4679427735117a6e7e97f0a150ab0431b16108456b0a63254",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/timber_log.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "tree_oak.glb",
+      "fileName": "tree_oak.glb",
+      "byteSize": 12608,
+      "sha256": "8984a0ddd618504ef013edb8ba97a6a3ad9e44ea04bd7cd9cdd7c9e3cf131b57",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/tree_oak.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "tree_pine.glb",
+      "fileName": "tree_pine.glb",
+      "byteSize": 8960,
+      "sha256": "78ca7eef902206a47c48370445ef3d0ef04fe912dbc3fc688caab5396c7063c5",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/tree_pine.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "water_lake.glb",
+      "fileName": "water_lake.glb",
+      "byteSize": 9008,
+      "sha256": "1e3ea29e18a13602c76c63571ca66817741efb91adf0a2a39dc355480341c290",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/water_lake.glb.part0001.txt"
+      ]
+    }
+  ]
+}

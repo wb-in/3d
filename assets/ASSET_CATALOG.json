@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAtIso": "2026-12-14T21:49:33Z",
+  "updatedAtIso": "2026-12-15T07:19:00Z",
   "reassembleScript": "assets/reassemble.py",
   "packs": [
     {
@@ -112,6 +112,19 @@
         "Animations/FBX format/walk.fbx",
         "Animations/GLB format/attack.glb",
         "Animations/GLB format/crouch.glb"
+      ]
+    },
+    {
+      "packName": "Aetheria_LowPoly_World_Props_GLB",
+      "manifestPath": "assets/Aetheria_LowPoly_World_Props_GLB/manifest.json",
+      "readmePath": "assets/Aetheria_LowPoly_World_Props_GLB/README_AI.md",
+      "sourceUrl": "generated://aetheria-lowpoly-pbr-world-pack",
+      "updatedAtIso": "2026-12-15T07:19:00Z",
+      "totalOriginalFiles": 15,
+      "totalOriginalBytes": 597344,
+      "totalChunkFiles": 15,
+      "categories": [
+        "model_3d"
       ]
     }
   ]
