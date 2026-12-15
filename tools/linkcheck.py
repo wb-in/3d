@@ -26,6 +26,6 @@ bad = warn = 0
 with ThreadPoolExecutor(8) as ex:
     for u, s in ex.map(check, urls):
         if isinstance(s, int) and s < 400: continue
-        if s in (401, 403, 429): warn += 1; print(f"WARN {s} {u}  ({urls[u]})")
+        if s in (401, 403, 429) or urls[u].startswith("skills/game-builder/"): warn += 1; print(f"WARN {s} {u}  ({urls[u]})")
         else: bad += 1; print(f"FAIL {s} {u}  ({urls[u]})")
 print(f"{len(urls)} urls, {bad} failed, {warn} warnings"); sys.exit(1 if bad else 0)

@@ -8,7 +8,7 @@ AI-ready game workshop: asset vault + skills + starter template + automatic dupl
 | Folder | What |
 |---|---|
 | `AGENTS.md` | the one file every AI reads first |
-| `skills/` | 12 how-to skills (design, 3D, 2D, UI, juice, audio, asset harvesting, QA…) — index in `skills/INDEX.md` |
+| `skills/` | 13 skills: `game-builder` master skill (75 expert playbooks) + design, 3D, 2D, UI, juice, audio, asset harvesting, QA — index in `skills/INDEX.md` |
 | `assets/` | chunked asset vault + `INDEX.md` · drop raw files in `assets/_inbox/` |
 | `tools/assetkit.py` | search / extract / add / dedupe assets |
 | `templates/web-3d-starter/` | runnable three.js game starter with pro UI kit |

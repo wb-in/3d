@@ -4,6 +4,10 @@
 production-grade game with professional UI. Don't interrogate the user: choose sensible defaults,
 state your assumptions in ≤3 lines, build.
 
+**Master skill:** `skills/game-builder/SKILL.md` = director-level playbook (build loop, defaults for vague prompts, 22 on-demand
+references: design, genres, tuning numbers, engineering, QA, release). Read its SKILL.md, then ONLY the reference files the task needs.
+The smaller skills below are this repo's hands-on recipes (vault, 3D/2D code, UI kit, starter template); use both.
+
 ## Token rules (user is on a free plan — be frugal)
 1. Read only: this file → `skills/INDEX.md` → the 2–4 skills the task needs. Nothing else up front.
 2. NEVER `cat` manifests, chunk `.txt` files, `ASSET_CATALOG.json`. Use `python3 tools/assetkit.py search …`.
@@ -14,6 +18,7 @@ state your assumptions in ≤3 lines, build.
 ## Workflow
 1. **Brief** → `skills/game-brief` (1-page plan, scope to 1 hour of polish, not 10 hours of features)
 2. **Assets** → `skills/asset-vault` (search vault first) → missing? `skills/asset-harvesting` → still blocked? `skills/procedural-assets`
+   (license-gated finder: `python3 skills/game-builder/scripts/asset_search.py --help`; always add downloads to the vault afterwards)
 3. **Build** → `skills/game-architecture` + `three-js-3d` or `phaser-2d`, copy template to `games/<name>/`
 4. **Polish** → `skills/game-ui-ux`, `game-feel-juice`, `audio-design`, `gameplay-systems`
 5. **QA & ship** → `skills/qa-ship`
