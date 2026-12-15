@@ -1,0 +1,17 @@
+{
+  "license": "CC0 1.0",
+  "source": "https://api.openverse.org/v1/audio/?license=cc0",
+  "tags": [
+    "audio",
+    "sfx",
+    "ambient",
+    "forest",
+    "night",
+    "combat",
+    "gathering",
+    "ui",
+    "cc0",
+    "ogg"
+  ],
+  "description": "Normalized CC0 1.0 OGG sound effects and forest/night ambient loops for open-world RPG/sandbox games."
+}

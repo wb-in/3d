@@ -5,6 +5,9 @@
     "00899e7d2cceebab8c07456ca1c25e54e441eb271bb3427c3d12e371c2ef5189": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_Beard.fbx"
     ],
+    "019914f20bbfc4ae26402b0a6b8f5d4077a0c8b482186109865d1655218e4580": [
+      "Freesound_World_Audio_OGG/ambient_night.ogg"
+    ],
     "01c5c2ededd8b164274147ee8713a7a68cf74cd699fad6b969ce5e37c1b7b686": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_Buzzed.fbx"
     ],
@@ -13,6 +16,9 @@
     ],
     "05120793555ee10de54ee674bea79b39d2a7dcc8c0ca84654edc82bf3662a38d": [
       "kenney_animated-characters-protagonists/Animations/GLB format/attack.glb"
+    ],
+    "06899fc9e557994e4f42e30162b30ba2d9a7913f2415801c796040f76ddbe75d": [
+      "Freesound_World_Audio_OGG/sfx_build.ogg"
     ],
     "0727e7b236eeea4115531e07aeb2bb7690c1a58155f743bbf54282944fb97ea9": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Unity/Superhero_Female_FullBody.fbx"
@@ -60,6 +66,9 @@
     "173aba7ebb1cda1252d2e96e1310dd90248746a9cc167936be2d5f289527be39": [
       "Ultimate_Modular_Women_Pack-glb/Witch.glb"
     ],
+    "177eac4fdaaaf20f6f6cd12eb7b866c0e0727a36307df83224d1323e14ed0fe1": [
+      "Freesound_World_Audio_OGG/sfx_chop.ogg"
+    ],
     "18835fef534eede635b081ee7fe647d01a885550a591d2e6bf071010906167d8": [
       "kenney_animated-characters-protagonists/Models/FBX format/character-medium.fbx"
     ],
@@ -87,6 +96,9 @@
     ],
     "21b32d912da3cb93426d974fb945e86f5b2e86970acd2ce89905e0fbf9f1dcc2": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Unity/UAL1_Standard.fbx"
+    ],
+    "229bbe88716f5cecde0ceaaf9470a8ea07002db8d0d50e923d62bf7acebfd8d2": [
+      "Freesound_World_Audio_OGG/sfx_sword.ogg"
     ],
     "23017b9a2cf917b599f7ff522e5412c6af4752c9db41beaba2142e41f93d2dd7": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_Buzzed.fbx"
@@ -144,6 +156,9 @@
     ],
     "419f96dbb8811511e2d515bcdabc085ff2f219ec7b8b4e91050a84cba6888fe9": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Ligh.png"
+    ],
+    "4302de7b7390d2a787d40bed6513e914695d89e3e959613c8e22fa586e92ecab": [
+      "Freesound_World_Audio_OGG/sfx_footstep.ogg"
     ],
     "434c62e704037b5d2a12a0c7237513617806fc6cf53d67608f120b0908dd3396": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Eyebrows_Regular.bin"
@@ -236,6 +251,9 @@
     "6a34267233587ccd3a0e0fb0582a4c8aa37720cc65d5c549abdf3839fbbe9991": [
       "kenney_animated-characters-protagonists/Animations/FBX format/walk.fbx"
     ],
+    "6c57c19a6286c4eee8fef85b6aadf6c2e2ff265d62748f74a1f6354cbe6ceeb9": [
+      "Freesound_World_Audio_OGG/sfx_campfire.ogg"
+    ],
     "6d01f55c6e4c49a2c9963e147e561945ae2c83958c8ca667d90a6bffdbfac061": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/License.txt"
     ],
@@ -290,6 +308,9 @@
     "80013b9791ce12c65fbe693cf669b02ef5c38091c653bf13b9415d2d8380e0ce": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Beard.gltf"
     ],
+    "8018e42eca984a3ed87fd4711dad594f1e2598660ceda9718af4b5ed95ab73ec": [
+      "Freesound_World_Audio_OGG/sfx_splash.ogg"
+    ],
     "811606cc84f0bfdefa2e6f1396f3d94c35138308a96d78a4f447b2e7dfc6ed6c": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buns.bin"
     ],
@@ -301,6 +322,9 @@
     ],
     "84be5ef26b07905fa7e196e943c9807bf84138c3a71d87f51c6fd57b85c48c34": [
       "kenney_animated-characters-protagonists/Visit Patreon.url"
+    ],
+    "892ccddb266e96fdef4116371b39b7363279f90af3e46cc1f8b645722ed3aa86": [
+      "Freesound_World_Audio_OGG/sfx_mine.ogg"
     ],
     "8984a0ddd618504ef013edb8ba97a6a3ad9e44ea04bd7cd9cdd7c9e3cf131b57": [
       "Aetheria_LowPoly_World_Props_GLB/tree_oak.glb"
@@ -426,8 +450,14 @@
     "c91ef54606aad25a9d1191deaba90cb411c0067d8cef262b2f4819f242e5b365": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Beard.gltf"
     ],
+    "caaef31203799b6f31431add1c2bbcd4e8365e3d7ec9270d2c2e51eb42bbb5fe": [
+      "Freesound_World_Audio_OGG/sfx_hit.ogg"
+    ],
     "cb45536c0e8c2b715732d9a75a33849239ca5e788c7dee4e17998daa0986fdfc": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_Buns.fbx"
+    ],
+    "cb4646570962369f51e999acefb263d08587d58f06e8572ab4e1782002d08ae5": [
+      "Freesound_World_Audio_OGG/sfx_pickup.ogg"
     ],
     "cbdd6f509ec8f1021361b53da6fa1a077b95762ebc8bc2d8acae59bb0cb263c1": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buns.gltf"
@@ -478,11 +508,17 @@
     "e0dc086cfc9c20eff1449461146c070b061fa8126056e7a79f900214bfe598ae": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_Buns.fbx"
     ],
+    "e1b238d61b6e9d1d65cfef3444fe86da5d635ace9ef558b069a0412e84db81e0": [
+      "Freesound_World_Audio_OGG/sfx_ui_click.ogg"
+    ],
     "e2ab4c1a05eb2f709e9d6545f529ceab5d0cae1c560ddbdf8e51bf18c3702b33": [
       "kenney_animated-characters-protagonists/Skins/skater-feminine.png"
     ],
     "e44934ded6535de19e1e6857d81ad6bc4f7b2fbfcf610949fb051f768c9db4be": [
       "kenney_animated-characters-protagonists/Animations/GLB format/crouch.glb"
+    ],
+    "e4ac48fa3cd4f78fa00fa766414aa94089af8fc36951710dad9b3b22da3395e5": [
+      "Freesound_World_Audio_OGG/ambient_forest.ogg"
     ],
     "e559d8f874c8b91de88480238a46e7fa0224d115ff3538a8d7a213d7e308b433": [
       "kenney_animated-characters-protagonists/Preview.png"
@@ -501,6 +537,9 @@
     ],
     "ecd7c81959f3985d6254458a440daaaa18a8bfbb1dbe111c68a04a72374d54db": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_SimpleParted.bin"
+    ],
+    "eeda8e963b704ecfa25025c18e3f41e2295a7da5db9f40f05c7c5832922b491e": [
+      "Freesound_World_Audio_OGG/PROVENANCE.json"
     ],
     "f1cd6862051117a0f55320c665bd2fe4796c26f735e3ea1840a77e90a1302e1a": [
       "kenney_animated-characters-protagonists/Animations/FBX format/punch.fbx"

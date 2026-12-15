@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "packName": "Freesound_World_Audio_OGG",
+  "sourceUrl": "https://api.openverse.org/v1/audio/?license=cc0",
+  "createdAtIso": "2026-12-15T17:11:14Z",
+  "chunkMaxBytes": 972800,
+  "encoding": "base64-concat",
+  "files": [
+    {
+      "originalPath": "PROVENANCE.json",
+      "fileName": "PROVENANCE.json",
+      "byteSize": 3547,
+      "sha256": "eeda8e963b704ecfa25025c18e3f41e2295a7da5db9f40f05c7c5832922b491e",
+      "mimeType": "application/json",
+      "category": "data",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/PROVENANCE.json.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "ambient_forest.ogg",
+      "fileName": "ambient_forest.ogg",
+      "byteSize": 186626,
+      "sha256": "e4ac48fa3cd4f78fa00fa766414aa94089af8fc36951710dad9b3b22da3395e5",
+      "mimeType": "audio/ogg",
+      "category": "audio",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/ambient_forest.ogg.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "ambient_night.ogg",
+      "fileName": "ambient_night.ogg",
+      "byteSize": 181123,
+      "sha256": "019914f20bbfc4ae26402b0a6b8f5d4077a0c8b482186109865d1655218e4580",
+      "mimeType": "audio/ogg",
+      "category": "audio",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/ambient_night.ogg.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "sfx_build.ogg",
+      "fileName": "sfx_build.ogg",
+      "byteSize": 16203,
+      "sha256": "06899fc9e557994e4f42e30162b30ba2d9a7913f2415801c796040f76ddbe75d",
+      "mimeType": "audio/ogg",
+      "category": "audio",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/sfx_build.ogg.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "sfx_campfire.ogg",
+      "fileName": "sfx_campfire.ogg",
+      "byteSize": 19136,
+      "sha256": "6c57c19a6286c4eee8fef85b6aadf6c2e2ff265d62748f74a1f6354cbe6ceeb9",
+      "mimeType": "audio/ogg",
+      "category": "audio",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/sfx_campfire.ogg.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "sfx_chop.ogg",
+      "fileName": "sfx_chop.ogg",
+      "byteSize": 16211,
+      "sha256": "177eac4fdaaaf20f6f6cd12eb7b866c0e0727a36307df83224d1323e14ed0fe1",
+      "mimeType": "audio/ogg",
+      "category": "audio",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/sfx_chop.ogg.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "sfx_footstep.ogg",
+      "fileName": "sfx_footstep.ogg",
+      "byteSize": 19098,
+      "sha256": "4302de7b7390d2a787d40bed6513e914695d89e3e959613c8e22fa586e92ecab",
+      "mimeType": "audio/ogg",
+      "category": "audio",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/sfx_footstep.ogg.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "sfx_hit.ogg",
+      "fileName": "sfx_hit.ogg",
+      "byteSize": 8294,
+      "sha256": "caaef31203799b6f31431add1c2bbcd4e8365e3d7ec9270d2c2e51eb42bbb5fe",
+      "mimeType": "audio/ogg",
+      "category": "audio",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/sfx_hit.ogg.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "sfx_mine.ogg",
+      "fileName": "sfx_mine.ogg",
+      "byteSize": 5949,
+      "sha256": "892ccddb266e96fdef4116371b39b7363279f90af3e46cc1f8b645722ed3aa86",
+      "mimeType": "audio/ogg",
+      "category": "audio",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/sfx_mine.ogg.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "sfx_pickup.ogg",
+      "fileName": "sfx_pickup.ogg",
+      "byteSize": 13578,
+      "sha256": "cb4646570962369f51e999acefb263d08587d58f06e8572ab4e1782002d08ae5",
+      "mimeType": "audio/ogg",
+      "category": "audio",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/sfx_pickup.ogg.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "sfx_splash.ogg",
+      "fileName": "sfx_splash.ogg",
+      "byteSize": 16862,
+      "sha256": "8018e42eca984a3ed87fd4711dad594f1e2598660ceda9718af4b5ed95ab73ec",
+      "mimeType": "audio/ogg",
+      "category": "audio",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/sfx_splash.ogg.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "sfx_sword.ogg",
+      "fileName": "sfx_sword.ogg",
+      "byteSize": 5823,
+      "sha256": "229bbe88716f5cecde0ceaaf9470a8ea07002db8d0d50e923d62bf7acebfd8d2",
+      "mimeType": "audio/ogg",
+      "category": "audio",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/sfx_sword.ogg.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "sfx_ui_click.ogg",
+      "fileName": "sfx_ui_click.ogg",
+      "byteSize": 8127,
+      "sha256": "e1b238d61b6e9d1d65cfef3444fe86da5d635ace9ef558b069a0412e84db81e0",
+      "mimeType": "audio/ogg",
+      "category": "audio",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/sfx_ui_click.ogg.part0001.txt"
+      ]
+    }
+  ],
+  "totalOriginalFiles": 13,
+  "totalOriginalBytes": 500577,
+  "totalChunkFiles": 13
+}
