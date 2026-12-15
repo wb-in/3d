@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "packName": "PolyHaven_Terrain_PBR_Textures",
+  "sourceUrl": "https://polyhaven.com/textures",
+  "createdAtIso": "2026-12-15T18:36:28Z",
+  "chunkMaxBytes": 972800,
+  "encoding": "base64-concat",
+  "files": [
+    {
+      "originalPath": "cliff_rock_diff.jpg",
+      "fileName": "cliff_rock_diff.jpg",
+      "byteSize": 95193,
+      "sha256": "add0a2984ccf854ed8ce5e383b3e5678ab6c06a400e5b0f3e1e99053a6d5a36f",
+      "mimeType": "image/jpeg",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/cliff_rock_diff.jpg.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "cliff_rock_nor.jpg",
+      "fileName": "cliff_rock_nor.jpg",
+      "byteSize": 136815,
+      "sha256": "4496f332ef179aa21e1e895c0f1dd9b84d56d1549ca41fb178268815a3810f31",
+      "mimeType": "image/jpeg",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/cliff_rock_nor.jpg.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "earth_path_diff.jpg",
+      "fileName": "earth_path_diff.jpg",
+      "byteSize": 65484,
+      "sha256": "e36ebc1f869dfe4226b98b8b55c930aec5a69404961f1e00c7ffab862535e0f8",
+      "mimeType": "image/jpeg",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/earth_path_diff.jpg.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "earth_path_nor.jpg",
+      "fileName": "earth_path_nor.jpg",
+      "byteSize": 178693,
+      "sha256": "805019aabff03c7a2b2df2f1e64a19a51eb10c64efffbe37c11a8610f620fcce",
+      "mimeType": "image/jpeg",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/earth_path_nor.jpg.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "grass_rock_diff.jpg",
+      "fileName": "grass_rock_diff.jpg",
+      "byteSize": 74594,
+      "sha256": "090e3e81ad03dd1e5924feeb718d8ee86558ee3a0f4812eae52c472ec9d8547a",
+      "mimeType": "image/jpeg",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/grass_rock_diff.jpg.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "grass_rock_nor.jpg",
+      "fileName": "grass_rock_nor.jpg",
+      "byteSize": 90232,
+      "sha256": "e0f1a93739518b3547370d982f9b14bfb8cd5b10e87d6073c862b9bb1e28b0b4",
+      "mimeType": "image/jpeg",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/grass_rock_nor.jpg.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "grass_rock_rough.jpg",
+      "fileName": "grass_rock_rough.jpg",
+      "byteSize": 35096,
+      "sha256": "1f3a218ea498b47c1c30f4155e2334a3cc297e13b3b56833f598bc7df5839e79",
+      "mimeType": "image/jpeg",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/grass_rock_rough.jpg.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "sky_equirect.jpg",
+      "fileName": "sky_equirect.jpg",
+      "byteSize": 58339,
+      "sha256": "ae6fae77b743a069c94de27005033bed5004e2b3bf4e637553dfac2f15ae5df8",
+      "mimeType": "image/jpeg",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/sky_equirect.jpg.part0001.txt"
+      ]
+    }
+  ],
+  "totalOriginalFiles": 8,
+  "totalOriginalBytes": 734446,
+  "totalChunkFiles": 8
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAtIso": "2026-12-15T17:11:14Z",
+  "updatedAtIso": "2026-12-15T18:36:28Z",
   "tool": "tools/assetkit.py",
   "packs": [
     {
@@ -77,6 +77,145 @@
         "sfx_build.ogg",
         "sfx_campfire.ogg",
         "sfx_chop.ogg"
+      ]
+    },
+    {
+      "packName": "PolyHaven_Terrain_PBR_Textures",
+      "manifestPath": "assets/PolyHaven_Terrain_PBR_Textures/manifest.json",
+      "readmePath": "assets/PolyHaven_Terrain_PBR_Textures/README_AI.md",
+      "sourceUrl": "https://polyhaven.com/textures",
+      "license": "CC0 (Poly Haven)",
+      "tags": [
+        "terrain",
+        "pbr",
+        "textures",
+        "grass",
+        "rock",
+        "cliff",
+        "mud",
+        "sky",
+        "hdri",
+        "cc0",
+        "jpg"
+      ],
+      "description": "Poly Haven CC0 512px PBR terrain maps (aerial_grass_rock, aerial_rocks_02, brown_mud_02) and 1K equirectangular sky dome.",
+      "totalOriginalFiles": 8,
+      "totalOriginalBytes": 734446,
+      "totalChunkFiles": 8,
+      "categories": [
+        "sprite"
+      ],
+      "createdAtIso": "2026-12-15T18:36:28Z",
+      "updatedAtIso": "2026-12-15T18:36:28Z",
+      "samplePaths": []
+    },
+    {
+      "packName": "Quaternius_Animated_Animals_GLB",
+      "manifestPath": "assets/Quaternius_Animated_Animals_GLB/manifest.json",
+      "readmePath": "assets/Quaternius_Animated_Animals_GLB/README_AI.md",
+      "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+      "license": "CC0 (Quaternius)",
+      "tags": [
+        "animals",
+        "deer",
+        "stag",
+        "fox",
+        "wolf",
+        "horse",
+        "fish",
+        "animated",
+        "glb",
+        "cc0"
+      ],
+      "description": "Quaternius animated CC0 3D animals (Deer, Stag, Fox, Wolf, Horse_White, Fish1) in GLB format.",
+      "totalOriginalFiles": 6,
+      "totalOriginalBytes": 3298584,
+      "totalChunkFiles": 6,
+      "categories": [
+        "model_3d"
+      ],
+      "createdAtIso": "2026-12-15T18:36:27Z",
+      "updatedAtIso": "2026-12-15T18:36:27Z",
+      "samplePaths": [
+        "Deer.glb",
+        "Fish1.glb",
+        "Fox.glb",
+        "Horse_White.glb",
+        "Stag.glb"
+      ]
+    },
+    {
+      "packName": "Quaternius_Monsters_Bestiary_GLB",
+      "manifestPath": "assets/Quaternius_Monsters_Bestiary_GLB/manifest.json",
+      "readmePath": "assets/Quaternius_Monsters_Bestiary_GLB/README_AI.md",
+      "sourceUrl": "https://quaternius.com/packs/easyenemy.html",
+      "license": "CC0 (Quaternius)",
+      "tags": [
+        "monsters",
+        "enemies",
+        "spider",
+        "snake",
+        "wasp",
+        "velociraptor",
+        "trex",
+        "boss",
+        "animated",
+        "glb",
+        "cc0"
+      ],
+      "description": "Quaternius animated CC0 3D monsters and apex beasts (Spider, Snake_angry, Wasp, Velociraptor, Trex) in GLB format.",
+      "totalOriginalFiles": 5,
+      "totalOriginalBytes": 1739168,
+      "totalChunkFiles": 5,
+      "categories": [
+        "model_3d"
+      ],
+      "createdAtIso": "2026-12-15T18:36:27Z",
+      "updatedAtIso": "2026-12-15T18:36:27Z",
+      "samplePaths": [
+        "Snake_angry.glb",
+        "Spider.glb",
+        "Trex.glb",
+        "Velociraptor.glb",
+        "Wasp.glb"
+      ]
+    },
+    {
+      "packName": "Quaternius_Nature_Village_GLB",
+      "manifestPath": "assets/Quaternius_Nature_Village_GLB/manifest.json",
+      "readmePath": "assets/Quaternius_Nature_Village_GLB/README_AI.md",
+      "sourceUrl": "https://quaternius.com/packs/ultimatenature.html",
+      "license": "CC0 (Quaternius)",
+      "tags": [
+        "nature",
+        "trees",
+        "rocks",
+        "village",
+        "houses",
+        "blacksmith",
+        "inn",
+        "well",
+        "bonfire",
+        "weapons",
+        "props",
+        "glb",
+        "cc0"
+      ],
+      "description": "Quaternius CC0 stylized nature trees/rocks/flowers/lilypads and medieval village buildings/props/weapons in GLB format.",
+      "totalOriginalFiles": 36,
+      "totalOriginalBytes": 3257540,
+      "totalChunkFiles": 36,
+      "categories": [
+        "model_3d"
+      ],
+      "createdAtIso": "2026-12-15T18:36:28Z",
+      "updatedAtIso": "2026-12-15T18:36:28Z",
+      "samplePaths": [
+        "nature/BirchTree_1.glb",
+        "nature/BushBerries_1.glb",
+        "nature/Bush_1.glb",
+        "nature/CommonTree_1.glb",
+        "nature/CommonTree_3.glb"
       ]
     },
     {
@@ -242,6 +381,38 @@
         "Universal Base Characters[Standard]/Base Characters/Unity/Superhero_Female_FullBody.fbx",
         "Universal Base Characters[Standard]/Base Characters/Unity/Superhero_Male_FullBody.fbx",
         "Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Eyebrows_Female.fbx"
+      ]
+    },
+    {
+      "packName": "Vuena_CC0_Monsters_Owl_GLB",
+      "manifestPath": "assets/Vuena_CC0_Monsters_Owl_GLB/manifest.json",
+      "readmePath": "assets/Vuena_CC0_Monsters_Owl_GLB/README_AI.md",
+      "sourceUrl": "https://github.com/Vuena/free-game-assets-mega-starter-cc0",
+      "license": "CC0 1.0 (Vuena)",
+      "tags": [
+        "monsters",
+        "skeleton",
+        "ghost",
+        "pumpkinhead",
+        "owl",
+        "animated",
+        "glb",
+        "cc0"
+      ],
+      "description": "Vuena CC0 1.0 animated 3D monsters (Skeleton, Ghost, Pumpkinhead) and Owl companion in GLB format.",
+      "totalOriginalFiles": 4,
+      "totalOriginalBytes": 2198492,
+      "totalChunkFiles": 5,
+      "categories": [
+        "model_3d"
+      ],
+      "createdAtIso": "2026-12-15T18:36:27Z",
+      "updatedAtIso": "2026-12-15T18:36:27Z",
+      "samplePaths": [
+        "animals/animal_owl.glb",
+        "monsters/monster_01_pumpkinhead.glb",
+        "monsters/monster_03_ghost.glb",
+        "monsters/monster_10_skeleton.glb"
       ]
     },
     {

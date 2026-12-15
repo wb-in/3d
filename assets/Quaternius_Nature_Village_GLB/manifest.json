@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "packName": "Quaternius_Nature_Village_GLB",
+  "sourceUrl": "https://quaternius.com/packs/ultimatenature.html",
+  "createdAtIso": "2026-12-15T18:36:28Z",
+  "chunkMaxBytes": 972800,
+  "encoding": "base64-concat",
+  "files": [
+    {
+      "originalPath": "nature/BirchTree_1.glb",
+      "fileName": "BirchTree_1.glb",
+      "byteSize": 98204,
+      "sha256": "d96160192eca609b88890040e9e98e0d196a06e30189747f391ed639fff641c8",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/nature/BirchTree_1.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "nature/BushBerries_1.glb",
+      "fileName": "BushBerries_1.glb",
+      "byteSize": 50896,
+      "sha256": "bb61908a02052bc344c075a148c7cec89fa906ef3d446abf92c2cad0de73b906",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/nature/BushBerries_1.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "nature/Bush_1.glb",
+      "fileName": "Bush_1.glb",
+      "byteSize": 21348,
+      "sha256": "a10307dcb7030d364093fae966f01a3776e3482bf7bb0ab0231b16a3e1b65e27",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/nature/Bush_1.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "nature/CommonTree_1.glb",
+      "fileName": "CommonTree_1.glb",
+      "byteSize": 158708,
+      "sha256": "61c05d351070fb5fb9f7c1b46b53f59cfd9625ddd16ba8de1ef3855f35557f72",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/nature/CommonTree_1.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "nature/CommonTree_3.glb",
+      "fileName": "CommonTree_3.glb",
+      "byteSize": 89340,
+      "sha256": "01ce29544f56c7f1d0828fe8268b45ff3d75a4612b067ac3707c9bfb11a02f7f",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/nature/CommonTree_3.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "nature/Flowers.glb",
+      "fileName": "Flowers.glb",
+      "byteSize": 26560,
+      "sha256": "908fe034ca440664a3c7af11b96d7638e453b05b62544160deceb055f397b996",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/nature/Flowers.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "nature/Grass.glb",
+      "fileName": "Grass.glb",
+      "byteSize": 12632,
+      "sha256": "7312e2c5592476f14bbd29282f2b13d9893a63d052f0fd2b245bfc1fa66a5937",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/nature/Grass.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "nature/Lilypad.glb",
+      "fileName": "Lilypad.glb",
+      "byteSize": 23784,
+      "sha256": "6982fa8504bb22b62cfafe8e03d749ffb79b5e905620844665cc37946c1bd62e",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/nature/Lilypad.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "nature/PineTree_1.glb",
+      "fileName": "PineTree_1.glb",
+      "byteSize": 106060,
+      "sha256": "82c2e4f9737c7b97358974b684b64b791efd4f342653c37aeee725158b7aad44",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/nature/PineTree_1.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "nature/PineTree_3.glb",
+      "fileName": "PineTree_3.glb",
+      "byteSize": 131548,
+      "sha256": "996806cadf03c7ae8ea08602e140e00c5588a46d25ae2e082c8ccf67768a07cf",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/nature/PineTree_3.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "nature/Rock_2.glb",
+      "fileName": "Rock_2.glb",
+      "byteSize": 6100,
+      "sha256": "d802dcfaf6eb5c267157baec1e724371c092aebe160e216be9466d2074518384",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/nature/Rock_2.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "nature/Rock_Moss_1.glb",
+      "fileName": "Rock_Moss_1.glb",
+      "byteSize": 6560,
+      "sha256": "f3350f34273f076e0adbae0097c899f8f107131b4fcd38cae8c5bc1719f583fe",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/nature/Rock_Moss_1.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "nature/Rock_Moss_4.glb",
+      "fileName": "Rock_Moss_4.glb",
+      "byteSize": 9932,
+      "sha256": "d329eaea58b06e4c098aeaf0e6954572f472bf8f79b9242816341aa3e203abb6",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/nature/Rock_Moss_4.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "nature/TreeStump_Moss.glb",
+      "fileName": "TreeStump_Moss.glb",
+      "byteSize": 15376,
+      "sha256": "194f67985d88a6e4a0857971772a292ab517306c3f6c7820a7302bba4ee40803",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/nature/TreeStump_Moss.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "nature/Willow_1.glb",
+      "fileName": "Willow_1.glb",
+      "byteSize": 109088,
+      "sha256": "248b55686c0564e118402779a2c98bcc9cc144bb4a31ebc80231bfd825394645",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/nature/Willow_1.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "nature/WoodLog_Moss.glb",
+      "fileName": "WoodLog_Moss.glb",
+      "byteSize": 39980,
+      "sha256": "d148deb20a31a76b2afbc09b9f91af2433918f8ccbde2ecffce5783ad396e5b0",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/nature/WoodLog_Moss.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "village/Axe.glb",
+      "fileName": "Axe.glb",
+      "byteSize": 63764,
+      "sha256": "6bf561bb3d4c1d1cfbc32d925f2afb47fa06b1ddabe180426d4cc4d3cfd12ee1",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/village/Axe.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "village/Barrel.glb",
+      "fileName": "Barrel.glb",
+      "byteSize": 52384,
+      "sha256": "acf56e7eb64e37ea4ab2a6b072dbbcfd315ba45a511bee141e5541421e2f2238",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/village/Barrel.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "village/Blacksmith.glb",
+      "fileName": "Blacksmith.glb",
+      "byteSize": 670832,
+      "sha256": "264fc6abe5be8c091a1c6f293dce9e8ae79b96b50ccec45f0a7fb12201db1d7c",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/village/Blacksmith.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "village/Bonfire_Lit.glb",
+      "fileName": "Bonfire_Lit.glb",
+      "byteSize": 50168,
+      "sha256": "a60ceefb5f7784094174856a0a1deb355f140d3255c60cae5d7ad08200c34949",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/village/Bonfire_Lit.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "village/Cart.glb",
+      "fileName": "Cart.glb",
+      "byteSize": 108660,
+      "sha256": "c98eee1d2a91a1a894bbbe5b54f0b262bfcfc268d4eab17fbbde5b0a40885f53",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/village/Cart.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "village/Chest_gold.glb",
+      "fileName": "Chest_gold.glb",
+      "byteSize": 29924,
+      "sha256": "f857d0391c663a15cd4995ab75f198854e5a3801a5cd650e62a41f9ac1b7af63",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/village/Chest_gold.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "village/Claymore.glb",
+      "fileName": "Claymore.glb",
+      "byteSize": 54980,
+      "sha256": "a3ea019a6ac39dfdffd90f115e480122deffea802a120a5a842c165085f5be89",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/village/Claymore.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "village/Column_Broken.glb",
+      "fileName": "Column_Broken.glb",
+      "byteSize": 9064,
+      "sha256": "52452260770aee865e0aee7a4fbbfad7c19ce0fd62d949e8c8bb2fd76e0af119",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/village/Column_Broken.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "village/Crate.glb",
+      "fileName": "Crate.glb",
+      "byteSize": 35776,
+      "sha256": "57031e1b6102dd9bec3e27e966655588d18c3fdede34232a6b6497ce57030a85",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/village/Crate.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "village/Crystal1.glb",
+      "fileName": "Crystal1.glb",
+      "byteSize": 5208,
+      "sha256": "9858671248a3b70bd953074b4596ad49d4fa62ec58bad5d7644d096693ce01c8",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/village/Crystal1.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "village/Entrance.glb",
+      "fileName": "Entrance.glb",
+      "byteSize": 7320,
+      "sha256": "0b30d2006292ce70c671953cb87f8b95c76daf931ecf6521f2293563b7fe3ca0",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/village/Entrance.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "village/Fence.glb",
+      "fileName": "Fence.glb",
+      "byteSize": 12348,
+      "sha256": "39f1306790e50996916e77797c6a444df98bb5a6215f5af201819ed37eac835c",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/village/Fence.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "village/Gazebo.glb",
+      "fileName": "Gazebo.glb",
+      "byteSize": 51956,
+      "sha256": "2b60d9b6c9483ccb2d8db0f608aff1e4782ad2a37995c11e1ba59a7e316493c0",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/village/Gazebo.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "village/House_1.glb",
+      "fileName": "House_1.glb",
+      "byteSize": 410268,
+      "sha256": "74d4c91022414875ec61ab80835705a9c0e9415aa0dd413fc8e83cbfd861a5c9",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/village/House_1.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "village/Inn.glb",
+      "fileName": "Inn.glb",
+      "byteSize": 468600,
+      "sha256": "106ac5aef624710d5a8e14ce076d73b4fd85312688cc80cebb6bd45cf61daefe",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/village/Inn.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "village/MarketStand_1.glb",
+      "fileName": "MarketStand_1.glb",
+      "byteSize": 84992,
+      "sha256": "19b9b99c84d41c0b1124fe286ac3b99668d2f2d489d44affa559188881448d75",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/village/MarketStand_1.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "village/Sword.glb",
+      "fileName": "Sword.glb",
+      "byteSize": 48384,
+      "sha256": "c70d6eb917b8a740727e238e28b8c7d1a87dd1ee47d77faf6e5b78227039f28c",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/village/Sword.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "village/Tent.glb",
+      "fileName": "Tent.glb",
+      "byteSize": 45036,
+      "sha256": "2f3519156ebbd28ab47a3d8600cecfcbbea63cc25eba044effa154b280d87d48",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/village/Tent.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "village/Well.glb",
+      "fileName": "Well.glb",
+      "byteSize": 110340,
+      "sha256": "8e5158984421cfd8ec5040a318a2627911a6dcd7e4b43172bdd7d36f367ad3db",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/village/Well.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "village/WoodenTorch_Fire.glb",
+      "fileName": "WoodenTorch_Fire.glb",
+      "byteSize": 31420,
+      "sha256": "dac08f4ffc81561ef8ea6c43dc345d760aafe9134a59d629e96c95f49ae7a20d",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/village/WoodenTorch_Fire.glb.part0001.txt"
+      ]
+    }
+  ],
+  "totalOriginalFiles": 36,
+  "totalOriginalBytes": 3257540,
+  "totalChunkFiles": 36
+}

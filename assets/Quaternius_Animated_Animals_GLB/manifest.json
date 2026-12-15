@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "packName": "Quaternius_Animated_Animals_GLB",
+  "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+  "createdAtIso": "2026-12-15T18:36:27Z",
+  "chunkMaxBytes": 972800,
+  "encoding": "base64-concat",
+  "files": [
+    {
+      "originalPath": "Deer.glb",
+      "fileName": "Deer.glb",
+      "byteSize": 662108,
+      "sha256": "b6558249bfb225313c35dd1b6c91d832b2031d064039bb6b3600a624a882a174",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Deer.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Fish1.glb",
+      "fileName": "Fish1.glb",
+      "byteSize": 70268,
+      "sha256": "bfea34878b92eb05d9b2c584c3a9e97abe2b402141b9c7b4b3f1ecb55a29df02",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Fish1.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Fox.glb",
+      "fileName": "Fox.glb",
+      "byteSize": 590112,
+      "sha256": "1785e9ce836107276853a8a8183d7c6fa14e5befbd105d79be1fb7e38de9f446",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Fox.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Horse_White.glb",
+      "fileName": "Horse_White.glb",
+      "byteSize": 682260,
+      "sha256": "ce78f3ba853db89d84081f010b9e22dcf28f4cbbfbd6893dfb5cb86c25b8b450",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Horse_White.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Stag.glb",
+      "fileName": "Stag.glb",
+      "byteSize": 685176,
+      "sha256": "34818768f3e9298c9580ea79bfca2b79854a36877888a5e1e5df374b015f9e89",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Stag.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Wolf.glb",
+      "fileName": "Wolf.glb",
+      "byteSize": 608660,
+      "sha256": "8382f3d3b97e2338d2fd26190ddcc095d34d642d0e97105bda807ec87ccfd534",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Wolf.glb.part0001.txt"
+      ]
+    }
+  ],
+  "totalOriginalFiles": 6,
+  "totalOriginalBytes": 3298584,
+  "totalChunkFiles": 6
+}

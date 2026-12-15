@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "packName": "Vuena_CC0_Monsters_Owl_GLB",
+  "sourceUrl": "https://github.com/Vuena/free-game-assets-mega-starter-cc0",
+  "createdAtIso": "2026-12-15T18:36:27Z",
+  "chunkMaxBytes": 972800,
+  "encoding": "base64-concat",
+  "files": [
+    {
+      "originalPath": "animals/animal_owl.glb",
+      "fileName": "animal_owl.glb",
+      "byteSize": 848420,
+      "sha256": "f270d908581df06e40add9ae094caab02193a24f29d477fd4912c384e72d9763",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 2,
+      "chunkPaths": [
+        "chunks/animals/animal_owl.glb.part0001.txt",
+        "chunks/animals/animal_owl.glb.part0002.txt"
+      ]
+    },
+    {
+      "originalPath": "monsters/monster_01_pumpkinhead.glb",
+      "fileName": "monster_01_pumpkinhead.glb",
+      "byteSize": 411248,
+      "sha256": "3e02ecfe5a0c0631d0edb0763aa3760a8b68839582f2dd6b71ad53f031d68eda",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/monsters/monster_01_pumpkinhead.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "monsters/monster_03_ghost.glb",
+      "fileName": "monster_03_ghost.glb",
+      "byteSize": 344176,
+      "sha256": "d4c10e7867680b51cf401a952834eacab08174b45d5f00e5290f450795469fc8",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/monsters/monster_03_ghost.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "monsters/monster_10_skeleton.glb",
+      "fileName": "monster_10_skeleton.glb",
+      "byteSize": 594648,
+      "sha256": "cd7e9ae52d6366c8e482a99f30afffdc7930cb88d8a111726a364cf72dbf85d9",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/monsters/monster_10_skeleton.glb.part0001.txt"
+      ]
+    }
+  ],
+  "totalOriginalFiles": 4,
+  "totalOriginalBytes": 2198492,
+  "totalChunkFiles": 5
+}

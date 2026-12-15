@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "packName": "Quaternius_Monsters_Bestiary_GLB",
+  "sourceUrl": "https://quaternius.com/packs/easyenemy.html",
+  "createdAtIso": "2026-12-15T18:36:27Z",
+  "chunkMaxBytes": 972800,
+  "encoding": "base64-concat",
+  "files": [
+    {
+      "originalPath": "Snake_angry.glb",
+      "fileName": "Snake_angry.glb",
+      "byteSize": 226508,
+      "sha256": "41aab79b037ac1e3ee7935e73b264c3961c08cd74225ef1a60e2f1ac907e79e5",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Snake_angry.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Spider.glb",
+      "fileName": "Spider.glb",
+      "byteSize": 449008,
+      "sha256": "d759e35f6cf5adc7eb7e3f70135cd2a808787fc36337a523015592ba840ccd6d",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Spider.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Trex.glb",
+      "fileName": "Trex.glb",
+      "byteSize": 336568,
+      "sha256": "e1c9862deef89f096c7d85dacf62aa9ce48089e5867d2bf632ed1e1733013349",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Trex.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Velociraptor.glb",
+      "fileName": "Velociraptor.glb",
+      "byteSize": 285828,
+      "sha256": "1d9ecad0a65c0c858a216ff25f224d02b18ce86fa0ed4df8f9ecece43f3a745c",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Velociraptor.glb.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Wasp.glb",
+      "fileName": "Wasp.glb",
+      "byteSize": 441256,
+      "sha256": "050fe9f39c61f62c00691303fa44f85cbd6548d385f27d95011fa9936d2b48a3",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Wasp.glb.part0001.txt"
+      ]
+    }
+  ],
+  "totalOriginalFiles": 5,
+  "totalOriginalBytes": 1739168,
+  "totalChunkFiles": 5
+}

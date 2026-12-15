@@ -11,8 +11,14 @@
     "01c5c2ededd8b164274147ee8713a7a68cf74cd699fad6b969ce5e37c1b7b686": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_Buzzed.fbx"
     ],
+    "01ce29544f56c7f1d0828fe8268b45ff3d75a4612b067ac3707c9bfb11a02f7f": [
+      "Quaternius_Nature_Village_GLB/nature/CommonTree_3.glb"
+    ],
     "0220ea93dfdb92cecf475657c35a1fb61ca7f4140465afe028e43762055e96ad": [
       "kenney_animated-characters-protagonists/Animations/GLB format/walk.glb"
+    ],
+    "050fe9f39c61f62c00691303fa44f85cbd6548d385f27d95011fa9936d2b48a3": [
+      "Quaternius_Monsters_Bestiary_GLB/Wasp.glb"
     ],
     "05120793555ee10de54ee674bea79b39d2a7dcc8c0ca84654edc82bf3662a38d": [
       "kenney_animated-characters-protagonists/Animations/GLB format/attack.glb"
@@ -29,8 +35,14 @@
     "08d72eb26918772a3ae0feb0388aa330a98fc895349299d8c4c6874268ee01bc": [
       "kenney_animated-characters-protagonists/Animations/FBX format/death.fbx"
     ],
+    "090e3e81ad03dd1e5924feeb718d8ee86558ee3a0f4812eae52c472ec9d8547a": [
+      "PolyHaven_Terrain_PBR_Textures/grass_rock_diff.jpg"
+    ],
     "096a7a4ea5bcadc588f4c1e95f04b3461f8a20f3643a0308cfd23e81e180ab32": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_BuzzedFemale.gltf"
+    ],
+    "0b30d2006292ce70c671953cb87f8b95c76daf931ecf6521f2293563b7fe3ca0": [
+      "Quaternius_Nature_Village_GLB/village/Entrance.glb"
     ],
     "0b77f8b11ff84e58fa621b0697d6226bfdc2c826870de1f33d301fde11038943": [
       "kenney_animated-characters-protagonists/Animations/FBX format/kick.fbx"
@@ -40,6 +52,9 @@
     ],
     "1005c97901cc6eb09d0d9f8b11fb2a692f1dab90229498b27cd50b87c48f96e8": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Eyebrows_Regular.fbx"
+    ],
+    "106ac5aef624710d5a8e14ce076d73b4fd85312688cc80cebb6bd45cf61daefe": [
+      "Quaternius_Nature_Village_GLB/village/Inn.glb"
     ],
     "11b8092c27f17b329210d057eb69019d73130154b45a396b32801975099ffdf5": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Regular.bin"
@@ -69,8 +84,17 @@
     "177eac4fdaaaf20f6f6cd12eb7b866c0e0727a36307df83224d1323e14ed0fe1": [
       "Freesound_World_Audio_OGG/sfx_chop.ogg"
     ],
+    "1785e9ce836107276853a8a8183d7c6fa14e5befbd105d79be1fb7e38de9f446": [
+      "Quaternius_Animated_Animals_GLB/Fox.glb"
+    ],
     "18835fef534eede635b081ee7fe647d01a885550a591d2e6bf071010906167d8": [
       "kenney_animated-characters-protagonists/Models/FBX format/character-medium.fbx"
+    ],
+    "194f67985d88a6e4a0857971772a292ab517306c3f6c7820a7302bba4ee40803": [
+      "Quaternius_Nature_Village_GLB/nature/TreeStump_Moss.glb"
+    ],
+    "19b9b99c84d41c0b1124fe286ac3b99668d2f2d489d44affa559188881448d75": [
+      "Quaternius_Nature_Village_GLB/village/MarketStand_1.glb"
     ],
     "1a7fb4bb8850860eff36aabd60d65d19273a4a072b3c638001fbb38e42add4de": [
       "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Female Mannequin/Unity/Mannequin_F.fbx"
@@ -81,8 +105,14 @@
     "1b1e55db79d3ddf68c419e892a342c46e1073195e52355f4e7b63cfa2711a60e": [
       "kenney_animated-characters-protagonists/Models/GLB format/character-small.glb"
     ],
+    "1d9ecad0a65c0c858a216ff25f224d02b18ce86fa0ed4df8f9ecece43f3a745c": [
+      "Quaternius_Monsters_Bestiary_GLB/Velociraptor.glb"
+    ],
     "1e3ea29e18a13602c76c63571ca66817741efb91adf0a2a39dc355480341c290": [
       "Aetheria_LowPoly_World_Props_GLB/water_lake.glb"
+    ],
+    "1f3a218ea498b47c1c30f4155e2334a3cc297e13b3b56833f598bc7df5839e79": [
+      "PolyHaven_Terrain_PBR_Textures/grass_rock_rough.jpg"
     ],
     "1f9ac00f442c4342fae060150a2cfb5a825f7e3b6e8ffd8ce01044e4fe31f7c9": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Unity_Setup.png"
@@ -103,6 +133,12 @@
     "23017b9a2cf917b599f7ff522e5412c6af4752c9db41beaba2142e41f93d2dd7": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_Buzzed.fbx"
     ],
+    "248b55686c0564e118402779a2c98bcc9cc144bb4a31ebc80231bfd825394645": [
+      "Quaternius_Nature_Village_GLB/nature/Willow_1.glb"
+    ],
+    "264fc6abe5be8c091a1c6f293dce9e8ae79b96b50ccec45f0a7fb12201db1d7c": [
+      "Quaternius_Nature_Village_GLB/village/Blacksmith.glb"
+    ],
     "268fd531d2c2ac321783d36fcf106d15c5c76e8923eec2c8704d5fe9de953589": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Long.bin"
     ],
@@ -118,11 +154,17 @@
     "29ca47ba6d5bfec3682bb8b266d67aa5f724dc1108132403a7b91436a077342d": [
       "kenney_animated-characters-protagonists/Skins/cyborg-feminine.png"
     ],
+    "2b60d9b6c9483ccb2d8db0f608aff1e4782ad2a37995c11e1ba59a7e316493c0": [
+      "Quaternius_Nature_Village_GLB/village/Gazebo.glb"
+    ],
     "2bb3593575e21c9af39a53e48c42c1314b0a894e9577f3f14abffcb145cd56c5": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Buns.gltf"
     ],
     "2ee6cc3fe888d9b144afa8cc4b2ab7bfc5d13a0d5b7548df777f61f64ad65fa6": [
       "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Female Mannequin/Unreal-Godot/Mannequin_F.glb"
+    ],
+    "2f3519156ebbd28ab47a3d8600cecfcbbea63cc25eba044effa154b280d87d48": [
+      "Quaternius_Nature_Village_GLB/village/Tent.glb"
     ],
     "320ecfca92011e7c27baa9e195d5f1003ee3ad78e7b6190b9791d124206862e5": [
       "kenney_animated-characters-protagonists/Skins/Source/skater-feminine.svg"
@@ -136,17 +178,26 @@
     "3447416d55d5cf3a82311c4941578068d544cc4cfa1d49a6a26a28c98b96c393": [
       "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Female Mannequin/README.txt"
     ],
+    "34818768f3e9298c9580ea79bfca2b79854a36877888a5e1e5df374b015f9e89": [
+      "Quaternius_Animated_Animals_GLB/Stag.glb"
+    ],
     "3645858289beb51643155a924e5148735dd5fe226230532936375c06ba829dec": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Normal.png"
     ],
     "38e4e6429d8af5849bb23e9585266f8c17dfe3e987bda89dec58f606aaedcf31": [
       "Ultimate_Modular_Women_Pack-glb/Adventurer.glb"
     ],
+    "39f1306790e50996916e77797c6a444df98bb5a6215f5af201819ed37eac835c": [
+      "Quaternius_Nature_Village_GLB/village/Fence.glb"
+    ],
     "3a8220a485b33d05d879115a50697728b45a151781106033afb8b8c243fca208": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.bin"
     ],
     "3b90600cbd90d1e8b39bcb0befee4333388003a82af9d0ff00825d144cf99373": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Female_Normal.png"
+    ],
+    "3e02ecfe5a0c0631d0edb0763aa3760a8b68839582f2dd6b71ad53f031d68eda": [
+      "Vuena_CC0_Monsters_Owl_GLB/monsters/monster_01_pumpkinhead.glb"
     ],
     "3e2935470910a093ab696e28502eac0ae6248c288e0ae0b32077bbbc23a2d065": [
       "kenney_animated-characters-protagonists/Skins/Source/cyborg-feminine.svg"
@@ -157,6 +208,9 @@
     "419f96dbb8811511e2d515bcdabc085ff2f219ec7b8b4e91050a84cba6888fe9": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Ligh.png"
     ],
+    "41aab79b037ac1e3ee7935e73b264c3961c08cd74225ef1a60e2f1ac907e79e5": [
+      "Quaternius_Monsters_Bestiary_GLB/Snake_angry.glb"
+    ],
     "4302de7b7390d2a787d40bed6513e914695d89e3e959613c8e22fa586e92ecab": [
       "Freesound_World_Audio_OGG/sfx_footstep.ogg"
     ],
@@ -165,6 +219,9 @@
     ],
     "43752a4c8f2464eb2494a8ab179bf7ad237638a3d47fb3de0a38361db40e1451": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Buzzed.gltf"
+    ],
+    "4496f332ef179aa21e1e895c0f1dd9b84d56d1549ca41fb178268815a3810f31": [
+      "PolyHaven_Terrain_PBR_Textures/cliff_rock_nor.jpg"
     ],
     "459003f9745853ae562a85506a2b94dd56515c1f37728f9fa3d2ce1a3e4cd92f": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Male_FullBody.bin"
@@ -196,6 +253,9 @@
     "51e15acb0eec4397e491126423e58f3e4fd85acba41daccbed1170adbe45a44f": [
       "kenney_animated-characters-protagonists/Sample.png"
     ],
+    "52452260770aee865e0aee7a4fbbfad7c19ce0fd62d949e8c8bb2fd76e0af119": [
+      "Quaternius_Nature_Village_GLB/village/Column_Broken.glb"
+    ],
     "52da1303f33042b361e937e0a7a5baba09d4fcf05d92b42a07f17c1e4a29fc52": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Eyebrows_Regular.fbx"
     ],
@@ -213,6 +273,9 @@
     ],
     "56f8d5f798add0e953ac6a8fb5aec73cce0792ed0fc1a71b411e2265523e2580": [
       "kenney_animated-characters-protagonists/Models/FBX format/character-small.fbx"
+    ],
+    "57031e1b6102dd9bec3e27e966655588d18c3fdede34232a6b6497ce57030a85": [
+      "Quaternius_Nature_Village_GLB/village/Crate.glb"
     ],
     "57c6359703a37e346ee38a9c7ba55c8dee761c0a02da99847d06f5a91728f3cc": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_SimpleParted.bin"
@@ -236,6 +299,9 @@
     "5e98acd3561c814127326fdc78e74f20dfa1c3397760006d17ebaea4c8d7a24d": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_SimpleParted.fbx"
     ],
+    "61c05d351070fb5fb9f7c1b46b53f59cfd9625ddd16ba8de1ef3855f35557f72": [
+      "Quaternius_Nature_Village_GLB/nature/CommonTree_1.glb"
+    ],
     "663d262b2c08c9a8a36dc1a4832c2662f3f2b6ac1000cb74bb2fff0acaa529a7": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Eyebrows_Female.fbx"
     ],
@@ -248,8 +314,14 @@
     "69591853d817488edaa8fd9bf8fc1d821eaeaf789f8627b3cd23b41c4ed67997": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard.glb"
     ],
+    "6982fa8504bb22b62cfafe8e03d749ffb79b5e905620844665cc37946c1bd62e": [
+      "Quaternius_Nature_Village_GLB/nature/Lilypad.glb"
+    ],
     "6a34267233587ccd3a0e0fb0582a4c8aa37720cc65d5c549abdf3839fbbe9991": [
       "kenney_animated-characters-protagonists/Animations/FBX format/walk.fbx"
+    ],
+    "6bf561bb3d4c1d1cfbc32d925f2afb47fa06b1ddabe180426d4cc4d3cfd12ee1": [
+      "Quaternius_Nature_Village_GLB/village/Axe.glb"
     ],
     "6c57c19a6286c4eee8fef85b6aadf6c2e2ff265d62748f74a1f6354cbe6ceeb9": [
       "Freesound_World_Audio_OGG/sfx_campfire.ogg"
@@ -278,8 +350,14 @@
     "7074ebfdd6965680cbf4f2f1a6727935970b238aad0bf8785c60083e853b32c5": [
       "Aetheria_LowPoly_World_Props_GLB/terrain_world.glb"
     ],
+    "7312e2c5592476f14bbd29282f2b13d9893a63d052f0fd2b245bfc1fa66a5937": [
+      "Quaternius_Nature_Village_GLB/nature/Grass.glb"
+    ],
     "743f811857db0b950f3ad09a0733dfa4888801ead332313ca25becea14c54f8d": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Female_Light_BaseColor.png"
+    ],
+    "74d4c91022414875ec61ab80835705a9c0e9415aa0dd413fc8e83cbfd861a5c9": [
+      "Quaternius_Nature_Village_GLB/village/House_1.glb"
     ],
     "7612975d40a7520f5a3ca4df19685a88da37ecd3e5c7d10b198a2265baf98047": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_SimpleParted.fbx"
@@ -311,11 +389,20 @@
     "8018e42eca984a3ed87fd4711dad594f1e2598660ceda9718af4b5ed95ab73ec": [
       "Freesound_World_Audio_OGG/sfx_splash.ogg"
     ],
+    "805019aabff03c7a2b2df2f1e64a19a51eb10c64efffbe37c11a8610f620fcce": [
+      "PolyHaven_Terrain_PBR_Textures/earth_path_nor.jpg"
+    ],
     "811606cc84f0bfdefa2e6f1396f3d94c35138308a96d78a4f447b2e7dfc6ed6c": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buns.bin"
     ],
     "814eee878f82934992d3ea746c539df25e981487109c591f5efbb8dd03286f99": [
       "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard_RM.glb"
+    ],
+    "82c2e4f9737c7b97358974b684b64b791efd4f342653c37aeee725158b7aad44": [
+      "Quaternius_Nature_Village_GLB/nature/PineTree_1.glb"
+    ],
+    "8382f3d3b97e2338d2fd26190ddcc095d34d642d0e97105bda807ec87ccfd534": [
+      "Quaternius_Animated_Animals_GLB/Wolf.glb"
     ],
     "84933b9356eb69987e0e07f7fb187c04fbc6ba0639f742868d662e31abf5fcda": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Preview.png"
@@ -344,8 +431,14 @@
     "8df8a98f513dd2236789992f575dbab9552a724e6dd9ce9d2e061690eccfa439": [
       "Ultimate_Modular_Women_Pack-glb/Soldier.glb"
     ],
+    "8e5158984421cfd8ec5040a318a2627911a6dcd7e4b43172bdd7d36f367ad3db": [
+      "Quaternius_Nature_Village_GLB/village/Well.glb"
+    ],
     "8fde3e49385c3b3dc214bfe2bc61dde6f873a06f57cab9b245c8fc2543bc7496": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Godot_Setup.png"
+    ],
+    "908fe034ca440664a3c7af11b96d7638e453b05b62544160deceb055f397b996": [
+      "Quaternius_Nature_Village_GLB/nature/Flowers.glb"
     ],
     "94500e2e37e09efc8b8b920b8c6437ef1c76ca35863992b82d0d5de6e77122e9": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Long.gltf"
@@ -355,6 +448,12 @@
     ],
     "980c6eee3a2fb2ee1028d8bdd5bb95f7df983bc9de45e974ee77646b1eafbc70": [
       "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Female Mannequin/Mannequin_F.blend"
+    ],
+    "9858671248a3b70bd953074b4596ad49d4fa62ec58bad5d7644d096693ce01c8": [
+      "Quaternius_Nature_Village_GLB/village/Crystal1.glb"
+    ],
+    "996806cadf03c7ae8ea08602e140e00c5588a46d25ae2e082c8ccf67768a07cf": [
+      "Quaternius_Nature_Village_GLB/nature/PineTree_3.glb"
     ],
     "9b25cf9200216eb754b79cf4c63b5380c419780788322f3c57cdd2b3e02679a6": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Male_Normal.png",
@@ -376,8 +475,17 @@
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/Normals Unity - Godot/T_Eye_Normal.png"
     ],
+    "a10307dcb7030d364093fae966f01a3776e3482bf7bb0ab0231b16a3e1b65e27": [
+      "Quaternius_Nature_Village_GLB/nature/Bush_1.glb"
+    ],
     "a2212729826b718e59e698211ed3951c22459b48733b1ee6a24fac0abf74dca8": [
       "Ultimate_Modular_Women_Pack-glb/Animated Woman.glb"
+    ],
+    "a3ea019a6ac39dfdffd90f115e480122deffea802a120a5a842c165085f5be89": [
+      "Quaternius_Nature_Village_GLB/village/Claymore.glb"
+    ],
+    "a60ceefb5f7784094174856a0a1deb355f140d3255c60cae5d7ad08200c34949": [
+      "Quaternius_Nature_Village_GLB/village/Bonfire_Lit.glb"
     ],
     "a6522fe53d15de21130a957d1bf2b8a9a58d4e4e9a12af646645b667a9bb2d17": [
       "Ultimate_Modular_Women_Pack-glb/Animated Woman-nIItLV9nxS.glb"
@@ -394,8 +502,17 @@
     "aa2b2d543fd61b6b781ffc23c173eda4baeb026dabb53af5ff3e781ba77ecf68": [
       "kenney_animated-characters-protagonists/Skins/criminal-masculine.png"
     ],
+    "acf56e7eb64e37ea4ab2a6b072dbbcfd315ba45a511bee141e5541421e2f2238": [
+      "Quaternius_Nature_Village_GLB/village/Barrel.glb"
+    ],
+    "add0a2984ccf854ed8ce5e383b3e5678ab6c06a400e5b0f3e1e99053a6d5a36f": [
+      "PolyHaven_Terrain_PBR_Textures/cliff_rock_diff.jpg"
+    ],
     "adedf28000a0716f689b009a70314506fc62f827498f77ba852acb5610f3f3f4": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.gltf"
+    ],
+    "ae6fae77b743a069c94de27005033bed5004e2b3bf4e637553dfac2f15ae5df8": [
+      "PolyHaven_Terrain_PBR_Textures/sky_equirect.jpg"
     ],
     "aeaf9e9e4eb786660d1a2783d95afc093e85c8386fbdeaeb9fb91fdb666e2955": [
       "Aetheria_LowPoly_World_Props_GLB/cottage_medieval.glb"
@@ -412,11 +529,17 @@
     "b62fe3b8d09d3d14caca88255d7002108caa6063405658940b2b4807f1fc081a": [
       "kenney_animated-characters-protagonists/Animations/GLB format/jump.glb"
     ],
+    "b6558249bfb225313c35dd1b6c91d832b2031d064039bb6b3600a624a882a174": [
+      "Quaternius_Animated_Animals_GLB/Deer.glb"
+    ],
     "b88429077a7a1af5d3f55f43cfd8ce0f7441b4f6f7bb15a8070d7ed15d275f74": [
       "kenney_animated-characters-protagonists/Animations/FBX format/jump.fbx"
     ],
     "b95b529111d74351bc1a0bcb73f4d5ff812d54de31144c52a7d836deb49429ab": [
       "kenney_animated-characters-protagonists/Skins/Source/criminal-masculine.svg"
+    ],
+    "bb61908a02052bc344c075a148c7cec89fa906ef3d446abf92c2cad0de73b906": [
+      "Quaternius_Nature_Village_GLB/nature/BushBerries_1.glb"
     ],
     "bc7aa863bd22ab0a995cd838cceb4d3a5186ee54ee2fb0108fad85d20c057e6e": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_BaseColor.png",
@@ -435,8 +558,14 @@
     "bf2f46ef5808665ef31082f787bc68c51ff063e81b76ca1a51ac86a9ae723be7": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Beard.bin"
     ],
+    "bfea34878b92eb05d9b2c584c3a9e97abe2b402141b9c7b4b3f1ecb55a29df02": [
+      "Quaternius_Animated_Animals_GLB/Fish1.glb"
+    ],
     "c2c64e659943c634f538329ea0904f7902ab4194d0aaae77ac486d236171d00c": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Unreal_Setup.png"
+    ],
+    "c70d6eb917b8a740727e238e28b8c7d1a87dd1ee47d77faf6e5b78227039f28c": [
+      "Quaternius_Nature_Village_GLB/village/Sword.glb"
     ],
     "c70dabf48574cda55644d556beae1ee7cf1bdcf68a50d259d20f2f2358f27991": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Male_Roughness.png"
@@ -449,6 +578,9 @@
     ],
     "c91ef54606aad25a9d1191deaba90cb411c0067d8cef262b2f4819f242e5b365": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Beard.gltf"
+    ],
+    "c98eee1d2a91a1a894bbbe5b54f0b262bfcfc268d4eab17fbbde5b0a40885f53": [
+      "Quaternius_Nature_Village_GLB/village/Cart.glb"
     ],
     "caaef31203799b6f31431add1c2bbcd4e8365e3d7ec9270d2c2e51eb42bbb5fe": [
       "Freesound_World_Audio_OGG/sfx_hit.ogg"
@@ -465,8 +597,14 @@
     "ccd02718886b5a57f10f0a8911a38cfe10c36880e1d6dfa3445923fba32d2a72": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/README.txt"
     ],
+    "cd7e9ae52d6366c8e482a99f30afffdc7930cb88d8a111726a364cf72dbf85d9": [
+      "Vuena_CC0_Monsters_Owl_GLB/monsters/monster_10_skeleton.glb"
+    ],
     "ce6c666d00bcca2baa0c58d0442505f90f8feff952592effc4697a2341e9e56d": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_SimpleParted.gltf"
+    ],
+    "ce78f3ba853db89d84081f010b9e22dcf28f4cbbfbd6893dfb5cb86c25b8b450": [
+      "Quaternius_Animated_Animals_GLB/Horse_White.glb"
     ],
     "ced6afcce12cc72a27e30fc06880401aff2b3fe883a01739299a5b49e5f7509e": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Regular.gltf"
@@ -478,6 +616,9 @@
     "d08e3356a83211bc6ca21fe3a8e39f4b5c1a3b8f85457fc2c0fb57be09935025": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Brown.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Eye_Brown.png"
+    ],
+    "d148deb20a31a76b2afbc09b9f91af2433918f8ccbde2ecffce5783ad396e5b0": [
+      "Quaternius_Nature_Village_GLB/nature/WoodLog_Moss.glb"
     ],
     "d2338ee402f63a8626995ff7e9b4c057ef45776621c8858e0d3402abcfa0a302": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Eyebrows_Regular.fbx"
@@ -491,9 +632,27 @@
     "d2beabf2bd0313e32c68dcdbb80dca371a6e994fabf96efa97128bf9f14fa57b": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Roughness.png"
     ],
+    "d329eaea58b06e4c098aeaf0e6954572f472bf8f79b9242816341aa3e203abb6": [
+      "Quaternius_Nature_Village_GLB/nature/Rock_Moss_4.glb"
+    ],
     "d366843ee7d9e9f37ec87a0e1c98c7f2e45573c08eeb80a51a6d9344e68cf288": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Dark_BaseColor.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Female_Dark_BaseColor.png"
+    ],
+    "d4c10e7867680b51cf401a952834eacab08174b45d5f00e5290f450795469fc8": [
+      "Vuena_CC0_Monsters_Owl_GLB/monsters/monster_03_ghost.glb"
+    ],
+    "d759e35f6cf5adc7eb7e3f70135cd2a808787fc36337a523015592ba840ccd6d": [
+      "Quaternius_Monsters_Bestiary_GLB/Spider.glb"
+    ],
+    "d802dcfaf6eb5c267157baec1e724371c092aebe160e216be9466d2074518384": [
+      "Quaternius_Nature_Village_GLB/nature/Rock_2.glb"
+    ],
+    "d96160192eca609b88890040e9e98e0d196a06e30189747f391ed639fff641c8": [
+      "Quaternius_Nature_Village_GLB/nature/BirchTree_1.glb"
+    ],
+    "dac08f4ffc81561ef8ea6c43dc345d760aafe9134a59d629e96c95f49ae7a20d": [
+      "Quaternius_Nature_Village_GLB/village/WoodenTorch_Fire.glb"
     ],
     "ddcc2dc4e18f6a6b850978ec993de901d62047e3c67550f00d0b585301febaac": [
       "kenney_animated-characters-protagonists/Models/GLB format/character-medium.glb"
@@ -508,11 +667,20 @@
     "e0dc086cfc9c20eff1449461146c070b061fa8126056e7a79f900214bfe598ae": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_Buns.fbx"
     ],
+    "e0f1a93739518b3547370d982f9b14bfb8cd5b10e87d6073c862b9bb1e28b0b4": [
+      "PolyHaven_Terrain_PBR_Textures/grass_rock_nor.jpg"
+    ],
     "e1b238d61b6e9d1d65cfef3444fe86da5d635ace9ef558b069a0412e84db81e0": [
       "Freesound_World_Audio_OGG/sfx_ui_click.ogg"
     ],
+    "e1c9862deef89f096c7d85dacf62aa9ce48089e5867d2bf632ed1e1733013349": [
+      "Quaternius_Monsters_Bestiary_GLB/Trex.glb"
+    ],
     "e2ab4c1a05eb2f709e9d6545f529ceab5d0cae1c560ddbdf8e51bf18c3702b33": [
       "kenney_animated-characters-protagonists/Skins/skater-feminine.png"
+    ],
+    "e36ebc1f869dfe4226b98b8b55c930aec5a69404961f1e00c7ffab862535e0f8": [
+      "PolyHaven_Terrain_PBR_Textures/earth_path_diff.jpg"
     ],
     "e44934ded6535de19e1e6857d81ad6bc4f7b2fbfcf610949fb051f768c9db4be": [
       "kenney_animated-characters-protagonists/Animations/GLB format/crouch.glb"
@@ -544,14 +712,23 @@
     "f1cd6862051117a0f55320c665bd2fe4796c26f735e3ea1840a77e90a1302e1a": [
       "kenney_animated-characters-protagonists/Animations/FBX format/punch.fbx"
     ],
+    "f270d908581df06e40add9ae094caab02193a24f29d477fd4912c384e72d9763": [
+      "Vuena_CC0_Monsters_Owl_GLB/animals/animal_owl.glb"
+    ],
     "f2efdf2b9d44137630ff4df01cfd9068fe3c3f8c2896c009860404ea17989dbf": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Eyebrows_Female.bin"
+    ],
+    "f3350f34273f076e0adbae0097c899f8f107131b4fcd38cae8c5bc1719f583fe": [
+      "Quaternius_Nature_Village_GLB/nature/Rock_Moss_1.glb"
     ],
     "f4c260118fead5cf6ef4b60e9ea0283880b8505800aa7d117252ec0807bffcec": [
       "kenney_animated-characters-protagonists/Animations/GLB format/shoot.glb"
     ],
     "f7b073ad629a0ca6da2fe2a1bfe0a5cbcf8f5fab7c364628189135737a7bf1f3": [
       "kenney_animated-characters-protagonists/License.txt"
+    ],
+    "f857d0391c663a15cd4995ab75f198854e5a3801a5cd650e62a41f9ac1b7af63": [
+      "Quaternius_Nature_Village_GLB/village/Chest_gold.glb"
     ],
     "f9eeefcd3a1516bc70aede8135cdb05dbc9d5b041fdd4618e315f28d9869179b": [
       "kenney_animated-characters-protagonists/Models/GLB format/character-large.glb"

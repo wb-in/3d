@@ -1,0 +1,18 @@
+{
+  "license": "CC0 (Poly Haven)",
+  "source": "https://polyhaven.com/textures",
+  "tags": [
+    "terrain",
+    "pbr",
+    "textures",
+    "grass",
+    "rock",
+    "cliff",
+    "mud",
+    "sky",
+    "hdri",
+    "cc0",
+    "jpg"
+  ],
+  "description": "Poly Haven CC0 512px PBR terrain maps (aerial_grass_rock, aerial_rocks_02, brown_mud_02) and 1K equirectangular sky dome."
+}
