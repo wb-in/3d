@@ -131,7 +131,7 @@ def reindex():
                      "sourceUrl": src, "license": me.get("license", ""), "tags": me.get("tags", []),
                      "description": me.get("description", ""), "totalOriginalFiles": m["totalOriginalFiles"],
                      "totalOriginalBytes": m["totalOriginalBytes"], "totalChunkFiles": m["totalChunkFiles"],
-                     "categories": cs, "createdAtIso": m.get("createdAtIso", ""),
+                     "categories": cs, "createdAtIso": m.get("createdAtIso", ""), "updatedAtIso": m.get("createdAtIso", ""),
                      "samplePaths": [e["originalPath"] for e in m["files"] if e["category"] in ("model_3d", "audio", "font")][:5]})
         rows.append(f"| [{n}]({n}/README_AI.md) | {me.get('description', '')[:110]} | {','.join(cs)} | "
                     f"{m['totalOriginalFiles']} | {mb(m['totalOriginalBytes'])} | {me.get('license', '?')} | {', '.join(me.get('tags', [])[:8])} |")
@@ -296,6 +296,35 @@ def verify(P=None):
     return errs
 
 
+
+def autometa(d):
+    """Fill missing pack.meta.json fields (packs uploaded by the AssetSync app have none)."""
+    me, m, ch = meta(d), manifest(d), False
+    cats = sorted({e["category"] for e in m["files"]})
+    if not me.get("tags"):
+        me["tags"] = sorted(set([t for t in re.split(r"[^a-z0-9]+", d.name.lower()) if len(t) > 2] + cats)); ch = True
+    if not me.get("source") and m.get("sourceUrl"): me["source"] = re.sub(r"\?.*$", "", m["sourceUrl"]); ch = True
+    if not me.get("description"): me["description"] = f"{m['totalOriginalFiles']} files ({', '.join(cats)})"; ch = True
+    if not me.get("license"):
+        for e in m["files"]:
+            if re.search(r"licen[sc]e", e["fileName"], re.I) and e["byteSize"] < 30000 and not e.get("dupeOf"):
+                try: t = read_entry(d.name, e, packs()).decode("utf-8", "ignore").lower()
+                except Exception: continue
+                lic = ("NON-COMMERCIAL (do not use)" if re.search(r"non-?commercial", t) else "CC0" if re.search(r"cc0|creative commons zero|public domain", t)
+                       else "CC-BY" if re.search(r"attribution|cc[- ]by", t) else "MIT" if "mit license" in t else "")
+                if lic: me["license"] = lic + " (auto-detected, verify)"; ch = True; break
+    if ch: jsave(d / "pack.meta.json", me)
+    return ch
+
+
+def restore_static(log):
+    """Repo-owned helper files; the app re-uploads its own copies on every sync, so put ours back."""
+    for src, dst in (("reassemble.py", "reassemble.py"), ("reassemble.sh", "reassemble.sh"), ("assets_README.md", "README.md")):
+        s, t = ROOT / "tools" / "static" / src, ASSETS / dst
+        if s.exists() and (not t.exists() or t.read_bytes() != s.read_bytes()):
+            shutil.copyfile(s, t); log.append(f"restored assets/{dst}")
+
+
 def cmd_guard(a):
     log = []
     # 1) ingest assets/_inbox (raw files/zips/folders dropped by AI or by you in the GitHub web UI)
@@ -333,6 +362,9 @@ def cmd_guard(a):
                 save_manifest(d, m)
     reload(); P = packs()
     # 3) integrity + orphans (orphans that are copies of real chunks are deleted)
+    for n, d in P.items():
+        if autometa(d): log.append(f"meta filled: {n}")
+    restore_static(log)
     errs = verify(P)
     refc = {hashlib.sha256((P[n] / c).read_bytes()).hexdigest() for n, d in P.items() for e in manifest(d)["files"] for c in e["chunkPaths"]}
     for x in list(errs):

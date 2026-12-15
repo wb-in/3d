@@ -10,11 +10,13 @@ permissions:
   contents: write
 concurrency:
   group: asset-guard
-  cancel-in-progress: false
+  cancel-in-progress: true   # newer push (e.g. next upload batch from the app) supersedes this run
 jobs:
   guard:
     runs-on: ubuntu-latest
     steps:
+      - name: Debounce (let multi-batch uploads from the AssetSync app finish)
+        run: sleep 60
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
@@ -28,6 +30,10 @@ jobs:
         run: |
           git config user.name "asset-guard[bot]"
           git config user.email "asset-guard@users.noreply.github.com"
+          git fetch origin main --quiet
+          if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
+            echo "Newer push detected - skipping; its own run will clean up."; exit 0
+          fi
           git add -A assets
           if git diff --cached --quiet; then
             echo "Nothing to clean."
