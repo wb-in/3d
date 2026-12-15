@@ -34,6 +34,7 @@
         "model_3d"
       ],
       "createdAtIso": "2026-12-15T07:19:00Z",
+      "updatedAtIso": "2026-12-15T07:19:00Z",
       "samplePaths": [
         "bush_berry.glb",
         "campfire.glb",
@@ -74,6 +75,7 @@
         "model_3d"
       ],
       "createdAtIso": "2026-12-14T21:39:48Z",
+      "updatedAtIso": "2026-12-14T21:39:48Z",
       "samplePaths": [
         "Adventurer.glb",
         "Animated Woman-nIItLV9nxS.glb",
@@ -117,6 +119,7 @@
         "sprite"
       ],
       "createdAtIso": "2026-12-14T21:43:11Z",
+      "updatedAtIso": "2026-12-14T21:43:11Z",
       "samplePaths": [
         "Universal Animation Library[Standard]/Unity/UAL1_Standard.fbx",
         "Universal Animation Library[Standard]/Unity/UAL1_Standard_RM.fbx",
@@ -162,6 +165,7 @@
         "sprite"
       ],
       "createdAtIso": "2026-12-14T21:46:41Z",
+      "updatedAtIso": "2026-12-14T21:46:41Z",
       "samplePaths": [
         "Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.gltf",
         "Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Male_FullBody.gltf",
@@ -200,6 +204,7 @@
         "sprite"
       ],
       "createdAtIso": "2026-12-14T21:34:54Z",
+      "updatedAtIso": "2026-12-14T21:34:54Z",
       "samplePaths": [
         "Animations/FBX format/attack.fbx",
         "Animations/FBX format/crouch.fbx",
