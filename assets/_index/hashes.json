@@ -1,0 +1,521 @@
+{
+  "schema": 1,
+  "note": "sha256 -> known stored locations. Used by the duplicate guard.",
+  "hashes": {
+    "00899e7d2cceebab8c07456ca1c25e54e441eb271bb3427c3d12e371c2ef5189": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_Beard.fbx"
+    ],
+    "01c5c2ededd8b164274147ee8713a7a68cf74cd699fad6b969ce5e37c1b7b686": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_Buzzed.fbx"
+    ],
+    "0220ea93dfdb92cecf475657c35a1fb61ca7f4140465afe028e43762055e96ad": [
+      "kenney_animated-characters-protagonists/Animations/GLB format/walk.glb"
+    ],
+    "05120793555ee10de54ee674bea79b39d2a7dcc8c0ca84654edc82bf3662a38d": [
+      "kenney_animated-characters-protagonists/Animations/GLB format/attack.glb"
+    ],
+    "0727e7b236eeea4115531e07aeb2bb7690c1a58155f743bbf54282944fb97ea9": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Unity/Superhero_Female_FullBody.fbx"
+    ],
+    "078e459440ae30ce6aa186f5fc1a5db075f308387c34eec4ada8c8f538ae2646": [
+      "Ultimate_Modular_Women_Pack-glb/Worker.glb"
+    ],
+    "08d72eb26918772a3ae0feb0388aa330a98fc895349299d8c4c6874268ee01bc": [
+      "kenney_animated-characters-protagonists/Animations/FBX format/death.fbx"
+    ],
+    "096a7a4ea5bcadc588f4c1e95f04b3461f8a20f3643a0308cfd23e81e180ab32": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_BuzzedFemale.gltf"
+    ],
+    "0b77f8b11ff84e58fa621b0697d6226bfdc2c826870de1f33d301fde11038943": [
+      "kenney_animated-characters-protagonists/Animations/FBX format/kick.fbx"
+    ],
+    "0f4beaf0fe360a7732e58bbe3dbf60a2422367fbea60cb9ea4add968f383268e": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/License_Standard.txt"
+    ],
+    "1005c97901cc6eb09d0d9f8b11fb2a692f1dab90229498b27cd50b87c48f96e8": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Eyebrows_Regular.fbx"
+    ],
+    "11b8092c27f17b329210d057eb69019d73130154b45a396b32801975099ffdf5": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Regular.bin"
+    ],
+    "12aece21fecd08fb079d2fa390faa40c705e26ea8f779b5005b8bf6cbe501837": [
+      "Ultimate_Modular_Women_Pack-glb/Suit.glb"
+    ],
+    "130bb5c3dc661bc1f01cdcfd27440693b1863b9544ce5d8e025ed6947a2eb706": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_SimpleParted.fbx"
+    ],
+    "13996da35c7afbf8cb5097da37207ee5b7c2e2904d4ab9e2ace9843030fff8d5": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Long.bin"
+    ],
+    "160e6b52e6e696fe363e64ea126b0c49bb410e558808f6a96b18322d519f8448": [
+      "kenney_animated-characters-protagonists/Models/FBX format/character-large.fbx"
+    ],
+    "172f230aae0d4366c3cfc0402b2e6d1811b11f8487344bff28605eeacac1558d": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_2_Normal.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/Normals Unity - Godot/T_Hair_2_Normal.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/T_Hair_2_Normal.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_2_Normal.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Textures/Normals Unity - Godot/T_Hair_2_Normal.png"
+    ],
+    "173aba7ebb1cda1252d2e96e1310dd90248746a9cc167936be2d5f289527be39": [
+      "Ultimate_Modular_Women_Pack-glb/Witch.glb"
+    ],
+    "18835fef534eede635b081ee7fe647d01a885550a591d2e6bf071010906167d8": [
+      "kenney_animated-characters-protagonists/Models/FBX format/character-medium.fbx"
+    ],
+    "1ad4c7a7329801a6bd22b5f7238f25e5c219595e69e39dabbbf6da251405e8ab": [
+      "Aetheria_LowPoly_World_Props_GLB/ruin_pillar.glb"
+    ],
+    "1b1e55db79d3ddf68c419e892a342c46e1073195e52355f4e7b63cfa2711a60e": [
+      "kenney_animated-characters-protagonists/Models/GLB format/character-small.glb"
+    ],
+    "1e3ea29e18a13602c76c63571ca66817741efb91adf0a2a39dc355480341c290": [
+      "Aetheria_LowPoly_World_Props_GLB/water_lake.glb"
+    ],
+    "1f9ac00f442c4342fae060150a2cfb5a825f7e3b6e8ffd8ce01044e4fe31f7c9": [
+      "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Unity_Setup.png"
+    ],
+    "206f14b69e05758425278f074eb61a730bfe40250e7cc30e0c433ab0b05342c7": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_Long.fbx"
+    ],
+    "214dff8981ab87319b2acfaf1ad9143db020989afa14896a0d70048a667e17e3": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Hair_2_Normal.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Textures/T_Hair_2_Normal.png"
+    ],
+    "21b32d912da3cb93426d974fb945e86f5b2e86970acd2ce89905e0fbf9f1dcc2": [
+      "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Unity/UAL1_Standard.fbx"
+    ],
+    "23017b9a2cf917b599f7ff522e5412c6af4752c9db41beaba2142e41f93d2dd7": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_Buzzed.fbx"
+    ],
+    "268fd531d2c2ac321783d36fcf106d15c5c76e8923eec2c8704d5fe9de953589": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Long.bin"
+    ],
+    "2714595320ca9d7f4a8736e8224796054e684a8489d699856233419bc995e902": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_Beard.fbx"
+    ],
+    "2724f6fa8456c63941ebd7d734e7403d9ebdf5a93f3c91e300f400739c38d97e": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_Long.fbx"
+    ],
+    "27e2c63e8f98c79fb600268ffcc92b36c621b8653b5a7dcbadb08328f3f887a9": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Long.gltf"
+    ],
+    "29ca47ba6d5bfec3682bb8b266d67aa5f724dc1108132403a7b91436a077342d": [
+      "kenney_animated-characters-protagonists/Skins/cyborg-feminine.png"
+    ],
+    "2bb3593575e21c9af39a53e48c42c1314b0a894e9577f3f14abffcb145cd56c5": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Buns.gltf"
+    ],
+    "320ecfca92011e7c27baa9e195d5f1003ee3ad78e7b6190b9791d124206862e5": [
+      "kenney_animated-characters-protagonists/Skins/Source/skater-feminine.svg"
+    ],
+    "333743b52885214b428b0ac53b7cb6a125fee87a9714c6380e00c53a61d06413": [
+      "kenney_animated-characters-protagonists/Animations/GLB format/punch.glb"
+    ],
+    "33c75a91de0734e4679427735117a6e7e97f0a150ab0431b16108456b0a63254": [
+      "Aetheria_LowPoly_World_Props_GLB/timber_log.glb"
+    ],
+    "3645858289beb51643155a924e5148735dd5fe226230532936375c06ba829dec": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Normal.png"
+    ],
+    "38e4e6429d8af5849bb23e9585266f8c17dfe3e987bda89dec58f606aaedcf31": [
+      "Ultimate_Modular_Women_Pack-glb/Adventurer.glb"
+    ],
+    "3a8220a485b33d05d879115a50697728b45a151781106033afb8b8c243fca208": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.bin"
+    ],
+    "3b90600cbd90d1e8b39bcb0befee4333388003a82af9d0ff00825d144cf99373": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Female_Normal.png"
+    ],
+    "3e2935470910a093ab696e28502eac0ae6248c288e0ae0b32077bbbc23a2d065": [
+      "kenney_animated-characters-protagonists/Skins/Source/cyborg-feminine.svg"
+    ],
+    "3f30e5a7b0fc6d04d2980a4e937cc5e4b03ca923c9247869168ef13e1b40b747": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_BuzzedFemale.gltf"
+    ],
+    "419f96dbb8811511e2d515bcdabc085ff2f219ec7b8b4e91050a84cba6888fe9": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Ligh.png"
+    ],
+    "434c62e704037b5d2a12a0c7237513617806fc6cf53d67608f120b0908dd3396": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Eyebrows_Regular.bin"
+    ],
+    "43752a4c8f2464eb2494a8ab179bf7ad237638a3d47fb3de0a38361db40e1451": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Buzzed.gltf"
+    ],
+    "459003f9745853ae562a85506a2b94dd56515c1f37728f9fa3d2ce1a3e4cd92f": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Male_FullBody.bin"
+    ],
+    "45bc722046efc633090650bd43bfc5394c24712cb06ecff94f1e91a61838c90a": [
+      "kenney_animated-characters-protagonists/Animations/GLB format/idle.glb"
+    ],
+    "45cfb65bedb6984510b15cadf12e55c872961380228d971d1e434af438e70f8b": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_Buzzed.fbx"
+    ],
+    "48fcdac8751e85c1d08ac9ff25b5c4d649e5b5d450d37ad8743b9f111a3a7e04": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_BuzzedFemale.bin"
+    ],
+    "49e317a075b33107a612e44d583e3b44fb379b5d05ee87fe4d8000df77ebad29": [
+      "Aetheria_LowPoly_World_Props_GLB/crate_supply.glb"
+    ],
+    "4e00eb2d8196cebacd027e3360b9da6431d8915e27e1b5262c14f20eaaa6dced": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Female_Roughness.png"
+    ],
+    "4f6d4c010201278483da8d6d46ec40e3beb8d9e679ec2139bed216c561bccd38": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Buns.bin"
+    ],
+    "5079fd95603bdd34700abd42ca6bcf43b615929f29134822aeb63a3a8bb3400c": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Roughness.png"
+    ],
+    "50b0cd5ca91c1bbed42d15dba159977e8bca1aa8f0b360401aaecda9b5c3ded6": [
+      "kenney_animated-characters-protagonists/Skins/Source/skater-masculine.svg"
+    ],
+    "51e15acb0eec4397e491126423e58f3e4fd85acba41daccbed1170adbe45a44f": [
+      "kenney_animated-characters-protagonists/Sample.png"
+    ],
+    "52da1303f33042b361e937e0a7a5baba09d4fcf05d92b42a07f17c1e4a29fc52": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Eyebrows_Regular.fbx"
+    ],
+    "548cb35f9216ffa0e38530a79e1a383cec13b241dd114125e054145bc1abe375": [
+      "kenney_animated-characters-protagonists/Skins/adventurer.png"
+    ],
+    "55b9782bc22a10e7b36e8e1bde9021ce7d8b4a3a9584aa807d1fea0c3f78c561": [
+      "kenney_animated-characters-protagonists/Models/FBX format/character-feminine.fbx"
+    ],
+    "5600fb2cd2fc8f6bdd76d48519289c946a14c968008b3712b54c53d04edb80fc": [
+      "Aetheria_LowPoly_World_Props_GLB/quest_beacon.glb"
+    ],
+    "56993ecd73d86a5ada6323f5265ca25e236b331b3ab68f8b81e3052064346a53": [
+      "kenney_animated-characters-protagonists/Skins/Source/adventurer.svg"
+    ],
+    "56f8d5f798add0e953ac6a8fb5aec73cce0792ed0fc1a71b411e2265523e2580": [
+      "kenney_animated-characters-protagonists/Models/FBX format/character-small.fbx"
+    ],
+    "57c6359703a37e346ee38a9c7ba55c8dee761c0a02da99847d06f5a91728f3cc": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_SimpleParted.bin"
+    ],
+    "57fd0ad8c96a4d01b38769637e066cecaa285b456f6e48ce00863754a457affb": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/Normals Unity - Godot/T_Hair_1_Normal.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/T_Hair_1_Normal.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_1_Normal.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Textures/Normals Unity - Godot/T_Hair_1_Normal.png"
+    ],
+    "5a5f5de6f18e9c91cdbc40eb26319ec85cc45070bc00965bc2737beb4b2984ea": [
+      "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Unity/UAL1_Standard_RM.fbx"
+    ],
+    "5b226ec4d3f5e7794b8034db70e930e869abe08db3665b023b37a7cbdcca5a7c": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_BuzzedFemale.fbx"
+    ],
+    "5d4b5452ff879ed1d516694be57d1106c070c7133e747a8c9432b01ebf20e908": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buzzed.bin"
+    ],
+    "5e98acd3561c814127326fdc78e74f20dfa1c3397760006d17ebaea4c8d7a24d": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_SimpleParted.fbx"
+    ],
+    "663d262b2c08c9a8a36dc1a4832c2662f3f2b6ac1000cb74bb2fff0acaa529a7": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Eyebrows_Female.fbx"
+    ],
+    "675541ea0dfc95fe125264bc8c59eee543269469b4793ba7c20e6df58709f4c0": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_Beard.fbx"
+    ],
+    "68ac2de373ef913bb6045bd4339503dcb0285be695bbe5fe2d96c347371c362b": [
+      "kenney_animated-characters-protagonists/Animations/GLB format/kick.glb"
+    ],
+    "69591853d817488edaa8fd9bf8fc1d821eaeaf789f8627b3cd23b41c4ed67997": [
+      "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard.glb"
+    ],
+    "6a34267233587ccd3a0e0fb0582a4c8aa37720cc65d5c549abdf3839fbbe9991": [
+      "kenney_animated-characters-protagonists/Animations/FBX format/walk.fbx"
+    ],
+    "6d01f55c6e4c49a2c9963e147e561945ae2c83958c8ca667d90a6bffdbfac061": [
+      "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/License.txt"
+    ],
+    "6e026957d1c445cf44ec1f0e5c00943079b748242c609a43bd42a3f63153e43e": [
+      "Aetheria_LowPoly_World_Props_GLB/campfire.glb"
+    ],
+    "6e709c691d4feccda9788df917bf9604e751f02da21cee2bc81bcc3d26b3b580": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buzzed.gltf"
+    ],
+    "6eac7a8194dd01647efbd940faa92bbb1c3ec5bc32cb8f6a9bc03d2c122f13fd": [
+      "kenney_animated-characters-protagonists/Animations/FBX format/attack.fbx"
+    ],
+    "6f1ab9bc997b01311dc0635ee165edfe27bd9715222718bc4cf4265e10b933af": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_BuzzedFemale.bin"
+    ],
+    "6f8680e5c9afe2c23a30ca093a97601e2a08715f7fe13ab1bb94600031687092": [
+      "Ultimate_Modular_Women_Pack-glb/Sci Fi Character.glb"
+    ],
+    "703d20f529f7bc46763c4abc59db7df636d1a018e74e348c53341b4a1083608b": [
+      "Ultimate_Modular_Women_Pack-glb/Medieval.glb"
+    ],
+    "7074ebfdd6965680cbf4f2f1a6727935970b238aad0bf8785c60083e853b32c5": [
+      "Aetheria_LowPoly_World_Props_GLB/terrain_world.glb"
+    ],
+    "743f811857db0b950f3ad09a0733dfa4888801ead332313ca25becea14c54f8d": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Female_Light_BaseColor.png"
+    ],
+    "7612975d40a7520f5a3ca4df19685a88da37ecd3e5c7d10b198a2265baf98047": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_SimpleParted.fbx"
+    ],
+    "773515aff299de98f621b769e3ad1ac5552eed54ea686791f75000014911e203": [
+      "kenney_animated-characters-protagonists/Visit Kenney.url"
+    ],
+    "77cbb6838bf207fc948848ddb389ea43d4bb30c52ec62c5a2fc84bbf35c88c52": [
+      "Ultimate_Modular_Women_Pack-glb/Punk.glb"
+    ],
+    "781cf9b719d75a9f8d73881d2ca0713fe580d774edc96adaded392aad37a72b7": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Beard.bin"
+    ],
+    "78ca7eef902206a47c48370445ef3d0ef04fe912dbc3fc688caab5396c7063c5": [
+      "Aetheria_LowPoly_World_Props_GLB/tree_pine.glb"
+    ],
+    "79344418d754a59730b79d1874752e9592143db34abe8adf138fa9a92a4768e9": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Unity/Superhero_Male_FullBody.fbx"
+    ],
+    "7a450832ca276c3d8299acaf78cd83c53b4290d79375c85266286ef617932e46": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Female.bin"
+    ],
+    "7aed63aeace79f98ffea5d61572de06e9e853cc65325b37f4b8bbc26e11bd516": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_BuzzedFemale.fbx"
+    ],
+    "80013b9791ce12c65fbe693cf669b02ef5c38091c653bf13b9415d2d8380e0ce": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Beard.gltf"
+    ],
+    "811606cc84f0bfdefa2e6f1396f3d94c35138308a96d78a4f447b2e7dfc6ed6c": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buns.bin"
+    ],
+    "84933b9356eb69987e0e07f7fb187c04fbc6ba0639f742868d662e31abf5fcda": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Preview.png"
+    ],
+    "84be5ef26b07905fa7e196e943c9807bf84138c3a71d87f51c6fd57b85c48c34": [
+      "kenney_animated-characters-protagonists/Visit Patreon.url"
+    ],
+    "8984a0ddd618504ef013edb8ba97a6a3ad9e44ea04bd7cd9cdd7c9e3cf131b57": [
+      "Aetheria_LowPoly_World_Props_GLB/tree_oak.glb"
+    ],
+    "89992fc7a5319df6f2908e44a3b694329fac4b500629a573224702e5fdd16f77": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Buzzed.bin"
+    ],
+    "8a4decd4e28cd500c4023d453e83a13f1eb37aa53d3e5ea55675569aafbd2a0e": [
+      "kenney_animated-characters-protagonists/Animations/GLB format/run.glb"
+    ],
+    "8a9e7bf4ba09c172aef34b1e79d2447c7a9022b4253c9c9ac7ea689fe23279d0": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_Buns.fbx"
+    ],
+    "8df8a98f513dd2236789992f575dbab9552a724e6dd9ce9d2e061690eccfa439": [
+      "Ultimate_Modular_Women_Pack-glb/Soldier.glb"
+    ],
+    "8fde3e49385c3b3dc214bfe2bc61dde6f873a06f57cab9b245c8fc2543bc7496": [
+      "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Godot_Setup.png"
+    ],
+    "94500e2e37e09efc8b8b920b8c6437ef1c76ca35863992b82d0d5de6e77122e9": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Long.gltf"
+    ],
+    "9550d99d6eafdcf1cc7468c58573d9556d7eec71fc111bd8e3a3b8a7ee79afaf": [
+      "Aetheria_LowPoly_World_Props_GLB/obelisk_shrine.glb"
+    ],
+    "9b25cf9200216eb754b79cf4c63b5380c419780788322f3c57cdd2b3e02679a6": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Male_Normal.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/Normals Unity - Godot/T_Superhero_Male_Normal.png"
+    ],
+    "9cd829fc58b232b0c1e713518ff9afb0b47efd16422f1b78e898ddf7c0c3f948": [
+      "Aetheria_LowPoly_World_Props_GLB/rock_boulder.glb"
+    ],
+    "9d24b43ac63197c3c242349d54d599d7d8dd5bdee6e7ce37847224f3ff1fb14d": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Eyebrows_Female.gltf"
+    ],
+    "9ec086288be9d01964e0d006cd0f29c5f00d067542de846cfb7147af18d79155": [
+      "Aetheria_LowPoly_World_Props_GLB/bush_berry.glb"
+    ],
+    "9ed61f7726a54fe346a78b9e5a18905d8e2b88f86235d97f53cd207a26f3f8c7": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/Normals Unity - Godot/T_Eye_Normal.png"
+    ],
+    "a2212729826b718e59e698211ed3951c22459b48733b1ee6a24fac0abf74dca8": [
+      "Ultimate_Modular_Women_Pack-glb/Animated Woman.glb"
+    ],
+    "a6522fe53d15de21130a957d1bf2b8a9a58d4e4e9a12af646645b667a9bb2d17": [
+      "Ultimate_Modular_Women_Pack-glb/Animated Woman-nIItLV9nxS.glb"
+    ],
+    "a74aa37050f26fe336e7dbe5d1e9f01942879dd541c67be2f836633529bc68b7": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Eye_Normal.png"
+    ],
+    "a8fd86d091e20fde9411248eea913738618dd608ec604c57b9e7a605d9571dd3": [
+      "kenney_animated-characters-protagonists/Animations/FBX format/crouch.fbx"
+    ],
+    "a91059d18fad4bd3af7546a4226976d8a2139eb82c3fe0790a1c5287c6ac6ed8": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Eyebrows_Regular.gltf"
+    ],
+    "aa2b2d543fd61b6b781ffc23c173eda4baeb026dabb53af5ff3e781ba77ecf68": [
+      "kenney_animated-characters-protagonists/Skins/criminal-masculine.png"
+    ],
+    "adedf28000a0716f689b009a70314506fc62f827498f77ba852acb5610f3f3f4": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.gltf"
+    ],
+    "aeaf9e9e4eb786660d1a2783d95afc093e85c8386fbdeaeb9fb91fdb666e2955": [
+      "Aetheria_LowPoly_World_Props_GLB/cottage_medieval.glb"
+    ],
+    "aeb3a606d8b9b1818025dbf6b4640ff33f14b0e9676f3cbfe410321e1a1d6a5d": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_BuzzedFemale.fbx"
+    ],
+    "af954ddf85466f5c1c7b9dcd5e9efe94d5c00d50a2f0fb9119e6cb365a824811": [
+      "Aetheria_LowPoly_World_Props_GLB/chest_loot.glb"
+    ],
+    "b2e4b0fc7ab3c619e7f37d36545633ad32d2e8b8f89e1431589421294ad5568e": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Unreal-Engine-README.txt"
+    ],
+    "b62fe3b8d09d3d14caca88255d7002108caa6063405658940b2b4807f1fc081a": [
+      "kenney_animated-characters-protagonists/Animations/GLB format/jump.glb"
+    ],
+    "b88429077a7a1af5d3f55f43cfd8ce0f7441b4f6f7bb15a8070d7ed15d275f74": [
+      "kenney_animated-characters-protagonists/Animations/FBX format/jump.fbx"
+    ],
+    "b95b529111d74351bc1a0bcb73f4d5ff812d54de31144c52a7d836deb49429ab": [
+      "kenney_animated-characters-protagonists/Skins/Source/criminal-masculine.svg"
+    ],
+    "bc7aa863bd22ab0a995cd838cceb4d3a5186ee54ee2fb0108fad85d20c057e6e": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_BaseColor.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_BaseColor_png.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Hair_1_BaseColor.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/T_Hair_1_BaseColor.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_1_BaseColor.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Textures/T_Hair_1_BaseColor.png"
+    ],
+    "bcbdcfc1caa8981b66efa16b93d0a7e2e277ccfa792c5c705878b7a7022bd3fd": [
+      "kenney_animated-characters-protagonists/Animations/GLB format/death.glb"
+    ],
+    "be684571ed655a1b892c2c07e6e2aeca053b606c442d34004adaf1d944090d01": [
+      "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard_RM.glb"
+    ],
+    "bf2f46ef5808665ef31082f787bc68c51ff063e81b76ca1a51ac86a9ae723be7": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Beard.bin"
+    ],
+    "c2c64e659943c634f538329ea0904f7902ab4194d0aaae77ac486d236171d00c": [
+      "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Unreal_Setup.png"
+    ],
+    "c70dabf48574cda55644d556beae1ee7cf1bdcf68a50d259d20f2f2358f27991": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Male_Roughness.png"
+    ],
+    "c7b399c69074200879887cbddda8f96dfd942538aea7c5f523f7b46bd70f9d1d": [
+      "Aetheria_LowPoly_World_Props_GLB/ore_crystal.glb"
+    ],
+    "c8a24e0294376ee5a195c56752a13310e1c0b5f8588a4db50e094120e3e4cc74": [
+      "kenney_animated-characters-protagonists/Animations/FBX format/idle.fbx"
+    ],
+    "c91ef54606aad25a9d1191deaba90cb411c0067d8cef262b2f4819f242e5b365": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Beard.gltf"
+    ],
+    "cb45536c0e8c2b715732d9a75a33849239ca5e788c7dee4e17998daa0986fdfc": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_Buns.fbx"
+    ],
+    "cbdd6f509ec8f1021361b53da6fa1a077b95762ebc8bc2d8acae59bb0cb263c1": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buns.gltf"
+    ],
+    "ccd02718886b5a57f10f0a8911a38cfe10c36880e1d6dfa3445923fba32d2a72": [
+      "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/README.txt"
+    ],
+    "ce6c666d00bcca2baa0c58d0442505f90f8feff952592effc4697a2341e9e56d": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_SimpleParted.gltf"
+    ],
+    "ced6afcce12cc72a27e30fc06880401aff2b3fe883a01739299a5b49e5f7509e": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Regular.gltf"
+    ],
+    "cf922460b43ccd31e983e34db05514c9d451dd2f9cdd01a843978e797719f859": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Normal.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/Normals Unity - Godot/T_Superhero_Female_Normal.png"
+    ],
+    "d08e3356a83211bc6ca21fe3a8e39f4b5c1a3b8f85457fc2c0fb57be09935025": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Brown.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Eye_Brown.png"
+    ],
+    "d2338ee402f63a8626995ff7e9b4c057ef45776621c8858e0d3402abcfa0a302": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Eyebrows_Regular.fbx"
+    ],
+    "d2547c3e508ee7c03325792ef87af2de659f6fb79f93df4528479276588b4c56": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_Long.fbx"
+    ],
+    "d2beabf2bd0313e32c68dcdbb80dca371a6e994fabf96efa97128bf9f14fa57b": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Roughness.png"
+    ],
+    "d366843ee7d9e9f37ec87a0e1c98c7f2e45573c08eeb80a51a6d9344e68cf288": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Dark_BaseColor.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Female_Dark_BaseColor.png"
+    ],
+    "ddcc2dc4e18f6a6b850978ec993de901d62047e3c67550f00d0b585301febaac": [
+      "kenney_animated-characters-protagonists/Models/GLB format/character-medium.glb"
+    ],
+    "dec30f8ca7c3cc9594ca0588612ec850a679906cbfbb3c26592c5f7b8fe2055b": [
+      "kenney_animated-characters-protagonists/Skins/skater-masculine.png"
+    ],
+    "df680cbc1967a61e85998bfafb8f7bc0a36dd604bb3266486c4b06b1a184bb45": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Male_Dark.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Dark.png"
+    ],
+    "e0dc086cfc9c20eff1449461146c070b061fa8126056e7a79f900214bfe598ae": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_Buns.fbx"
+    ],
+    "e2ab4c1a05eb2f709e9d6545f529ceab5d0cae1c560ddbdf8e51bf18c3702b33": [
+      "kenney_animated-characters-protagonists/Skins/skater-feminine.png"
+    ],
+    "e44934ded6535de19e1e6857d81ad6bc4f7b2fbfcf610949fb051f768c9db4be": [
+      "kenney_animated-characters-protagonists/Animations/GLB format/crouch.glb"
+    ],
+    "e559d8f874c8b91de88480238a46e7fa0224d115ff3538a8d7a213d7e308b433": [
+      "kenney_animated-characters-protagonists/Preview.png"
+    ],
+    "e635461fc8dace85ec67a7f7941e949a7c3f108b51ae4d2da1557e6e01749df8": [
+      "kenney_animated-characters-protagonists/Animations/FBX format/run.fbx"
+    ],
+    "e7fcea214ecf8855afbf910b50de6f9c7d1decfb71ca28bad8a4481452dafeb4": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Male_FullBody.gltf"
+    ],
+    "ea6a6d1a3deddcf24b984684543c53693425560e670957e8486b4d2ba7b345dc": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Eyebrows_Female.fbx"
+    ],
+    "ec294eb3dbe1b2027090e336255fa34ade5f2182c8964530404f3af7ad45939e": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Female.gltf"
+    ],
+    "ecd7c81959f3985d6254458a440daaaa18a8bfbb1dbe111c68a04a72374d54db": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_SimpleParted.bin"
+    ],
+    "f1cd6862051117a0f55320c665bd2fe4796c26f735e3ea1840a77e90a1302e1a": [
+      "kenney_animated-characters-protagonists/Animations/FBX format/punch.fbx"
+    ],
+    "f2efdf2b9d44137630ff4df01cfd9068fe3c3f8c2896c009860404ea17989dbf": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Eyebrows_Female.bin"
+    ],
+    "f4c260118fead5cf6ef4b60e9ea0283880b8505800aa7d117252ec0807bffcec": [
+      "kenney_animated-characters-protagonists/Animations/GLB format/shoot.glb"
+    ],
+    "f7b073ad629a0ca6da2fe2a1bfe0a5cbcf8f5fab7c364628189135737a7bf1f3": [
+      "kenney_animated-characters-protagonists/License.txt"
+    ],
+    "f9eeefcd3a1516bc70aede8135cdb05dbc9d5b041fdd4618e315f28d9869179b": [
+      "kenney_animated-characters-protagonists/Models/GLB format/character-large.glb"
+    ],
+    "f9f4f2fb3eeeefb0b6f0fdef38b0770fd6607640c1c680b8139dd76697e9f9b3": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_2_BaseColor.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_2_BaseColor_png.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Hair_2_BaseColor.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/T_Hair_2_BaseColor.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_2_BaseColor.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Textures/T_Hair_2_BaseColor.png"
+    ],
+    "fae75d689095ad7f9c728adecf89ee3cc0094da3b34fd55f832cbfaf080ab627": [
+      "kenney_animated-characters-protagonists/Animations/FBX format/shoot.fbx"
+    ],
+    "fccb1043cfa5fd3c00c228496702a2b2d6fe8848364b5292dd1f1d52045c35da": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Eyebrows_Female.fbx"
+    ],
+    "fd4530bb696a083ac7f9c2f685b4bb15d91150040e76c905db591c7644b4aa87": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Hair_1_Normal.png",
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Textures/T_Hair_1_Normal.png"
+    ],
+    "fe0f354d7f95d83d38e15c60794dcc063fa4d60550706f3d7ba51491cdc07c56": [
+      "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_SimpleParted.gltf"
+    ],
+    "fe60ec103e17295503ed9848876ea96fe297d7104e4266702f36816ec18a73e1": [
+      "kenney_animated-characters-protagonists/Models/GLB format/character-feminine.glb"
+    ]
+  }
+}

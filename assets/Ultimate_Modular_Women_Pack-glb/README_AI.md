@@ -1,26 +1,17 @@
-# Asset Pack: Ultimate_Modular_Women_Pack-glb
+# Ultimate_Modular_Women_Pack-glb
 
-- **Source URL:** https://static.poly.pizza/list/aCBDXDdTNN-glb--54521596.zip
-- **Original Files:** 10
-- **Original Size:** 14.97 MB
-- **1 MB `.txt` Chunks:** 30
-- **Encoding:** `base64-concat` (each `.partNNNN.txt` is < 1 MB)
+10 stylized animated female characters (adventurer, witch, soldier, punk, sci-fi, medieval, suit, worker) as GLB.
 
-## Reassemble Original Files & Folder Structure
+- License: CC0 (Quaternius, via poly.pizza)
+- Source: https://poly.pizza/bundle/Ultimate-Modular-Women-Pack-aCBDXDdTNN
+- Tags: character, woman, female, humanoid, animated, rigged, adventurer, witch, soldier, punk, scifi, medieval, npc, glb, quaternius, cc0
+- Files: 10 (14.97 MB)
+
+## Get files (never reassemble the whole pack)
 ```bash
-python3 ../reassemble.py --pack . --out ./reconstructed
+python3 tools/assetkit.py search ultimate <word>
+python3 tools/assetkit.py get Ultimate_Modular_Women_Pack-glb "<glob>" -o game/assets/
 ```
 
-## File Inventory by Category
-### model_3d
-- `Adventurer.glb` (1.51 MB, 3 chunks)
-- `Animated Woman-nIItLV9nxS.glb` (1.42 MB, 3 chunks)
-- `Animated Woman.glb` (1.46 MB, 3 chunks)
-- `Medieval.glb` (1.52 MB, 3 chunks)
-- `Punk.glb` (1.41 MB, 3 chunks)
-- `Sci Fi Character.glb` (1.60 MB, 3 chunks)
-- `Soldier.glb` (1.63 MB, 3 chunks)
-- `Suit.glb` (1.47 MB, 3 chunks)
-- `Witch.glb` (1.52 MB, 3 chunks)
-- `Worker.glb` (1.43 MB, 3 chunks)
-
+## Folders (count, size, types)
+- `./` 10 files, 14.97 MB, glb

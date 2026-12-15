@@ -1,134 +1,24 @@
-# Asset Pack: Universal_Base_Characters_Standard
+# Universal_Base_Characters_Standard
 
-- **Source URL:** https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/3822259/15861669?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=3edfcce40115d057d0b5606758e7e9ee%2F20261214%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261214T214543Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=fd73d61f1af1b0121033b81ed5c2c8e6d48c9f746cadf50b03fde8c95848e541
-- **Original Files:** 112
-- **Original Size:** 126.43 MB
-- **1 MB `.txt` Chunks:** 263
-- **Encoding:** `base64-concat` (each `.partNNNN.txt` is < 1 MB)
+Rigged base humanoid characters (superhero male/female) + 8 hairstyles/eyebrows (origin-at-0 or head-bone rigged) + PBR textures. Pair with Universal_Animation_Library_Standard.
 
-## Reassemble Original Files & Folder Structure
+- License: CC0 (Quaternius, Standard free version)
+- Source: https://quaternius.com
+- Tags: character, humanoid, male, female, superhero, rigged, hair, hairstyle, eyebrows, beard, textures, pbr, godot, unity, unreal, gltf, fbx, quaternius, cc0
+- Files: 112 (126.43 MB)
+
+## Get files (never reassemble the whole pack)
 ```bash
-python3 ../reassemble.py --pack . --out ./reconstructed
+python3 tools/assetkit.py search universal <word>
+python3 tools/assetkit.py get Universal_Base_Characters_Standard "<glob>" -o game/assets/
 ```
 
-## File Inventory by Category
-### data
-- `Universal Base Characters[Standard]/Base Characters/Unreal-Engine-README.txt` (289 B, 1 chunk)
-- `Universal Base Characters[Standard]/License_Standard.txt` (806 B, 1 chunk)
-
-### model_3d
-- `Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.gltf` (30.9 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Male_FullBody.gltf` (30.3 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Base Characters/Unity/Superhero_Female_FullBody.fbx` (982.9 KB, 2 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Unity/Superhero_Male_FullBody.fbx` (807.5 KB, 2 chunks)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Eyebrows_Female.fbx` (71.9 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Eyebrows_Regular.fbx` (46.0 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_Beard.fbx` (47.3 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_Buns.fbx` (132.2 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_Buzzed.fbx` (44.0 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_BuzzedFemale.fbx` (42.0 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_Long.fbx` (122.1 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_SimpleParted.fbx` (61.2 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Eyebrows_Female.fbx` (71.8 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Eyebrows_Regular.fbx` (46.2 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_Beard.fbx` (47.4 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_Buns.fbx` (131.3 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_Buzzed.fbx` (43.7 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_BuzzedFemale.fbx` (42.0 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_Long.fbx` (120.7 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_SimpleParted.fbx` (60.5 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Eyebrows_Female.gltf` (2.8 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Eyebrows_Regular.gltf` (2.0 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Beard.gltf` (2.0 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Buns.gltf` (2.2 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Buzzed.gltf` (2.0 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_BuzzedFemale.gltf` (2.1 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Long.gltf` (2.0 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_SimpleParted.gltf` (2.0 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Eyebrows_Female.fbx` (189.9 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Eyebrows_Regular.fbx` (164.7 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_Beard.fbx` (165.8 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_Buns.fbx` (253.3 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_Buzzed.fbx` (162.0 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_BuzzedFemale.fbx` (160.6 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_Long.fbx` (243.6 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_SimpleParted.fbx` (177.4 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Female.gltf` (24.5 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Regular.gltf` (22.6 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Beard.gltf` (22.6 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buns.gltf` (23.2 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buzzed.gltf` (22.6 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_BuzzedFemale.gltf` (23.2 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Long.gltf` (23.3 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_SimpleParted.gltf` (22.6 KB, 1 chunk)
-
-### other
-- `Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.bin` (967.6 KB, 2 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Male_FullBody.bin` (703.2 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Eyebrows_Female.bin` (65.7 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Eyebrows_Regular.bin` (26.0 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Beard.bin` (24.7 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Buns.bin` (128.7 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Buzzed.bin` (19.4 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_BuzzedFemale.bin` (19.4 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Long.bin` (113.3 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_SimpleParted.bin` (31.3 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Female.bin` (98.2 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Regular.bin` (42.6 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Beard.bin` (40.4 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buns.bin` (201.1 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buzzed.bin` (32.6 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_BuzzedFemale.bin` (32.6 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Long.bin` (177.5 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_SimpleParted.bin` (50.1 KB, 1 chunk)
-
-### sprite
-- `Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Brown.png` (35.1 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal.png` (14.7 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_BaseColor.png` (1.50 MB, 3 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_BaseColor_png.png` (1.50 MB, 3 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal.png` (4.13 MB, 6 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_2_BaseColor.png` (1.65 MB, 3 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_2_BaseColor_png.png` (1.65 MB, 3 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_2_Normal.png` (4.49 MB, 7 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Dark_BaseColor.png` (1.26 MB, 2 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Normal.png` (3.76 MB, 6 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Roughness.png` (3.13 MB, 5 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Male_Dark.png` (1.32 MB, 2 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Male_Normal.png` (4.06 MB, 6 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Male_Roughness.png` (3.01 MB, 5 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Textures/Normals Unity - Godot/T_Eye_Normal.png` (14.7 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Base Characters/Textures/Normals Unity - Godot/T_Hair_1_Normal.png` (4.13 MB, 6 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Textures/Normals Unity - Godot/T_Hair_2_Normal.png` (4.49 MB, 7 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Textures/Normals Unity - Godot/T_Superhero_Female_Normal.png` (3.76 MB, 6 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Textures/Normals Unity - Godot/T_Superhero_Male_Normal.png` (4.06 MB, 6 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Textures/T_Eye_Brown.png` (35.1 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Base Characters/Textures/T_Eye_Normal.png` (14.7 KB, 1 chunk)
-- `Universal Base Characters[Standard]/Base Characters/Textures/T_Hair_1_BaseColor.png` (1.50 MB, 3 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Textures/T_Hair_1_Normal.png` (3.60 MB, 6 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Textures/T_Hair_2_BaseColor.png` (1.65 MB, 3 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Textures/T_Hair_2_Normal.png` (3.92 MB, 6 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Female_Dark_BaseColor.png` (1.26 MB, 2 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Female_Light_BaseColor.png` (1.26 MB, 2 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Female_Normal.png` (3.26 MB, 5 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Female_Roughness.png` (1.91 MB, 3 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Dark.png` (1.32 MB, 2 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Ligh.png` (1.32 MB, 2 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Normal.png` (3.52 MB, 6 chunks)
-- `Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Roughness.png` (1.82 MB, 3 chunks)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/T_Hair_1_BaseColor.png` (1.50 MB, 3 chunks)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/T_Hair_1_Normal.png` (4.13 MB, 6 chunks)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/T_Hair_2_BaseColor.png` (1.65 MB, 3 chunks)
-- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/T_Hair_2_Normal.png` (4.49 MB, 7 chunks)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_1_BaseColor.png` (1.50 MB, 3 chunks)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_1_Normal.png` (4.13 MB, 6 chunks)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_2_BaseColor.png` (1.65 MB, 3 chunks)
-- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_2_Normal.png` (4.49 MB, 7 chunks)
-- `Universal Base Characters[Standard]/Hairstyles/Textures/Normals Unity - Godot/T_Hair_1_Normal.png` (4.13 MB, 6 chunks)
-- `Universal Base Characters[Standard]/Hairstyles/Textures/Normals Unity - Godot/T_Hair_2_Normal.png` (4.49 MB, 7 chunks)
-- `Universal Base Characters[Standard]/Hairstyles/Textures/T_Hair_1_BaseColor.png` (1.50 MB, 3 chunks)
-- `Universal Base Characters[Standard]/Hairstyles/Textures/T_Hair_1_Normal.png` (3.60 MB, 6 chunks)
-- `Universal Base Characters[Standard]/Hairstyles/Textures/T_Hair_2_BaseColor.png` (1.65 MB, 3 chunks)
-- `Universal Base Characters[Standard]/Hairstyles/Textures/T_Hair_2_Normal.png` (3.92 MB, 6 chunks)
-- `Universal Base Characters[Standard]/Preview.png` (2.01 MB, 3 chunks)
-
+## Folders (count, size, types)
+- `Universal Base Characters[Standard]/` 2 files, 2.01 MB, png,txt
+- `Universal Base Characters[Standard]/Base Characters/` 1 files, 0.3 KB, txt
+- `Universal Base Characters[Standard]/Base Characters/Godot - UE/` 18 files, 33.18 MB, bin,gltf,png
+- `Universal Base Characters[Standard]/Base Characters/Textures/` 19 files, 42.82 MB, png
+- `Universal Base Characters[Standard]/Base Characters/Unity/` 2 files, 1.75 MB, fbx
+- `Universal Base Characters[Standard]/Hairstyles/Origin at 0/` 36 files, 13.30 MB, bin,fbx,gltf,png
+- `Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/` 28 files, 14.09 MB, bin,fbx,gltf,png
+- `Universal Base Characters[Standard]/Hairstyles/Textures/` 6 files, 19.28 MB, png

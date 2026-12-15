@@ -1,0 +1,24 @@
+{
+  "license": "CC0 (Quaternius)",
+  "source": "https://quaternius.com",
+  "tags": [
+    "animation",
+    "humanoid",
+    "locomotion",
+    "idle",
+    "run",
+    "walk",
+    "jump",
+    "combat",
+    "retarget",
+    "mannequin",
+    "godot",
+    "unity",
+    "unreal",
+    "glb",
+    "fbx",
+    "quaternius",
+    "cc0"
+  ],
+  "description": "Humanoid animation clips (UAL1 Standard) for the Universal Base Characters rig; GLB for Godot/Unreal/three.js, FBX for Unity; _RM = root motion."
+}

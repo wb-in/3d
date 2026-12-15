@@ -1,0 +1,41 @@
+name: asset-guard
+# Runs on every push that touches assets/. Ingests assets/_inbox, deletes duplicate assets (by SHA-256 content,
+# any file name), removes duplicate/orphan chunks, verifies integrity, rebuilds INDEX.md + catalog. Commits the cleanup.
+on:
+  push:
+    branches: [main]
+    paths: ['assets/**', 'tools/assetkit.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: asset-guard
+  cancel-in-progress: false
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Run guard
+        id: guard
+        shell: bash
+        continue-on-error: true
+        run: python3 tools/assetkit.py guard 2>&1 | tee /tmp/guard.log
+      - name: Commit cleanup
+        shell: bash
+        run: |
+          git config user.name "asset-guard[bot]"
+          git config user.email "asset-guard@users.noreply.github.com"
+          git add -A assets
+          if git diff --cached --quiet; then
+            echo "Nothing to clean."
+          else
+            git commit -m "bot: asset-guard cleanup [skip ci]" -m "$(grep -E 'REMOVED|inbox|bootstrap|pack ' /tmp/guard.log | head -40)"
+            git pull --rebase
+            git push
+          fi
+      - name: Fail on integrity errors
+        if: steps.guard.outcome == 'failure'
+        run: echo "Integrity errors - see 'Run guard' log"; exit 1

@@ -1,0 +1,26 @@
+{
+  "license": "CC0 (Quaternius, Standard free version)",
+  "source": "https://quaternius.com",
+  "tags": [
+    "character",
+    "humanoid",
+    "male",
+    "female",
+    "superhero",
+    "rigged",
+    "hair",
+    "hairstyle",
+    "eyebrows",
+    "beard",
+    "textures",
+    "pbr",
+    "godot",
+    "unity",
+    "unreal",
+    "gltf",
+    "fbx",
+    "quaternius",
+    "cc0"
+  ],
+  "description": "Rigged base humanoid characters (superhero male/female) + 8 hairstyles/eyebrows (origin-at-0 or head-bone rigged) + PBR textures. Pair with Universal_Animation_Library_Standard."
+}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>My Game</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ffb020'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;600&display=swap">
+<link rel="stylesheet" href="ui.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div id="loading" class="screen"><div class="card"><h1 class="title">MY GAME</h1><div class="bar"><div class="fill" id="loadfill" style="width:0%"></div></div><p class="muted">Loading…</p></div></div>
+
+<div id="menu" class="screen hidden">
+  <div class="card">
+    <h1 class="title">MY GAME</h1><p class="muted">Collect all the crystals. Avoid the red zone.</p>
+    <button class="btn primary" id="btn-start">Play</button>
+    <button class="btn" id="btn-settings">Settings</button>
+    <p class="hint">WASD / Arrows move · Drag mouse to look · Shift sprint · Esc pause</p>
+  </div>
+</div>
+
+<div id="settings" class="screen hidden">
+  <div class="card">
+    <h2>Settings</h2>
+    <label class="row">Master volume <input type="range" id="set-vol" min="0" max="1" step="0.05" value="0.7"></label>
+    <label class="row">Quality <select id="set-q"><option value="low">Low</option><option value="med">Medium</option><option value="high" selected>High</option></select></label>
+    <label class="row">Screen shake <input type="range" id="set-shake" min="0" max="1" step="0.1" value="1"></label>
+    <button class="btn primary" id="btn-settings-back">Back</button>
+  </div>
+</div>
+
+<div id="pause" class="screen hidden"><div class="card"><h2>Paused</h2>
+  <button class="btn primary" id="btn-resume">Resume</button><button class="btn" id="btn-restart">Restart</button><button class="btn ghost" id="btn-quit">Main menu</button></div></div>
+
+<div id="over" class="screen hidden"><div class="card"><h2 id="over-title">Game Over</h2><p id="over-stats" class="muted"></p>
+  <button class="btn primary" id="btn-retry">Play again</button><button class="btn ghost" id="btn-menu">Main menu</button></div></div>
+
+<div id="hud" class="hud hidden">
+  <div class="hud-tl"><div class="chip">Crystals <b id="hud-score">0</b>/<span id="hud-goal">8</span></div><div class="chip">Time <b id="hud-time">60</b>s</div></div>
+  <div class="hud-bl"><div class="bar hp"><div class="fill" id="hp-fill"></div></div></div>
+  <div id="vignette" class="vignette"></div>
+  <div id="toast" class="toast"></div>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
