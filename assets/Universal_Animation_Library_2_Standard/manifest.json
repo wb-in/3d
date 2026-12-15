@@ -7,7 +7,7 @@
   "encoding": "base64-concat",
   "totalOriginalFiles": 13,
   "totalOriginalBytes": 72807306,
-  "totalChunkFiles": 107,
+  "totalChunkFiles": 102,
   "files": [
     {
       "originalPath": "Universal Animation Library 2[Standard]/Female Mannequin/Mannequin_F.blend",
@@ -70,10 +70,9 @@
       "sha256": "8fde3e49385c3b3dc214bfe2bc61dde6f873a06f57cab9b245c8fc2543bc7496",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/Universal Animation Library 2[Standard]/Godot_Setup.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Godot_Setup.png"
     },
     {
       "originalPath": "Universal Animation Library 2[Standard]/License.txt",
@@ -82,10 +81,9 @@
       "sha256": "6d01f55c6e4c49a2c9963e147e561945ae2c83958c8ca667d90a6bffdbfac061",
       "mimeType": "text/plain",
       "category": "data",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/Universal Animation Library 2[Standard]/License.txt.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/License.txt"
     },
     {
       "originalPath": "Universal Animation Library 2[Standard]/README.txt",
@@ -94,10 +92,9 @@
       "sha256": "ccd02718886b5a57f10f0a8911a38cfe10c36880e1d6dfa3445923fba32d2a72",
       "mimeType": "text/plain",
       "category": "data",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/Universal Animation Library 2[Standard]/README.txt.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/README.txt"
     },
     {
       "originalPath": "Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx",
@@ -196,10 +193,9 @@
       "sha256": "1f9ac00f442c4342fae060150a2cfb5a825f7e3b6e8ffd8ce01044e4fe31f7c9",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/Universal Animation Library 2[Standard]/Unity_Setup.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Unity_Setup.png"
     },
     {
       "originalPath": "Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb",
@@ -254,10 +250,9 @@
       "sha256": "c2c64e659943c634f538329ea0904f7902ab4194d0aaae77ac486d236171d00c",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/Universal Animation Library 2[Standard]/Unreal_Setup.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Unreal_Setup.png"
     }
   ]
 }

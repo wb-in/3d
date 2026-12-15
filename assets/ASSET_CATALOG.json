@@ -1,49 +1,40 @@
 {
-  "schemaVersion": 1,
-  "updatedAtIso": "2026-12-15T11:27:23Z",
-  "reassembleScript": "assets/reassemble.py",
+  "schemaVersion": 2,
+  "updatedAtIso": "2026-12-15T11:25:55Z",
+  "tool": "tools/assetkit.py",
   "packs": [
-    {
-      "packName": "Universal_Animation_Library_2_Standard",
-      "manifestPath": "assets/Universal_Animation_Library_2_Standard/manifest.json",
-      "readmePath": "assets/Universal_Animation_Library_2_Standard/README_AI.md",
-      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/4221776/17958478?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=3edfcce40115d057d0b5606758e7e9ee%2F20261215%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261215T112540Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=dc5e2312afbed50ddf62e9ab6f5716bc9ab95b65707736c14df76460396545c7",
-      "updatedAtIso": "2026-12-15T11:25:55Z",
-      "totalOriginalFiles": 13,
-      "totalOriginalBytes": 72807306,
-      "totalChunkFiles": 107,
-      "categories": [
-        "data",
-        "model_3d",
-        "sprite"
-      ],
-      "samplePaths": [
-        "Universal Animation Library 2[Standard]/Female Mannequin/Mannequin_F.blend",
-        "Universal Animation Library 2[Standard]/Female Mannequin/README.txt",
-        "Universal Animation Library 2[Standard]/Female Mannequin/Unity/Mannequin_F.fbx",
-        "Universal Animation Library 2[Standard]/Female Mannequin/Unreal-Godot/Mannequin_F.glb",
-        "Universal Animation Library 2[Standard]/Godot_Setup.png",
-        "Universal Animation Library 2[Standard]/License.txt",
-        "Universal Animation Library 2[Standard]/README.txt",
-        "Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx",
-        "Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx",
-        "Universal Animation Library 2[Standard]/Unity_Setup.png",
-        "Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb",
-        "Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard_RM.glb"
-      ]
-    },
     {
       "packName": "Aetheria_LowPoly_World_Props_GLB",
       "manifestPath": "assets/Aetheria_LowPoly_World_Props_GLB/manifest.json",
       "readmePath": "assets/Aetheria_LowPoly_World_Props_GLB/README_AI.md",
       "sourceUrl": "generated://aetheria-lowpoly-pbr-world-pack",
-      "updatedAtIso": "2026-12-15T07:19:00Z",
+      "license": "Project-owned (generated for Aetheria RPG)",
+      "tags": [
+        "lowpoly",
+        "stylized",
+        "environment",
+        "props",
+        "terrain",
+        "trees",
+        "rocks",
+        "campfire",
+        "chest",
+        "crate",
+        "cottage",
+        "shrine",
+        "survival",
+        "rpg",
+        "glb"
+      ],
+      "description": "Low-poly PBR GLB world kit: terrain, lake, trees, rocks, cottage, campfire, chest, crate, shrine, ore, logs, quest beacon.",
       "totalOriginalFiles": 15,
       "totalOriginalBytes": 597344,
       "totalChunkFiles": 15,
       "categories": [
         "model_3d"
       ],
+      "createdAtIso": "2026-12-15T07:19:00Z",
+      "updatedAtIso": "2026-12-15T07:19:00Z",
       "samplePaths": [
         "bush_berry.glb",
         "campfire.glb",
@@ -53,61 +44,38 @@
       ]
     },
     {
-      "packName": "Universal_Base_Characters_Standard",
-      "manifestPath": "assets/Universal_Base_Characters_Standard/manifest.json",
-      "readmePath": "assets/Universal_Base_Characters_Standard/README_AI.md",
-      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/3822259/15861669",
-      "updatedAtIso": "2026-12-14T21:46:41Z",
-      "totalOriginalFiles": 112,
-      "totalOriginalBytes": 132571039,
-      "totalChunkFiles": 263,
-      "categories": [
-        "data",
-        "model_3d",
-        "other",
-        "sprite"
-      ],
-      "samplePaths": [
-        "Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.gltf",
-        "Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Male_FullBody.gltf",
-        "Universal Base Characters[Standard]/Base Characters/Unity/Superhero_Female_FullBody.fbx",
-        "Universal Base Characters[Standard]/Base Characters/Unity/Superhero_Male_FullBody.fbx",
-        "Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Eyebrows_Female.fbx"
-      ]
-    },
-    {
-      "packName": "Universal_Animation_Library_Standard",
-      "manifestPath": "assets/Universal_Animation_Library_Standard/manifest.json",
-      "readmePath": "assets/Universal_Animation_Library_Standard/README_AI.md",
-      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/3408034/17958403",
-      "updatedAtIso": "2026-12-14T21:43:11Z",
-      "totalOriginalFiles": 9,
-      "totalOriginalBytes": 63648179,
-      "totalChunkFiles": 93,
-      "categories": [
-        "data",
-        "model_3d",
-        "sprite"
-      ],
-      "samplePaths": [
-        "Universal Animation Library[Standard]/Unity/UAL1_Standard.fbx",
-        "Universal Animation Library[Standard]/Unity/UAL1_Standard_RM.fbx",
-        "Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard.glb",
-        "Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard_RM.glb"
-      ]
-    },
-    {
       "packName": "Ultimate_Modular_Women_Pack-glb",
       "manifestPath": "assets/Ultimate_Modular_Women_Pack-glb/manifest.json",
       "readmePath": "assets/Ultimate_Modular_Women_Pack-glb/README_AI.md",
       "sourceUrl": "https://static.poly.pizza/list/aCBDXDdTNN-glb--54521596.zip",
-      "updatedAtIso": "2026-12-14T21:39:48Z",
+      "license": "CC0 (Quaternius, via poly.pizza)",
+      "tags": [
+        "character",
+        "woman",
+        "female",
+        "humanoid",
+        "animated",
+        "rigged",
+        "adventurer",
+        "witch",
+        "soldier",
+        "punk",
+        "scifi",
+        "medieval",
+        "npc",
+        "glb",
+        "quaternius",
+        "cc0"
+      ],
+      "description": "10 stylized animated female characters (adventurer, witch, soldier, punk, sci-fi, medieval, suit, worker) as GLB.",
       "totalOriginalFiles": 10,
       "totalOriginalBytes": 15694268,
       "totalChunkFiles": 30,
       "categories": [
         "model_3d"
       ],
+      "createdAtIso": "2026-12-14T21:39:48Z",
+      "updatedAtIso": "2026-12-14T21:39:48Z",
       "samplePaths": [
         "Adventurer.glb",
         "Animated Woman-nIItLV9nxS.glb",
@@ -117,11 +85,149 @@
       ]
     },
     {
+      "packName": "Universal_Animation_Library_2_Standard",
+      "manifestPath": "assets/Universal_Animation_Library_2_Standard/manifest.json",
+      "readmePath": "assets/Universal_Animation_Library_2_Standard/README_AI.md",
+      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/4221776/17958478",
+      "license": "",
+      "tags": [
+        "animation",
+        "data",
+        "library",
+        "model_3d",
+        "sprite",
+        "standard",
+        "universal"
+      ],
+      "description": "13 files (data, model_3d, sprite)",
+      "totalOriginalFiles": 13,
+      "totalOriginalBytes": 72807306,
+      "totalChunkFiles": 102,
+      "categories": [
+        "data",
+        "model_3d",
+        "sprite"
+      ],
+      "createdAtIso": "2026-12-15T11:25:55Z",
+      "updatedAtIso": "2026-12-15T11:25:55Z",
+      "samplePaths": [
+        "Universal Animation Library 2[Standard]/Female Mannequin/Mannequin_F.blend",
+        "Universal Animation Library 2[Standard]/Female Mannequin/Unity/Mannequin_F.fbx",
+        "Universal Animation Library 2[Standard]/Female Mannequin/Unreal-Godot/Mannequin_F.glb",
+        "Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx",
+        "Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx"
+      ]
+    },
+    {
+      "packName": "Universal_Animation_Library_Standard",
+      "manifestPath": "assets/Universal_Animation_Library_Standard/manifest.json",
+      "readmePath": "assets/Universal_Animation_Library_Standard/README_AI.md",
+      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/3408034/17958403",
+      "license": "CC0 (Quaternius)",
+      "tags": [
+        "animation",
+        "humanoid",
+        "locomotion",
+        "idle",
+        "run",
+        "walk",
+        "jump",
+        "combat",
+        "retarget",
+        "mannequin",
+        "godot",
+        "unity",
+        "unreal",
+        "glb",
+        "fbx",
+        "quaternius",
+        "cc0"
+      ],
+      "description": "Humanoid animation clips (UAL1 Standard) for the Universal Base Characters rig; GLB for Godot/Unreal/three.js, FBX for Unity; _RM = root motion.",
+      "totalOriginalFiles": 9,
+      "totalOriginalBytes": 63648179,
+      "totalChunkFiles": 93,
+      "categories": [
+        "data",
+        "model_3d",
+        "sprite"
+      ],
+      "createdAtIso": "2026-12-14T21:43:11Z",
+      "updatedAtIso": "2026-12-14T21:43:11Z",
+      "samplePaths": [
+        "Universal Animation Library[Standard]/Unity/UAL1_Standard.fbx",
+        "Universal Animation Library[Standard]/Unity/UAL1_Standard_RM.fbx",
+        "Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard.glb",
+        "Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard_RM.glb"
+      ]
+    },
+    {
+      "packName": "Universal_Base_Characters_Standard",
+      "manifestPath": "assets/Universal_Base_Characters_Standard/manifest.json",
+      "readmePath": "assets/Universal_Base_Characters_Standard/README_AI.md",
+      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/3822259/15861669",
+      "license": "CC0 (Quaternius, Standard free version)",
+      "tags": [
+        "character",
+        "humanoid",
+        "male",
+        "female",
+        "superhero",
+        "rigged",
+        "hair",
+        "hairstyle",
+        "eyebrows",
+        "beard",
+        "textures",
+        "pbr",
+        "godot",
+        "unity",
+        "unreal",
+        "gltf",
+        "fbx",
+        "quaternius",
+        "cc0"
+      ],
+      "description": "Rigged base humanoid characters (superhero male/female) + 8 hairstyles/eyebrows (origin-at-0 or head-bone rigged) + PBR textures. Pair with Universal_Animation_Library_Standard.",
+      "totalOriginalFiles": 112,
+      "totalOriginalBytes": 132571039,
+      "totalChunkFiles": 263,
+      "categories": [
+        "data",
+        "model_3d",
+        "other",
+        "sprite"
+      ],
+      "createdAtIso": "2026-12-14T21:46:41Z",
+      "updatedAtIso": "2026-12-14T21:46:41Z",
+      "samplePaths": [
+        "Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.gltf",
+        "Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Male_FullBody.gltf",
+        "Universal Base Characters[Standard]/Base Characters/Unity/Superhero_Female_FullBody.fbx",
+        "Universal Base Characters[Standard]/Base Characters/Unity/Superhero_Male_FullBody.fbx",
+        "Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Eyebrows_Female.fbx"
+      ]
+    },
+    {
       "packName": "kenney_animated-characters-protagonists",
       "manifestPath": "assets/kenney_animated-characters-protagonists/manifest.json",
       "readmePath": "assets/kenney_animated-characters-protagonists/README_AI.md",
       "sourceUrl": "https://kenney.nl/download/6173736574732f616e696d617465642d636861726163746572732d70726f7461676f6e69737473/bb0ba9384f452c643ff5070c9bafc9edb2a5ce44567c9a2df7cd86470563d9c6",
-      "updatedAtIso": "2026-12-14T21:34:54Z",
+      "license": "CC0 (Kenney)",
+      "tags": [
+        "character",
+        "protagonist",
+        "animated",
+        "skins",
+        "animations",
+        "humanoid",
+        "lowpoly",
+        "glb",
+        "fbx",
+        "kenney",
+        "cc0"
+      ],
+      "description": "Kenney animated protagonist characters: 4 models, 10 animations (GLB+FBX), 5 skins.",
       "totalOriginalFiles": 43,
       "totalOriginalBytes": 9097336,
       "totalChunkFiles": 43,
@@ -131,6 +237,8 @@
         "other",
         "sprite"
       ],
+      "createdAtIso": "2026-12-14T21:34:54Z",
+      "updatedAtIso": "2026-12-14T21:34:54Z",
       "samplePaths": [
         "Animations/FBX format/attack.fbx",
         "Animations/FBX format/crouch.fbx",

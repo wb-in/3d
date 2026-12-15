@@ -63,6 +63,9 @@
     "18835fef534eede635b081ee7fe647d01a885550a591d2e6bf071010906167d8": [
       "kenney_animated-characters-protagonists/Models/FBX format/character-medium.fbx"
     ],
+    "1a7fb4bb8850860eff36aabd60d65d19273a4a072b3c638001fbb38e42add4de": [
+      "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Female Mannequin/Unity/Mannequin_F.fbx"
+    ],
     "1ad4c7a7329801a6bd22b5f7238f25e5c219595e69e39dabbbf6da251405e8ab": [
       "Aetheria_LowPoly_World_Props_GLB/ruin_pillar.glb"
     ],
@@ -106,6 +109,9 @@
     "2bb3593575e21c9af39a53e48c42c1314b0a894e9577f3f14abffcb145cd56c5": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Buns.gltf"
     ],
+    "2ee6cc3fe888d9b144afa8cc4b2ab7bfc5d13a0d5b7548df777f61f64ad65fa6": [
+      "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Female Mannequin/Unreal-Godot/Mannequin_F.glb"
+    ],
     "320ecfca92011e7c27baa9e195d5f1003ee3ad78e7b6190b9791d124206862e5": [
       "kenney_animated-characters-protagonists/Skins/Source/skater-feminine.svg"
     ],
@@ -114,6 +120,9 @@
     ],
     "33c75a91de0734e4679427735117a6e7e97f0a150ab0431b16108456b0a63254": [
       "Aetheria_LowPoly_World_Props_GLB/timber_log.glb"
+    ],
+    "3447416d55d5cf3a82311c4941578068d544cc4cfa1d49a6a26a28c98b96c393": [
+      "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Female Mannequin/README.txt"
     ],
     "3645858289beb51643155a924e5148735dd5fe226230532936375c06ba829dec": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Normal.png"
@@ -284,6 +293,9 @@
     "811606cc84f0bfdefa2e6f1396f3d94c35138308a96d78a4f447b2e7dfc6ed6c": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buns.bin"
     ],
+    "814eee878f82934992d3ea746c539df25e981487109c591f5efbb8dd03286f99": [
+      "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard_RM.glb"
+    ],
     "84933b9356eb69987e0e07f7fb187c04fbc6ba0639f742868d662e31abf5fcda": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Preview.png"
     ],
@@ -302,6 +314,9 @@
     "8a9e7bf4ba09c172aef34b1e79d2447c7a9022b4253c9c9ac7ea689fe23279d0": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_Buns.fbx"
     ],
+    "8cee20ab1bc55130092447e810e26df22dd2803eccc54f52137a7d54d7ab88a8": [
+      "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb"
+    ],
     "8df8a98f513dd2236789992f575dbab9552a724e6dd9ce9d2e061690eccfa439": [
       "Ultimate_Modular_Women_Pack-glb/Soldier.glb"
     ],
@@ -314,9 +329,15 @@
     "9550d99d6eafdcf1cc7468c58573d9556d7eec71fc111bd8e3a3b8a7ee79afaf": [
       "Aetheria_LowPoly_World_Props_GLB/obelisk_shrine.glb"
     ],
+    "980c6eee3a2fb2ee1028d8bdd5bb95f7df983bc9de45e974ee77646b1eafbc70": [
+      "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Female Mannequin/Mannequin_F.blend"
+    ],
     "9b25cf9200216eb754b79cf4c63b5380c419780788322f3c57cdd2b3e02679a6": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Male_Normal.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/Normals Unity - Godot/T_Superhero_Male_Normal.png"
+    ],
+    "9c249b127154b605b514315c5b055d2baab4e730cdae5ad352a9141a2f7bf960": [
+      "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx"
     ],
     "9cd829fc58b232b0c1e713518ff9afb0b47efd16422f1b78e898ddf7c0c3f948": [
       "Aetheria_LowPoly_World_Props_GLB/rock_boulder.glb"
@@ -433,6 +454,9 @@
     ],
     "d2547c3e508ee7c03325792ef87af2de659f6fb79f93df4528479276588b4c56": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_Long.fbx"
+    ],
+    "d26d0e9f4a202d473194c056045143095a605a53ba1d823ef24055be4b86851d": [
+      "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx"
     ],
     "d2beabf2bd0313e32c68dcdbb80dca371a6e994fabf96efa97128bf9f14fa57b": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Roughness.png"
