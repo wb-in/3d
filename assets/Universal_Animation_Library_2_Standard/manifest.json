@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "packName": "Universal_Animation_Library_2_Standard",
+  "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/4221776/17958478?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=3edfcce40115d057d0b5606758e7e9ee%2F20261215%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261215T112540Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=dc5e2312afbed50ddf62e9ab6f5716bc9ab95b65707736c14df76460396545c7",
+  "createdAtIso": "2026-12-15T11:25:55Z",
+  "chunkMaxBytes": 972800,
+  "encoding": "base64-concat",
+  "totalOriginalFiles": 13,
+  "totalOriginalBytes": 72807306,
+  "totalChunkFiles": 107,
+  "files": [
+    {
+      "originalPath": "Universal Animation Library 2[Standard]/Female Mannequin/Mannequin_F.blend",
+      "fileName": "Mannequin_F.blend",
+      "byteSize": 4130952,
+      "sha256": "980c6eee3a2fb2ee1028d8bdd5bb95f7df983bc9de45e974ee77646b1eafbc70",
+      "mimeType": "application/octet-stream",
+      "category": "model_3d",
+      "chunkCount": 6,
+      "chunkPaths": [
+        "chunks/Universal Animation Library 2[Standard]/Female Mannequin/Mannequin_F.blend.part0001.txt",
+        "chunks/Universal Animation Library 2[Standard]/Female Mannequin/Mannequin_F.blend.part0002.txt",
+        "chunks/Universal Animation Library 2[Standard]/Female Mannequin/Mannequin_F.blend.part0003.txt",
+        "chunks/Universal Animation Library 2[Standard]/Female Mannequin/Mannequin_F.blend.part0004.txt",
+        "chunks/Universal Animation Library 2[Standard]/Female Mannequin/Mannequin_F.blend.part0005.txt",
+        "chunks/Universal Animation Library 2[Standard]/Female Mannequin/Mannequin_F.blend.part0006.txt"
+      ]
+    },
+    {
+      "originalPath": "Universal Animation Library 2[Standard]/Female Mannequin/README.txt",
+      "fileName": "README.txt",
+      "byteSize": 275,
+      "sha256": "3447416d55d5cf3a82311c4941578068d544cc4cfa1d49a6a26a28c98b96c393",
+      "mimeType": "text/plain",
+      "category": "data",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Universal Animation Library 2[Standard]/Female Mannequin/README.txt.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Universal Animation Library 2[Standard]/Female Mannequin/Unity/Mannequin_F.fbx",
+      "fileName": "Mannequin_F.fbx",
+      "byteSize": 575100,
+      "sha256": "1a7fb4bb8850860eff36aabd60d65d19273a4a072b3c638001fbb38e42add4de",
+      "mimeType": "application/octet-stream",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Universal Animation Library 2[Standard]/Female Mannequin/Unity/Mannequin_F.fbx.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Universal Animation Library 2[Standard]/Female Mannequin/Unreal-Godot/Mannequin_F.glb",
+      "fileName": "Mannequin_F.glb",
+      "byteSize": 1442824,
+      "sha256": "2ee6cc3fe888d9b144afa8cc4b2ab7bfc5d13a0d5b7548df777f61f64ad65fa6",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 2,
+      "chunkPaths": [
+        "chunks/Universal Animation Library 2[Standard]/Female Mannequin/Unreal-Godot/Mannequin_F.glb.part0001.txt",
+        "chunks/Universal Animation Library 2[Standard]/Female Mannequin/Unreal-Godot/Mannequin_F.glb.part0002.txt"
+      ]
+    },
+    {
+      "originalPath": "Universal Animation Library 2[Standard]/Godot_Setup.png",
+      "fileName": "Godot_Setup.png",
+      "byteSize": 499312,
+      "sha256": "8fde3e49385c3b3dc214bfe2bc61dde6f873a06f57cab9b245c8fc2543bc7496",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Universal Animation Library 2[Standard]/Godot_Setup.png.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Universal Animation Library 2[Standard]/License.txt",
+      "fileName": "License.txt",
+      "byteSize": 332,
+      "sha256": "6d01f55c6e4c49a2c9963e147e561945ae2c83958c8ca667d90a6bffdbfac061",
+      "mimeType": "text/plain",
+      "category": "data",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Universal Animation Library 2[Standard]/License.txt.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Universal Animation Library 2[Standard]/README.txt",
+      "fileName": "README.txt",
+      "byteSize": 702,
+      "sha256": "ccd02718886b5a57f10f0a8911a38cfe10c36880e1d6dfa3445923fba32d2a72",
+      "mimeType": "text/plain",
+      "category": "data",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Universal Animation Library 2[Standard]/README.txt.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx",
+      "fileName": "UAL2_Standard.fbx",
+      "byteSize": 24778332,
+      "sha256": "d26d0e9f4a202d473194c056045143095a605a53ba1d823ef24055be4b86851d",
+      "mimeType": "application/octet-stream",
+      "category": "model_3d",
+      "chunkCount": 34,
+      "chunkPaths": [
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0001.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0002.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0003.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0004.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0005.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0006.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0007.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0008.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0009.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0010.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0011.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0012.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0013.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0014.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0015.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0016.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0017.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0018.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0019.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0020.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0021.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0022.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0023.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0024.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0025.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0026.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0027.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0028.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0029.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0030.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0031.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0032.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0033.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx.part0034.txt"
+      ]
+    },
+    {
+      "originalPath": "Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx",
+      "fileName": "UAL2_Standard_RM.fbx",
+      "byteSize": 24805740,
+      "sha256": "9c249b127154b605b514315c5b055d2baab4e730cdae5ad352a9141a2f7bf960",
+      "mimeType": "application/octet-stream",
+      "category": "model_3d",
+      "chunkCount": 34,
+      "chunkPaths": [
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0001.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0002.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0003.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0004.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0005.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0006.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0007.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0008.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0009.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0010.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0011.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0012.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0013.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0014.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0015.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0016.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0017.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0018.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0019.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0020.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0021.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0022.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0023.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0024.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0025.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0026.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0027.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0028.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0029.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0030.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0031.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0032.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0033.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx.part0034.txt"
+      ]
+    },
+    {
+      "originalPath": "Universal Animation Library 2[Standard]/Unity_Setup.png",
+      "fileName": "Unity_Setup.png",
+      "byteSize": 237945,
+      "sha256": "1f9ac00f442c4342fae060150a2cfb5a825f7e3b6e8ffd8ce01044e4fe31f7c9",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Universal Animation Library 2[Standard]/Unity_Setup.png.part0001.txt"
+      ]
+    },
+    {
+      "originalPath": "Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb",
+      "fileName": "UAL2_Standard.glb",
+      "byteSize": 8091444,
+      "sha256": "8cee20ab1bc55130092447e810e26df22dd2803eccc54f52137a7d54d7ab88a8",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 12,
+      "chunkPaths": [
+        "chunks/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb.part0001.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb.part0002.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb.part0003.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb.part0004.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb.part0005.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb.part0006.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb.part0007.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb.part0008.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb.part0009.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb.part0010.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb.part0011.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb.part0012.txt"
+      ]
+    },
+    {
+      "originalPath": "Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard_RM.glb",
+      "fileName": "UAL2_Standard_RM.glb",
+      "byteSize": 8095936,
+      "sha256": "814eee878f82934992d3ea746c539df25e981487109c591f5efbb8dd03286f99",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 12,
+      "chunkPaths": [
+        "chunks/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard_RM.glb.part0001.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard_RM.glb.part0002.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard_RM.glb.part0003.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard_RM.glb.part0004.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard_RM.glb.part0005.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard_RM.glb.part0006.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard_RM.glb.part0007.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard_RM.glb.part0008.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard_RM.glb.part0009.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard_RM.glb.part0010.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard_RM.glb.part0011.txt",
+        "chunks/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard_RM.glb.part0012.txt"
+      ]
+    },
+    {
+      "originalPath": "Universal Animation Library 2[Standard]/Unreal_Setup.png",
+      "fileName": "Unreal_Setup.png",
+      "byteSize": 148412,
+      "sha256": "c2c64e659943c634f538329ea0904f7902ab4194d0aaae77ac486d236171d00c",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Universal Animation Library 2[Standard]/Unreal_Setup.png.part0001.txt"
+      ]
+    }
+  ]
+}
