@@ -178,7 +178,7 @@
   ],
   "totalOriginalFiles": 454,
   "totalOriginalBytes": 122116746,
-  "totalChunkFiles": 168,
+  "totalChunkFiles": 433,
   "files": [
     {
       "originalPath": "FBX (Unity)/Bush_Common.fbx",
@@ -3289,9 +3289,10 @@
       "sha256": "692da2f58909263f074cb17b36defd09f56bf89ab7efda567a9a3e59261747b3",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 56242792
+      "bundleOffset": 56242792,
+      "dupeOf": "Stylized_Nature_MegaKit_Standard/Textures/Bark_DeadTree_Normal.png"
     },
     {
       "originalPath": "Textures/Flowers.png",
@@ -3454,9 +3455,10 @@
       "sha256": "8f055724c35f8e8c5685a505775b3b9ebfc6b4745308ef35ce1cfe6fd976153f",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 72328105
+      "bundleOffset": 72328105,
+      "dupeOf": "Stylized_Nature_MegaKit_Standard/Textures/Bark_DeadTree.png"
     },
     {
       "originalPath": "glTF/Bark_DeadTree_Normal.png",
@@ -3465,9 +3467,10 @@
       "sha256": "692da2f58909263f074cb17b36defd09f56bf89ab7efda567a9a3e59261747b3",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 76556975
+      "bundleOffset": 76556975,
+      "dupeOf": "Stylized_Nature_MegaKit_Standard/Textures/Bark_DeadTree_Normal.png"
     },
     {
       "originalPath": "glTF/Bark_NormalTree.png",
@@ -3476,9 +3479,10 @@
       "sha256": "f36e94fdd73255347325b998e02a0b2575fdf714b0315bfe5e8ff34bc8e13603",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 82285174
+      "bundleOffset": 82285174,
+      "dupeOf": "Stylized_Nature_MegaKit_Standard/Textures/Bark_NormalTree.png"
     },
     {
       "originalPath": "glTF/Bark_NormalTree_Normal.png",
@@ -3487,9 +3491,10 @@
       "sha256": "852f6155404b8c39e100e41e26970e02a6a5c81b482d3726618dab28e3ad03a2",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 86179962
+      "bundleOffset": 86179962,
+      "dupeOf": "Stylized_Nature_MegaKit_Standard/Textures/Bark_NormalTree_Normal.png"
     },
     {
       "originalPath": "glTF/Bark_TwistedTree.png",
@@ -3498,9 +3503,10 @@
       "sha256": "01608a96c42954eb725b32824530b51e67a2f3d85432d21a8d8adff958d2084a",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 90564458
+      "bundleOffset": 90564458,
+      "dupeOf": "Stylized_Nature_MegaKit_Standard/Textures/Bark_TwistedTree.png"
     },
     {
       "originalPath": "glTF/Bark_TwistedTree_Normal.png",
@@ -3509,9 +3515,10 @@
       "sha256": "692da2f58909263f074cb17b36defd09f56bf89ab7efda567a9a3e59261747b3",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 95195263
+      "bundleOffset": 95195263,
+      "dupeOf": "Stylized_Nature_MegaKit_Standard/Textures/Bark_DeadTree_Normal.png"
     },
     {
       "originalPath": "glTF/Bush_Common.bin",
@@ -3938,9 +3945,10 @@
       "sha256": "5c531f2329c241c625aafd6cb769de29f33b480ef2a16491c2489f3c68e62a6a",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 105230959
+      "bundleOffset": 105230959,
+      "dupeOf": "Stylized_Nature_MegaKit_Standard/Textures/Flowers.png"
     },
     {
       "originalPath": "glTF/Grass.png",
@@ -3949,9 +3957,10 @@
       "sha256": "5d69048193b246a73c996b892607fb36c75d0c60afcb2dab8aa12de3c0b2d9bd",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 105675568
+      "bundleOffset": 105675568,
+      "dupeOf": "Stylized_Nature_MegaKit_Standard/Textures/Grass.png"
     },
     {
       "originalPath": "glTF/Grass_Common_Short.bin",
@@ -4048,9 +4057,10 @@
       "sha256": "b1a6de1f0f2d1d68a68b3e70b38325c7f2293ab88e2b2c26d9d426407682b26b",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 105793213
+      "bundleOffset": 105793213,
+      "dupeOf": "Stylized_Nature_MegaKit_Standard/Textures/Leaf_Pine.png"
     },
     {
       "originalPath": "glTF/Leaf_Pine_C.png",
@@ -4059,9 +4069,10 @@
       "sha256": "86f7ff7a214f5424de48d269568f36a15485e61c80677e426c7be9f45181eef9",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 105864960
+      "bundleOffset": 105864960,
+      "dupeOf": "Stylized_Nature_MegaKit_Standard/Textures/Leaf_Pine_C.png"
     },
     {
       "originalPath": "glTF/Leaves.png",
@@ -4070,9 +4081,10 @@
       "sha256": "23248cebe28a24e78add32db3c2ee2f4d7b9219e9d2467279722f0197a7b6bd5",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 105935015
+      "bundleOffset": 105935015,
+      "dupeOf": "Stylized_Nature_MegaKit_Standard/Textures/Leaves.png"
     },
     {
       "originalPath": "glTF/Leaves_GiantPine_C.png",
@@ -4081,9 +4093,10 @@
       "sha256": "57f375e6a8ee339a415986033d54513186b0d82b9fa865070a2ef2afe61a0aa3",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 108521447
+      "bundleOffset": 108521447,
+      "dupeOf": "Stylized_Nature_MegaKit_Standard/Textures/Leaves_GiantPine_C.png"
     },
     {
       "originalPath": "glTF/Leaves_NormalTree.png",
@@ -4092,9 +4105,10 @@
       "sha256": "171ad1c8fa6ddde351a3b3c9e2b1457d5c7a4a43ba4fd55a83801029db797151",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 108581060
+      "bundleOffset": 108581060,
+      "dupeOf": "Stylized_Nature_MegaKit_Standard/Textures/Leaves_NormalTree.png"
     },
     {
       "originalPath": "glTF/Leaves_NormalTree_C.png",
@@ -4103,9 +4117,10 @@
       "sha256": "998612bdf0b76a22f5f54d65cd7a457815d2842d89653fa4348a4ebb42933ad3",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 108739832
+      "bundleOffset": 108739832,
+      "dupeOf": "Stylized_Nature_MegaKit_Standard/Textures/Leaves_NormalTree_C.png"
     },
     {
       "originalPath": "glTF/Leaves_TwistedTree.png",
@@ -4114,9 +4129,10 @@
       "sha256": "d548e707fa34a558f88f477fa98f7b4ad3afbd4ceb7ab954506be694edf0f2ba",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 108898628
+      "bundleOffset": 108898628,
+      "dupeOf": "Stylized_Nature_MegaKit_Standard/Textures/Leaves_TwistedTree.png"
     },
     {
       "originalPath": "glTF/Leaves_TwistedTree_C.png",
@@ -4125,9 +4141,10 @@
       "sha256": "0e459b56b14c0e81b1b7cf3d1e8c6f0bb71790eb6c46bb02a76a922d8df646ea",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 108968239
+      "bundleOffset": 108968239,
+      "dupeOf": "Stylized_Nature_MegaKit_Standard/Textures/Leaves_TwistedTree_C.png"
     },
     {
       "originalPath": "glTF/Mushroom_Common.bin",
@@ -4180,9 +4197,10 @@
       "sha256": "e29eed2db831e44a29634fe25c62e9e31edf201e978a52912b9e5221ffd4a1f3",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 109142375
+      "bundleOffset": 109142375,
+      "dupeOf": "Stylized_Nature_MegaKit_Standard/Textures/Mushrooms.png"
     },
     {
       "originalPath": "glTF/PathRocks_Diffuse.png",
@@ -4191,9 +4209,10 @@
       "sha256": "85a04abb2c136fee53b376daf3b7d7f96fdf3966de0258dff6fe2b24da792b23",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 110351035
+      "bundleOffset": 110351035,
+      "dupeOf": "Stylized_Nature_MegaKit_Standard/Textures/PathRocks_Diffuse.png"
     },
     {
       "originalPath": "glTF/Pebble_Round_1.bin",
@@ -5038,9 +5057,10 @@
       "sha256": "209a27345707385a00de9ce6ab548ea238994f0a0721ed765aa4cdd25b7306fc",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 113709482
+      "bundleOffset": 113709482,
+      "dupeOf": "Stylized_Nature_MegaKit_Standard/Textures/Rocks_Desert_Diffuse.png"
     },
     {
       "originalPath": "glTF/Rocks_Diffuse.png",
@@ -5049,9 +5069,10 @@
       "sha256": "b813696df6081f469a127092eb0ce45cc39d56f3ccc0699152bfcd3804810b48",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 115805213
+      "bundleOffset": 115805213,
+      "dupeOf": "Stylized_Nature_MegaKit_Standard/Textures/Rocks_Diffuse.png"
     },
     {
       "originalPath": "glTF/TwistedTree_1.bin",
