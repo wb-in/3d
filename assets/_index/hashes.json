@@ -11,6 +11,9 @@
     "00899e7d2cceebab8c07456ca1c25e54e441eb271bb3427c3d12e371c2ef5189": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_Beard.fbx"
     ],
+    "0106bfbd8693392a58869ee5c2f3aeadf48d716e1fd7d40c81ebdabf8675b4e9": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Elf_Female_Roughness.png"
+    ],
     "019914f20bbfc4ae26402b0a6b8f5d4077a0c8b482186109865d1655218e4580": [
       "Freesound_World_Audio_OGG/ambient_night.ogg"
     ],
@@ -50,8 +53,14 @@
     "06899fc9e557994e4f42e30162b30ba2d9a7913f2415801c796040f76ddbe75d": [
       "Freesound_World_Audio_OGG/sfx_build.ogg"
     ],
+    "06b29438afa035cc8f5f5666d0c4dc765b99fd58d87dc5f7e46d52052afd9a3f": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Variations/T_Orc_Male_BaseColor_3.png"
+    ],
     "0727e7b236eeea4115531e07aeb2bb7690c1a58155f743bbf54282944fb97ea9": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Unity/Superhero_Female_FullBody.fbx"
+    ],
+    "074ff14075fecc038aeabbf3762ac128d5b61233c8b6236e30702c796766e6c0": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Exports/GLB (Godot-Unreal)/Elf_Male.glb"
     ],
     "078e459440ae30ce6aa186f5fc1a5db075f308387c34eec4ada8c8f538ae2646": [
       "Ultimate_Modular_Women_Pack-glb/Worker.glb"
@@ -83,6 +92,9 @@
     "0d809787d68ebec76099a4ddb7063fab24cd5201a2168209d7c95ce269e574fa": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_round.fbx"
     ],
+    "0e02fc89b76722d86445711674982e5f569078c9d01b7ae0ee3564132e09f8c5": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Preview.png"
+    ],
     "0e52e18a7915c9bfd08ed9d45482a20c9a6a6f8658018f9de6f015440914029e": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Samples/barbarian_Large.png"
     ],
@@ -103,6 +115,9 @@
     ],
     "106ac5aef624710d5a8e14ce076d73b4fd85312688cc80cebb6bd45cf61daefe": [
       "Quaternius_Nature_Village_GLB/village/Inn.glb"
+    ],
+    "110258bcfd2622699e7626abf8e1106e116ee21bea8e5bb60affbe86d57af11b": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Unreal Normal Maps/T_Elf_Female_Normal.png"
     ],
     "11422afd50abf7e8c92ea107e2e0bc94abd38023d6d15f55ad580347efbfa29e": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Animations/gltf/Rig_Medium/Rig_Medium_MovementBasic.glb"
@@ -214,6 +229,9 @@
     "23a4c27d4e700159217033c84fcca1ab81c52ba1a3d557581a07543d4edc68b0": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/axe_2handed.bin"
     ],
+    "2469d34f983da0fdd35302c6a0e938deae617463a6f1f87c364da452810f3bf3": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Importing_UnrealUnity.png"
+    ],
     "248b55686c0564e118402779a2c98bcc9cc144bb4a31ebc80231bfd825394645": [
       "Quaternius_Nature_Village_GLB/nature/Willow_1.glb"
     ],
@@ -289,6 +307,9 @@
     "2f3519156ebbd28ab47a3d8600cecfcbbea63cc25eba044effa154b280d87d48": [
       "Quaternius_Nature_Village_GLB/village/Tent.glb"
     ],
+    "31fc68fc724fef4305db53ccc3d428270c0862e30cae5a0f735385bcdc1f415e": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Eye_Orc.png"
+    ],
     "320ecfca92011e7c27baa9e195d5f1003ee3ad78e7b6190b9791d124206862e5": [
       "kenney_animated-characters-protagonists/Skins/Source/skater-feminine.svg"
     ],
@@ -343,6 +364,9 @@
     "3a8220a485b33d05d879115a50697728b45a151781106033afb8b8c243fca208": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.bin"
     ],
+    "3adb0b163243ec10c4023fd080e7cbd3f2f1f3e4a7f74538d2180ee65996824e": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Orc_Female_BaseColor_1.png"
+    ],
     "3b1944cae6b3204187c126bb0f34f3bb43539fb4537813ba7cc94d285ab1c059": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/bow.fbx"
     ],
@@ -354,6 +378,9 @@
     ],
     "3c0f04767c839868df1f852cb335848c3ba7d94da3078e4c7f8a422f2369560c": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_badge.bin"
+    ],
+    "3de2ffa51e7ab27a6649087247894b7f4b9a7614c907f5d2c0ce8719632f35b8": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Eye_Brown.png"
     ],
     "3e02ecfe5a0c0631d0edb0763aa3760a8b68839582f2dd6b71ad53f031d68eda": [
       "Vuena_CC0_Monsters_Owl_GLB/monsters/monster_01_pumpkinhead.glb"
@@ -406,6 +433,9 @@
     "45cfb65bedb6984510b15cadf12e55c872961380228d971d1e434af438e70f8b": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_Buzzed.fbx"
     ],
+    "462b3fe6abd76355a9f0ed6259e7af14f2b52a2f1e1ad67b406d476ddd3e20e9": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Exports/GLB (Godot-Unreal)/Orc_Male.glb"
+    ],
     "48a131db37ea957f3fd4323140cbaf8a7bad3918cacf7835f21caa46d358143e": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/shield_spikes_color.fbx"
     ],
@@ -420,6 +450,9 @@
     ],
     "4b8349a49cd4cde737e31c7130ca03555a66ec22e376f42764180400ecdcfb20": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/dagger.fbx"
+    ],
+    "4c99456ff976209703441bbb8d1d949251acffd07b34a2152b50e5db9fba9312": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_FantasyHair_Roughness.png"
     ],
     "4cf311c021d81fd418b8eed01dec8f8af743d8f74dd81722f7c5f42f3ba89633": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/spellbook_closed.bin"
@@ -575,11 +608,17 @@
     "63ac2c5c8ea90c834016557a8bea2336588c03893516cf74cdec640be0b65b9a": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Exports/FBX (Unity)/Puglin.fbx"
     ],
+    "64684aeb5bedf466af777b5c0d732e13bbb9017a826dfb0d8c8cfa5f21ba11ec": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Exports/FBX (Unity)/Orc_Female.fbx"
+    ],
     "656f8a2553d809d5d87e9fd303968c0e76d9de4efd664703de06d8ce9776db26": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_crossbow.obj"
     ],
     "663d262b2c08c9a8a36dc1a4832c2662f3f2b6ac1000cb74bb2fff0acaa529a7": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Eyebrows_Female.fbx"
+    ],
+    "66538ffa99e49d0641cd49cb0f7b8018bda61898fcb41539baa2e67400cd68e6": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Exports/FBX (Unity)/Elf_Male.fbx"
     ],
     "66aba5b3d2a9e3e02ced346cc3882b017a2d6d22e9b9de91d9fdbe3ed93a2f89": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/spellbook_open.obj"
@@ -589,6 +628,9 @@
     ],
     "68ac2de373ef913bb6045bd4339503dcb0285be695bbe5fe2d96c347371c362b": [
       "kenney_animated-characters-protagonists/Animations/GLB format/kick.glb"
+    ],
+    "694766f08e221dcc06a81f9b001765dfe253db1b5fb351b5b296598611be5c74": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Orc_Female_Normal.png"
     ],
     "69591853d817488edaa8fd9bf8fc1d821eaeaf789f8627b3cd23b41c4ed67997": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard.glb"
@@ -613,6 +655,9 @@
     ],
     "6bf561bb3d4c1d1cfbc32d925f2afb47fa06b1ddabe180426d4cc4d3cfd12ee1": [
       "Quaternius_Nature_Village_GLB/village/Axe.glb"
+    ],
+    "6bfc168f9394bb98465214eafa72ee9cb130332815daa641f66b9739280808dd": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Unreal Normal Maps/T_Orc_Female_Normal.png"
     ],
     "6c57c19a6286c4eee8fef85b6aadf6c2e2ff265d62748f74a1f6354cbe6ceeb9": [
       "Freesound_World_Audio_OGG/sfx_campfire.ogg"
@@ -701,6 +746,9 @@
     "79344418d754a59730b79d1874752e9592143db34abe8adf138fa9a92a4768e9": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Unity/Superhero_Male_FullBody.fbx"
     ],
+    "79764da1cac9d9e6b647e2718097f5e128f9c14980721b0da8a452de12d0e597": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Unreal Normal Maps/T_Orc_Male_Normal.png"
+    ],
     "7a450832ca276c3d8299acaf78cd83c53b4290d79375c85266286ef617932e46": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Female.bin"
     ],
@@ -770,6 +818,9 @@
     "871a758f7b42ef4957efc1f80589303a2d0c5cc79ba19fd7e565da248442e68e": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/smokebomb.fbx"
     ],
+    "888b97d364e48759b7156bd7aab93e998b3cf45d24c47d0426960df7978d6e97": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Variations/T_Elf_Male_BaseColor_3.png"
+    ],
     "888e45aff64aba1bea6ef3abfad27024b2697f7adbab319c089bc70c077c4a5b": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/spellbook_open.bin"
     ],
@@ -799,6 +850,9 @@
     ],
     "8d0a87d7165e5da0761418491511d2187e46de359e2f65110538f8b91a48e6af": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Puglin.glb"
+    ],
+    "8dce54037272c4144bc78cb5754c91baeb04bb2b7e1debe04413f5cfaf458a78": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Unreal Normal Maps/T_FantasyHair_Normal.png"
     ],
     "8df8a98f513dd2236789992f575dbab9552a724e6dd9ce9d2e061690eccfa439": [
       "Ultimate_Modular_Women_Pack-glb/Soldier.glb"
@@ -851,6 +905,9 @@
     "96f196572282816d798fa34fc2485e963d79b58d666b02ac24170adf7c476954": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Samples/druid.png"
     ],
+    "97dfe9e14f580f1e95f13b32d1fecad617ab5cfbc379eeb955ae7810863ace4a": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Exports/FBX (Unity)/Elf_Female.fbx"
+    ],
     "97f505a035b1379d65bd24462bce88f169a1be9b64f9835eb0ae63acbe95c62c": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/sword_2handed_color.obj"
     ],
@@ -869,6 +926,9 @@
     "9b25cf9200216eb754b79cf4c63b5380c419780788322f3c57cdd2b3e02679a6": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Male_Normal.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/Normals Unity - Godot/T_Superhero_Male_Normal.png"
+    ],
+    "9b2c9dad95b182612850bad77999a8b501ef369d61ed4e911761bde24651d1c9": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Variations/T_FantasyHair_BaseColor_2.png"
     ],
     "9b32cd2e7aa4099342145c08587b85bef17562850abe19ef0332544f03b71821": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/crossbow_1handed.fbx"
@@ -952,6 +1012,9 @@
     "a962c42961a6b929f338646d112fc3a3f21cc90bf5b0288fdd0cd3209f4999a1": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/smokebomb.gltf"
     ],
+    "a98c4e2a80d92946813eb950b4a75fb3736bb4c2959655f2bbdd3fe6d72e4168": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Unreal Normal Maps/T_Elf_Male_Normal.png"
+    ],
     "aa2b2d543fd61b6b781ffc23c173eda4baeb026dabb53af5ff3e781ba77ecf68": [
       "kenney_animated-characters-protagonists/Skins/criminal-masculine.png"
     ],
@@ -964,6 +1027,9 @@
     "accce97dcde54ddb83b6512f616b7a5f5892aad28a7405b518116ec864725a81": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/crossbow_2handed.gltf"
     ],
+    "acd9282e753e8ef5effbba0c291ab5f9b45c36c39fd668b7fdf04ca569ef40f3": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Variations/T_Elf_Female_BaseColor_2.png"
+    ],
     "acf56e7eb64e37ea4ab2a6b072dbbcfd315ba45a511bee141e5541421e2f2238": [
       "Quaternius_Nature_Village_GLB/village/Barrel.glb"
     ],
@@ -975,6 +1041,9 @@
     ],
     "adedf28000a0716f689b009a70314506fc62f827498f77ba852acb5610f3f3f4": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.gltf"
+    ],
+    "ae488acdc40d4ddf5076d4b5f75c157dc408e7a45b53059a843e6fdf5d176f32": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Elf_Female_BaseColor_1.png"
     ],
     "ae6fae77b743a069c94de27005033bed5004e2b3bf4e637553dfac2f15ae5df8": [
       "PolyHaven_Terrain_PBR_Textures/sky_equirect.jpg"
@@ -994,17 +1063,29 @@
     "af954ddf85466f5c1c7b9dcd5e9efe94d5c00d50a2f0fb9119e6cb365a824811": [
       "Aetheria_LowPoly_World_Props_GLB/chest_loot.glb"
     ],
+    "afd0780c94485f2fc4d9c6e3847cc8d478f4819d6a0c8fe0bb09637b593ef528": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Exports/GLB (Godot-Unreal)/Elf_Female.glb"
+    ],
     "b10b1e7a8dfc8253b93a37d757feb708a7c046f9f7b940e7cf83338011af5165": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/mug_empty.obj"
     ],
+    "b15123d4d1f24097d89d358a1c495f13ef78a59fc747515ed4039125be691180": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_FantasyHair_BaseColor_1.png"
+    ],
     "b1f3286b601ad2909995d739eebff5b79c6b011c6cfe4b1101709fc968c2ce1c": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/shield_round_barbarian.fbx"
+    ],
+    "b27f71cc5c494b556f36ab22de8a41072b07215945fecf0fe2970d9fc37ce7c5": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Orc_Male_Normal.png"
     ],
     "b2e4b0fc7ab3c619e7f37d36545633ad32d2e8b8f89e1431589421294ad5568e": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Unreal-Engine-README.txt"
     ],
     "b59019f054055c5c1356a8c75a93a064f334180183112ab374526000ea6c9f2a": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_badge_color.gltf"
+    ],
+    "b618577d3566575e6fe6f877203e3f9efce8ccfde8c82aca7e92061cfeafd008": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Orc_Female_Roughness.png"
     ],
     "b62fe3b8d09d3d14caca88255d7002108caa6063405658940b2b4807f1fc081a": [
       "kenney_animated-characters-protagonists/Animations/GLB format/jump.glb"
@@ -1017,6 +1098,18 @@
     ],
     "b95b529111d74351bc1a0bcb73f4d5ff812d54de31144c52a7d836deb49429ab": [
       "kenney_animated-characters-protagonists/Skins/Source/criminal-masculine.svg"
+    ],
+    "b96361e8395701d05fdf86abff7a77afc5e321d61020c392ec0e698bcf12ab91": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Elf_Male_Normal.png"
+    ],
+    "baa6dd9a5940ff1d13d51cc6939c1f0213836216368e0af3f297989cd8e7bbb9": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Variations/T_Elf_Female_BaseColor_3.png"
+    ],
+    "bae2cb31cb110e481c038e22cb02f78d298385d7d11d805798e61a1085e011bf": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Variations/T_Orc_Female_BaseColor_3.png"
+    ],
+    "bb27bb56c5001df10f4c64236f07af9acbcd0ac2f05ce962aec79b3727c1d558": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Eye_Green.png"
     ],
     "bb61908a02052bc344c075a148c7cec89fa906ef3d446abf92c2cad0de73b906": [
       "Quaternius_Nature_Village_GLB/nature/BushBerries_1.glb"
@@ -1098,8 +1191,14 @@
     "c91ef54606aad25a9d1191deaba90cb411c0067d8cef262b2f4819f242e5b365": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Beard.gltf"
     ],
+    "c98938e3295cd3d8afcbb6f05856618f39e72d11e75038bca2105ee3b4602930": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Elf_Female_Normal.png"
+    ],
     "c98eee1d2a91a1a894bbbe5b54f0b262bfcfc268d4eab17fbbde5b0a40885f53": [
       "Quaternius_Nature_Village_GLB/village/Cart.glb"
+    ],
+    "ca9eed833fea635f01057cc56727ac35045f24e4a89cfcd04e254979a22a8f53": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Exports/GLB (Godot-Unreal)/Orc_Female.glb"
     ],
     "caaef31203799b6f31431add1c2bbcd4e8365e3d7ec9270d2c2e51eb42bbb5fe": [
       "Freesound_World_Audio_OGG/sfx_hit.ogg"
@@ -1134,6 +1233,9 @@
     "ced6afcce12cc72a27e30fc06880401aff2b3fe883a01739299a5b49e5f7509e": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Regular.gltf"
     ],
+    "cf325a7131471e4e10fd2e31e74bfc4f383560aee040bd6fe5cfb39894cceceb": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Variations/T_FantasyHair_BaseColor_3.png"
+    ],
     "cf922460b43ccd31e983e34db05514c9d451dd2f9cdd01a843978e797719f859": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Normal.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/Normals Unity - Godot/T_Superhero_Female_Normal.png"
@@ -1146,6 +1248,9 @@
     ],
     "cff2ec4718aa9cc883ada647269c1bd467562a87c1b637cb18bb052502a39f3d": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_spikes_color.obj"
+    ],
+    "d02e9c6ce981faee20a69a16ef2398b02b5c5de287315dfc1e539ec64583477a": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Variations/T_Elf_Male_BaseColor_2.png"
     ],
     "d053c8d304810c7d8f5573330b3aa50a17e53eb40637552a86bd8fa4e08fd451": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_crossbow.mtl"
@@ -1188,6 +1293,9 @@
     "d4c10e7867680b51cf401a952834eacab08174b45d5f00e5290f450795469fc8": [
       "Vuena_CC0_Monsters_Owl_GLB/monsters/monster_03_ghost.glb"
     ],
+    "d5e6d6ee99ff8eeffbd21fb146a82f28815eb25752119566c2422a08cc62ffb3": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Exports/FBX (Unity)/Orc_Male.fbx"
+    ],
     "d7472607ba27dc3c9bc59007e525e69dc6e5e9ca4fd216ccec284750dcfa9809": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/mug_full.fbx"
     ],
@@ -1203,14 +1311,23 @@
     "d802dcfaf6eb5c267157baec1e724371c092aebe160e216be9466d2074518384": [
       "Quaternius_Nature_Village_GLB/nature/Rock_2.glb"
     ],
+    "d927e96b7646a4faaa474ffe891ff346bd4aecae6a5209cfd2dbd215617f16ac": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Variations/T_Orc_Male_BaseColor_2.png"
+    ],
     "d96160192eca609b88890040e9e98e0d196a06e30189747f391ed639fff641c8": [
       "Quaternius_Nature_Village_GLB/nature/BirchTree_1.glb"
     ],
     "da2e46910f958452dff29c8955609e1c7796aab7130a223734de38ab06856a0a": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/crossbow_2handed.fbx"
     ],
+    "da55e516ddab7edd1727c0e63d66cdc35079820cc2b8235158841a264103f8f4": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Orc_Male_Roughness.png"
+    ],
     "da7857e41d902cdd39e894563a544719901a9af55053f2b96b21019ed6717677": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/dagger.bin"
+    ],
+    "da88be46c64d390d816d56d4a9464463ec0f6b8edc99a5e3834689b5dd1aba01": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Elf_Male_BaseColor_1.png"
     ],
     "dac08f4ffc81561ef8ea6c43dc345d760aafe9134a59d629e96c95f49ae7a20d": [
       "Quaternius_Nature_Village_GLB/village/WoodenTorch_Fire.glb"
@@ -1220,6 +1337,9 @@
     ],
     "db8d6c4bcf7f6119703565220770241a4d98047f22dcd011e66557cb7df795c1": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/arrow_bow.gltf"
+    ],
+    "dc1fbb4cdb647a9d40d5ee1fd77dadb201744749bc8777c840af400a8ccd168e": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Orc_Male_BaseColor_1.png"
     ],
     "dd052a109d5a003fa7ebe4641c31e89a5189ad8d606ee8fc969d05e2d99dab38": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_round.gltf"
@@ -1249,8 +1369,14 @@
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Male_Dark.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Dark.png"
     ],
+    "dfc6d03f7ca806a129a08d86f7480abc20c1cf8c5a4a31a4717b21170d6183ad": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_FantasyHair_Normal.png"
+    ],
     "dfef92e4557006dff93beec9cfe53aa6ba8abae80979cc370118d49b9de1b736": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/sword_2handed.fbx"
+    ],
+    "e09dd599e6f06fb5402f9a187aba0dde3f6c040382e62ff1c77b46815963c643": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Elf_Male_Roughness.png"
     ],
     "e0dc086cfc9c20eff1449461146c070b061fa8126056e7a79f900214bfe598ae": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_Buns.fbx"
@@ -1318,6 +1444,9 @@
     "ec294eb3dbe1b2027090e336255fa34ade5f2182c8964530404f3af7ad45939e": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Female.gltf"
     ],
+    "ecab8daaf9070a55cf93d5cef47b3204ef81a60ae0d99c3b0a9f354d66438397": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/License_Standard.txt"
+    ],
     "ecd7c81959f3985d6254458a440daaaa18a8bfbb1dbe111c68a04a72374d54db": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_SimpleParted.bin"
     ],
@@ -1353,6 +1482,9 @@
     ],
     "f3350f34273f076e0adbae0097c899f8f107131b4fcd38cae8c5bc1719f583fe": [
       "Quaternius_Nature_Village_GLB/nature/Rock_Moss_1.glb"
+    ],
+    "f439a3d3abece99e73cf3f408237de1fc1bba018034fec62229a55373693ca16": [
+      "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Variations/T_Orc_Female_BaseColor_2.png"
     ],
     "f4c260118fead5cf6ef4b60e9ea0283880b8505800aa7d117252ec0807bffcec": [
       "kenney_animated-characters-protagonists/Animations/GLB format/shoot.glb"

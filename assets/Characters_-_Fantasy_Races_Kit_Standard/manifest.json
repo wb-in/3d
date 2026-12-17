@@ -149,7 +149,7 @@
   ],
   "totalOriginalFiles": 47,
   "totalOriginalBytes": 101139670,
-  "totalChunkFiles": 139,
+  "totalChunkFiles": 44,
   "files": [
     {
       "originalPath": "Characters - Fantasy Races Kit[Standard]/Exports/FBX (Unity)/Elf_Female.fbx",
@@ -246,9 +246,10 @@
       "sha256": "8fde3e49385c3b3dc214bfe2bc61dde6f873a06f57cab9b245c8fc2543bc7496",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 48246092
+      "bundleOffset": 48246092,
+      "dupeOf": "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Godot_Setup.png"
     },
     {
       "originalPath": "Characters - Fantasy Races Kit[Standard]/Importing_UnrealUnity.png",
@@ -378,9 +379,10 @@
       "sha256": "9ed61f7726a54fe346a78b9e5a18905d8e2b88f86235d97f53cd207a26f3f8c7",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 60465364
+      "bundleOffset": 60465364,
+      "dupeOf": "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal.png"
     },
     {
       "originalPath": "Characters - Fantasy Races Kit[Standard]/Textures/T_Eye_Orc.png",
@@ -521,9 +523,10 @@
       "sha256": "a74aa37050f26fe336e7dbe5d1e9f01942879dd541c67be2f836633529bc68b7",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 82436065
+      "bundleOffset": 82436065,
+      "dupeOf": "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Eye_Normal.png"
     },
     {
       "originalPath": "Characters - Fantasy Races Kit[Standard]/Textures/Unreal Normal Maps/T_FantasyHair_Normal.png",
