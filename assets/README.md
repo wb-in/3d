@@ -1,27 +1,8 @@
-# Game Asset Bridge Vault (`assets/`)
+# assets/ — chunked asset vault (auto-managed)
 
-This directory contains game development assets uploaded in `< 1 MB` Base64 `.txt` chunks with full folder structure and SHA-256 verification metadata.
-
-## For AI Coding Agents & Developers
-1. Inspect `ASSET_CATALOG.json` to discover all available asset packs and sample file paths.
-2. Read any pack's `manifest.json` or `README_AI.md` for the full original directory tree.
-3. Run the zero-dependency Python reassembler to restore all original binaries (`.png`, `.wav`, `.ogg`, `.glb`, `.ttf`, etc.) into their exact original folders:
-```bash
-python3 assets/reassemble.py --root assets --out ./game_assets
-```
-
-## Synced Asset Packs (14)
-- **Bestiary_-_Dungeon_Monsters_Kit_Standard** — 22 files (46.53 MB), 77 chunks • [data, model_3d, sprite] • [`manifest.json`](Bestiary_-_Dungeon_Monsters_Kit_Standard/manifest.json)
-- **PolyHaven_Terrain_PBR_Textures** — 8 files (717.2 KB), 8 chunks • [sprite] • [`manifest.json`](PolyHaven_Terrain_PBR_Textures/manifest.json)
-- **Quaternius_Nature_Village_GLB** — 36 files (3.11 MB), 36 chunks • [model_3d] • [`manifest.json`](Quaternius_Nature_Village_GLB/manifest.json)
-- **Quaternius_Animated_Animals_GLB** — 6 files (3.15 MB), 6 chunks • [model_3d] • [`manifest.json`](Quaternius_Animated_Animals_GLB/manifest.json)
-- **Quaternius_Monsters_Bestiary_GLB** — 5 files (1.66 MB), 5 chunks • [model_3d] • [`manifest.json`](Quaternius_Monsters_Bestiary_GLB/manifest.json)
-- **Vuena_CC0_Monsters_Owl_GLB** — 4 files (2.10 MB), 5 chunks • [model_3d] • [`manifest.json`](Vuena_CC0_Monsters_Owl_GLB/manifest.json)
-- **Freesound_World_Audio_OGG** — 13 files (488.8 KB), 13 chunks • [audio, data] • [`manifest.json`](Freesound_World_Audio_OGG/manifest.json)
-- **KayKit_Adventurers_2.0_FREE** — 250 files (21.96 MB), 207 chunks • [data, model_3d, other, sprite] • [`manifest.json`](KayKit_Adventurers_2.0_FREE/manifest.json)
-- **Universal_Animation_Library_2_Standard** — 13 files (69.43 MB), 102 chunks • [data, model_3d, sprite] • [`manifest.json`](Universal_Animation_Library_2_Standard/manifest.json)
-- **Aetheria_LowPoly_World_Props_GLB** — 15 files (583.3 KB), 15 chunks • [model_3d] • [`manifest.json`](Aetheria_LowPoly_World_Props_GLB/manifest.json)
-- **Universal_Base_Characters_Standard** — 112 files (126.43 MB), 263 chunks • [data, model_3d, other, sprite] • [`manifest.json`](Universal_Base_Characters_Standard/manifest.json)
-- **Universal_Animation_Library_Standard** — 9 files (60.70 MB), 93 chunks • [data, model_3d, sprite] • [`manifest.json`](Universal_Animation_Library_Standard/manifest.json)
-- **Ultimate_Modular_Women_Pack-glb** — 10 files (14.97 MB), 30 chunks • [model_3d] • [`manifest.json`](Ultimate_Modular_Women_Pack-glb/manifest.json)
-- **kenney_animated-characters-protagonists** — 43 files (8.68 MB), 43 chunks • [data, model_3d, other, sprite] • [`manifest.json`](kenney_animated-characters-protagonists/manifest.json)
+- **Find:** `assets/INDEX.md` (table) or `python3 tools/assetkit.py search <words>`
+- **Use:** `python3 tools/assetkit.py get <Pack> "<glob>" -o games/<game>/assets --flat`
+- **Add:** `python3 tools/assetkit.py add <dir|zip|url> --pack <Name> --license CC0 --source <url> --push`  — or drop files in `_inbox/`
+- **Duplicates:** compared by SHA-256 of file content (name is irrelevant). GitHub workflow `asset-guard` deletes newcomers that already exist.
+- Layout: `<Pack>/manifest.json · pack.meta.json · README_AI.md · chunks/**.partNNNN.txt` (base64, <1 MB each). `_index/hashes.json` = hash registry. Don't edit by hand.
+- Restore a whole pack (rarely needed): `python3 assets/reassemble.py --pack assets/<Pack> --out ./out`

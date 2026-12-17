@@ -9,7 +9,7 @@
   "bundleChunkPaths": [],
   "totalOriginalFiles": 22,
   "totalOriginalBytes": 48790292,
-  "totalChunkFiles": 77,
+  "totalChunkFiles": 76,
   "files": [
     {
       "originalPath": "Bestiary - Dungeon Monsters Kit[Standard]/Exports/FBX (Unity)/Imp.fbx",
@@ -93,11 +93,10 @@
       "sha256": "8fde3e49385c3b3dc214bfe2bc61dde6f873a06f57cab9b245c8fc2543bc7496",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Importing_Godot.png.part0001.txt"
-      ],
-      "bundleOffset": 0
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "bundleOffset": 0,
+      "dupeOf": "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Godot_Setup.png"
     },
     {
       "originalPath": "Bestiary - Dungeon Monsters Kit[Standard]/Importing_UnrealUnity.png",

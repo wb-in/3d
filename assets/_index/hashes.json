@@ -5,6 +5,9 @@
     "0058f761d01d6465717badb13565f1ad1cfbc3afa7841b993cc6902e3a9bea08": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/fbx/Ranger.fbx"
     ],
+    "00740c23f48581876bc9d1eca8be7d1d35418097901e27b0288b43cd13576d13": [
+      "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Exports/FBX (Unity)/Imp.fbx"
+    ],
     "00899e7d2cceebab8c07456ca1c25e54e441eb271bb3427c3d12e371c2ef5189": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_Beard.fbx"
     ],
@@ -124,6 +127,9 @@
     ],
     "160e6b52e6e696fe363e64ea126b0c49bb410e558808f6a96b18322d519f8448": [
       "kenney_animated-characters-protagonists/Models/FBX format/character-large.fbx"
+    ],
+    "16e164c50c2f2dbc7038af9ed45ee8d074c6eb6d31eb965ea8fb523f806a3083": [
+      "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_ORM.png"
     ],
     "172f230aae0d4366c3cfc0402b2e6d1811b11f8487344bff28605eeacac1558d": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_2_Normal.png",
@@ -307,14 +313,26 @@
     "34818768f3e9298c9580ea79bfca2b79854a36877888a5e1e5df374b015f9e89": [
       "Quaternius_Animated_Animals_GLB/Stag.glb"
     ],
+    "34a4de1134f8833b5fd4a96044876e7fa78b63c02e35d90fd00f37b90a8d108f": [
+      "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_ORM.png"
+    ],
     "3645858289beb51643155a924e5148735dd5fe226230532936375c06ba829dec": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Normal.png"
     ],
     "37203cfea4150b1b14275fcc7cc8c589a8e13696c84ccfa9014393f463ce3a10": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/staff.obj"
     ],
+    "37729d358c248c7a43e4e07653c9978d4806d8875c0807e206b74c7ab503a0bc": [
+      "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_BaseColor_2.png"
+    ],
+    "37aa60b30cad62c96b71892ff6aadf4a343293242d0e945f0550d465cc42916a": [
+      "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/Unreal Normals/T_Puglin_Normal_Unreal.png"
+    ],
     "38e4e6429d8af5849bb23e9585266f8c17dfe3e987bda89dec58f606aaedcf31": [
       "Ultimate_Modular_Women_Pack-glb/Adventurer.glb"
+    ],
+    "38fa700321bb27f7578197f37f1bb5d7ab2029b47722670b042b6549f7fd51ba": [
+      "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_Emissive.png"
     ],
     "39f1306790e50996916e77797c6a444df98bb5a6215f5af201819ed37eac835c": [
       "Quaternius_Nature_Village_GLB/village/Fence.glb"
@@ -518,6 +536,9 @@
     "5df79fe0537ae4772084e06ff28cf0604c3c78ddffed0ac54fd92fbe39cfd512": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/arrow_bow.fbx"
     ],
+    "5e2d5dc16c56607733c2b8f44b01142d09c620fde08bf162f836bff78f553985": [
+      "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_Normal.png"
+    ],
     "5e98acd3561c814127326fdc78e74f20dfa1c3397760006d17ebaea4c8d7a24d": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_SimpleParted.fbx"
     ],
@@ -533,6 +554,9 @@
     "5f89b2e927fc6a5d4308e829e9c931e3c095ea70ad759cfdfe6005ac4e33814d": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_spikes.gltf"
     ],
+    "609a1dc35ef8e3b1c632843835b8b48afb37a2e0925bb3631ba67292b970181d": [
+      "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_BaseColor_1.png"
+    ],
     "60dd845f6c7c149e0465a808539b20906f7439e73a98fa0d82fcd85f660bf6d8": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/arrow_bow_bundle.fbx"
     ],
@@ -547,6 +571,9 @@
     ],
     "639cd0ba5106fbdf65370b52b9290091d3bd92fe267693abc8dc474471bb800f": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/ranger_texture.png"
+    ],
+    "63ac2c5c8ea90c834016557a8bea2336588c03893516cf74cdec640be0b65b9a": [
+      "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Exports/FBX (Unity)/Puglin.fbx"
     ],
     "656f8a2553d809d5d87e9fd303968c0e76d9de4efd664703de06d8ce9776db26": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_crossbow.obj"
@@ -568,6 +595,9 @@
     ],
     "6982fa8504bb22b62cfafe8e03d749ffb79b5e905620844665cc37946c1bd62e": [
       "Quaternius_Nature_Village_GLB/nature/Lilypad.glb"
+    ],
+    "6a2c6a416f09e4245d8ed3bb107c001feca4c6ac12e6405844b0a77848dba002": [
+      "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_BaseColor_3.png"
     ],
     "6a34267233587ccd3a0e0fb0582a4c8aa37720cc65d5c549abdf3839fbbe9991": [
       "kenney_animated-characters-protagonists/Animations/FBX format/walk.fbx"
@@ -767,6 +797,9 @@
     "8cee20ab1bc55130092447e810e26df22dd2803eccc54f52137a7d54d7ab88a8": [
       "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb"
     ],
+    "8d0a87d7165e5da0761418491511d2187e46de359e2f65110538f8b91a48e6af": [
+      "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Puglin.glb"
+    ],
     "8df8a98f513dd2236789992f575dbab9552a724e6dd9ce9d2e061690eccfa439": [
       "Ultimate_Modular_Women_Pack-glb/Soldier.glb"
     ],
@@ -811,6 +844,9 @@
     ],
     "9550d99d6eafdcf1cc7468c58573d9556d7eec71fc111bd8e3a3b8a7ee79afaf": [
       "Aetheria_LowPoly_World_Props_GLB/obelisk_shrine.glb"
+    ],
+    "95cf71aecd87086be74122f5785da8d082634c386ca0ddb2d19521ea5c67a247": [
+      "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_BaseColor_2.png"
     ],
     "96f196572282816d798fa34fc2485e963d79b58d666b02ac24170adf7c476954": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Samples/druid.png"
@@ -864,6 +900,9 @@
     ],
     "9ef9672e93b231fc4e0e19238edfae3be22513aaf634df1898f45842ce6e4b5f": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/mage_texture.png"
+    ],
+    "9f52b25d4cc0d4221767cb3f441587e64365b7809a9855d022d76d341429d212": [
+      "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Importing_UnrealUnity.png"
     ],
     "a06d5a433da93bd583536c3f1a636859ad75e5e594a82f33372c0b503e4245c7": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/smokebomb.bin"
@@ -927,6 +966,9 @@
     ],
     "acf56e7eb64e37ea4ab2a6b072dbbcfd315ba45a511bee141e5541421e2f2238": [
       "Quaternius_Nature_Village_GLB/village/Barrel.glb"
+    ],
+    "ad51676d10157c4a695f25612b3ec6dc2749a3234759698235f0526f80681bc3": [
+      "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_BaseColor_3.png"
     ],
     "add0a2984ccf854ed8ce5e383b3e5678ab6c06a400e5b0f3e1e99053a6d5a36f": [
       "PolyHaven_Terrain_PBR_Textures/cliff_rock_diff.jpg"
@@ -1026,6 +1068,15 @@
     "c55e025638cfbdac33e117a83abac8d01b8d7056a0f7514c72daf937512de932": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/bow_withString.gltf"
     ],
+    "c56921f3f092a186dc2e8069c187bd66310f7470fc6aefb91e660f084f46b62d": [
+      "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_Emissive.png"
+    ],
+    "c63c3203208c86e026be8c65915e986450d305f9d31c5941e772cfc2639d45e5": [
+      "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/License_Standard.txt"
+    ],
+    "c6cba0fbcfc293ef797936c2f45f49f1aef1274481338dd5abc186fedafe726d": [
+      "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Preview.jpg"
+    ],
     "c70d6eb917b8a740727e238e28b8c7d1a87dd1ee47d77faf6e5b78227039f28c": [
       "Quaternius_Nature_Village_GLB/village/Sword.glb"
     ],
@@ -1086,6 +1137,12 @@
     "cf922460b43ccd31e983e34db05514c9d451dd2f9cdd01a843978e797719f859": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Normal.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/Normals Unity - Godot/T_Superhero_Female_Normal.png"
+    ],
+    "cfc689f3162f0cfe72d0d4637ae348dc54b3e34083b1c96d2721b95176186df0": [
+      "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Imp.glb"
+    ],
+    "cfcd39f47d1e86830e2969b7fa5535876ad59a88c1b720c07aade81d6634ac11": [
+      "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_Normal.png"
     ],
     "cff2ec4718aa9cc883ada647269c1bd467562a87c1b637cb18bb052502a39f3d": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_spikes_color.obj"
@@ -1264,6 +1321,9 @@
     "ecd7c81959f3985d6254458a440daaaa18a8bfbb1dbe111c68a04a72374d54db": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_SimpleParted.bin"
     ],
+    "ed6ca1d71cf97686eadf3631cab2e9f6bb54d80e42b0a0fbd7f0a12419837775": [
+      "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/Unreal Normals/T_Imp_Normal_Unreal.png"
+    ],
     "eebdae322d2611854c4fa6befb29d9a32e0367c495b817212f8431f02ab46a1e": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_round_barbarian.gltf"
     ],
@@ -1272,6 +1332,9 @@
     ],
     "f0676d282e7f5a927701699b48a6f561185628aa1227fe7161b5e3854da1cbd0": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/crossbow_1handed.fbx"
+    ],
+    "f103514119fbb071abde8a62cc1fc1a1f05fc3bdae8a78e1abb9916a79664f7e": [
+      "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_BaseColor_1.png"
     ],
     "f11434d3e5e4df929dacd2c69d15734effb82babf8176a80bb040d2007f5f882": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/barbarian_texture.png"
