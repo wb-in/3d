@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 1,
+  "packName": "Bestiary_-_Dungeon_Monsters_Kit_Standard",
+  "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/4947391/18998851?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=3edfcce40115d057d0b5606758e7e9ee%2F20261217%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261217T024319Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=d9d800c410ca677ab56c30ecb9da2daace44e24357aa6186427721ba4c6ec952",
+  "createdAtIso": "2026-12-17T02:44:13Z",
+  "chunkMaxBytes": 972800,
+  "encoding": "base64-concat",
+  "packagingMode": "per-file",
+  "bundleChunkPaths": [],
+  "totalOriginalFiles": 22,
+  "totalOriginalBytes": 48790292,
+  "totalChunkFiles": 77,
+  "files": [
+    {
+      "originalPath": "Bestiary - Dungeon Monsters Kit[Standard]/Exports/FBX (Unity)/Imp.fbx",
+      "fileName": "Imp.fbx",
+      "byteSize": 1019948,
+      "sha256": "00740c23f48581876bc9d1eca8be7d1d35418097901e27b0288b43cd13576d13",
+      "mimeType": "application/octet-stream",
+      "category": "model_3d",
+      "chunkCount": 2,
+      "chunkPaths": [
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/FBX (Unity)/Imp.fbx.part0001.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/FBX (Unity)/Imp.fbx.part0002.txt"
+      ],
+      "bundleOffset": 0
+    },
+    {
+      "originalPath": "Bestiary - Dungeon Monsters Kit[Standard]/Exports/FBX (Unity)/Puglin.fbx",
+      "fileName": "Puglin.fbx",
+      "byteSize": 517372,
+      "sha256": "63ac2c5c8ea90c834016557a8bea2336588c03893516cf74cdec640be0b65b9a",
+      "mimeType": "application/octet-stream",
+      "category": "model_3d",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/FBX (Unity)/Puglin.fbx.part0001.txt"
+      ],
+      "bundleOffset": 0
+    },
+    {
+      "originalPath": "Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Imp.glb",
+      "fileName": "Imp.glb",
+      "byteSize": 9412932,
+      "sha256": "cfc689f3162f0cfe72d0d4637ae348dc54b3e34083b1c96d2721b95176186df0",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 13,
+      "chunkPaths": [
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Imp.glb.part0001.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Imp.glb.part0002.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Imp.glb.part0003.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Imp.glb.part0004.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Imp.glb.part0005.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Imp.glb.part0006.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Imp.glb.part0007.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Imp.glb.part0008.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Imp.glb.part0009.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Imp.glb.part0010.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Imp.glb.part0011.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Imp.glb.part0012.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Imp.glb.part0013.txt"
+      ],
+      "bundleOffset": 0
+    },
+    {
+      "originalPath": "Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Puglin.glb",
+      "fileName": "Puglin.glb",
+      "byteSize": 7851812,
+      "sha256": "8d0a87d7165e5da0761418491511d2187e46de359e2f65110538f8b91a48e6af",
+      "mimeType": "model/gltf-binary",
+      "category": "model_3d",
+      "chunkCount": 11,
+      "chunkPaths": [
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Puglin.glb.part0001.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Puglin.glb.part0002.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Puglin.glb.part0003.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Puglin.glb.part0004.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Puglin.glb.part0005.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Puglin.glb.part0006.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Puglin.glb.part0007.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Puglin.glb.part0008.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Puglin.glb.part0009.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Puglin.glb.part0010.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Puglin.glb.part0011.txt"
+      ],
+      "bundleOffset": 0
+    },
+    {
+      "originalPath": "Bestiary - Dungeon Monsters Kit[Standard]/Importing_Godot.png",
+      "fileName": "Importing_Godot.png",
+      "byteSize": 499312,
+      "sha256": "8fde3e49385c3b3dc214bfe2bc61dde6f873a06f57cab9b245c8fc2543bc7496",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Importing_Godot.png.part0001.txt"
+      ],
+      "bundleOffset": 0
+    },
+    {
+      "originalPath": "Bestiary - Dungeon Monsters Kit[Standard]/Importing_UnrealUnity.png",
+      "fileName": "Importing_UnrealUnity.png",
+      "byteSize": 180229,
+      "sha256": "9f52b25d4cc0d4221767cb3f441587e64365b7809a9855d022d76d341429d212",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Importing_UnrealUnity.png.part0001.txt"
+      ],
+      "bundleOffset": 0
+    },
+    {
+      "originalPath": "Bestiary - Dungeon Monsters Kit[Standard]/License_Standard.txt",
+      "fileName": "License_Standard.txt",
+      "byteSize": 4608,
+      "sha256": "c63c3203208c86e026be8c65915e986450d305f9d31c5941e772cfc2639d45e5",
+      "mimeType": "text/plain",
+      "category": "data",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/License_Standard.txt.part0001.txt"
+      ],
+      "bundleOffset": 0
+    },
+    {
+      "originalPath": "Bestiary - Dungeon Monsters Kit[Standard]/Preview.jpg",
+      "fileName": "Preview.jpg",
+      "byteSize": 388860,
+      "sha256": "c6cba0fbcfc293ef797936c2f45f49f1aef1274481338dd5abc186fedafe726d",
+      "mimeType": "image/jpeg",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Preview.jpg.part0001.txt"
+      ],
+      "bundleOffset": 0
+    },
+    {
+      "originalPath": "Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_BaseColor_1.png",
+      "fileName": "T_Imp_BaseColor_1.png",
+      "byteSize": 1331824,
+      "sha256": "f103514119fbb071abde8a62cc1fc1a1f05fc3bdae8a78e1abb9916a79664f7e",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 2,
+      "chunkPaths": [
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_BaseColor_1.png.part0001.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_BaseColor_1.png.part0002.txt"
+      ],
+      "bundleOffset": 0
+    },
+    {
+      "originalPath": "Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_BaseColor_2.png",
+      "fileName": "T_Imp_BaseColor_2.png",
+      "byteSize": 1403892,
+      "sha256": "95cf71aecd87086be74122f5785da8d082634c386ca0ddb2d19521ea5c67a247",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 2,
+      "chunkPaths": [
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_BaseColor_2.png.part0001.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_BaseColor_2.png.part0002.txt"
+      ],
+      "bundleOffset": 0
+    },
+    {
+      "originalPath": "Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_BaseColor_3.png",
+      "fileName": "T_Imp_BaseColor_3.png",
+      "byteSize": 1269523,
+      "sha256": "6a2c6a416f09e4245d8ed3bb107c001feca4c6ac12e6405844b0a77848dba002",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 2,
+      "chunkPaths": [
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_BaseColor_3.png.part0001.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_BaseColor_3.png.part0002.txt"
+      ],
+      "bundleOffset": 0
+    },
+    {
+      "originalPath": "Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_Emissive.png",
+      "fileName": "T_Imp_Emissive.png",
+      "byteSize": 13849,
+      "sha256": "c56921f3f092a186dc2e8069c187bd66310f7470fc6aefb91e660f084f46b62d",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_Emissive.png.part0001.txt"
+      ],
+      "bundleOffset": 0
+    },
+    {
+      "originalPath": "Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_Normal.png",
+      "fileName": "T_Imp_Normal.png",
+      "byteSize": 4267344,
+      "sha256": "5e2d5dc16c56607733c2b8f44b01142d09c620fde08bf162f836bff78f553985",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 6,
+      "chunkPaths": [
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_Normal.png.part0001.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_Normal.png.part0002.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_Normal.png.part0003.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_Normal.png.part0004.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_Normal.png.part0005.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_Normal.png.part0006.txt"
+      ],
+      "bundleOffset": 0
+    },
+    {
+      "originalPath": "Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_ORM.png",
+      "fileName": "T_Imp_ORM.png",
+      "byteSize": 2728869,
+      "sha256": "16e164c50c2f2dbc7038af9ed45ee8d074c6eb6d31eb965ea8fb523f806a3083",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 4,
+      "chunkPaths": [
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_ORM.png.part0001.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_ORM.png.part0002.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_ORM.png.part0003.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_ORM.png.part0004.txt"
+      ],
+      "bundleOffset": 0
+    },
+    {
+      "originalPath": "Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_BaseColor_1.png",
+      "fileName": "T_Puglin_BaseColor_1.png",
+      "byteSize": 1057525,
+      "sha256": "609a1dc35ef8e3b1c632843835b8b48afb37a2e0925bb3631ba67292b970181d",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 2,
+      "chunkPaths": [
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_BaseColor_1.png.part0001.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_BaseColor_1.png.part0002.txt"
+      ],
+      "bundleOffset": 0
+    },
+    {
+      "originalPath": "Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_BaseColor_2.png",
+      "fileName": "T_Puglin_BaseColor_2.png",
+      "byteSize": 1080836,
+      "sha256": "37729d358c248c7a43e4e07653c9978d4806d8875c0807e206b74c7ab503a0bc",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 2,
+      "chunkPaths": [
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_BaseColor_2.png.part0001.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_BaseColor_2.png.part0002.txt"
+      ],
+      "bundleOffset": 0
+    },
+    {
+      "originalPath": "Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_BaseColor_3.png",
+      "fileName": "T_Puglin_BaseColor_3.png",
+      "byteSize": 1332754,
+      "sha256": "ad51676d10157c4a695f25612b3ec6dc2749a3234759698235f0526f80681bc3",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 2,
+      "chunkPaths": [
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_BaseColor_3.png.part0001.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_BaseColor_3.png.part0002.txt"
+      ],
+      "bundleOffset": 0
+    },
+    {
+      "originalPath": "Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_Emissive.png",
+      "fileName": "T_Puglin_Emissive.png",
+      "byteSize": 19816,
+      "sha256": "38fa700321bb27f7578197f37f1bb5d7ab2029b47722670b042b6549f7fd51ba",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 1,
+      "chunkPaths": [
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_Emissive.png.part0001.txt"
+      ],
+      "bundleOffset": 0
+    },
+    {
+      "originalPath": "Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_Normal.png",
+      "fileName": "T_Puglin_Normal.png",
+      "byteSize": 3724431,
+      "sha256": "cfcd39f47d1e86830e2969b7fa5535876ad59a88c1b720c07aade81d6634ac11",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 6,
+      "chunkPaths": [
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_Normal.png.part0001.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_Normal.png.part0002.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_Normal.png.part0003.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_Normal.png.part0004.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_Normal.png.part0005.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_Normal.png.part0006.txt"
+      ],
+      "bundleOffset": 0
+    },
+    {
+      "originalPath": "Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_ORM.png",
+      "fileName": "T_Puglin_ORM.png",
+      "byteSize": 2694102,
+      "sha256": "34a4de1134f8833b5fd4a96044876e7fa78b63c02e35d90fd00f37b90a8d108f",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 4,
+      "chunkPaths": [
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_ORM.png.part0001.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_ORM.png.part0002.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_ORM.png.part0003.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_ORM.png.part0004.txt"
+      ],
+      "bundleOffset": 0
+    },
+    {
+      "originalPath": "Bestiary - Dungeon Monsters Kit[Standard]/Textures/Unreal Normals/T_Imp_Normal_Unreal.png",
+      "fileName": "T_Imp_Normal_Unreal.png",
+      "byteSize": 4265840,
+      "sha256": "ed6ca1d71cf97686eadf3631cab2e9f6bb54d80e42b0a0fbd7f0a12419837775",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 6,
+      "chunkPaths": [
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/Unreal Normals/T_Imp_Normal_Unreal.png.part0001.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/Unreal Normals/T_Imp_Normal_Unreal.png.part0002.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/Unreal Normals/T_Imp_Normal_Unreal.png.part0003.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/Unreal Normals/T_Imp_Normal_Unreal.png.part0004.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/Unreal Normals/T_Imp_Normal_Unreal.png.part0005.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/Unreal Normals/T_Imp_Normal_Unreal.png.part0006.txt"
+      ],
+      "bundleOffset": 0
+    },
+    {
+      "originalPath": "Bestiary - Dungeon Monsters Kit[Standard]/Textures/Unreal Normals/T_Puglin_Normal_Unreal.png",
+      "fileName": "T_Puglin_Normal_Unreal.png",
+      "byteSize": 3724614,
+      "sha256": "37aa60b30cad62c96b71892ff6aadf4a343293242d0e945f0550d465cc42916a",
+      "mimeType": "image/png",
+      "category": "sprite",
+      "chunkCount": 6,
+      "chunkPaths": [
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/Unreal Normals/T_Puglin_Normal_Unreal.png.part0001.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/Unreal Normals/T_Puglin_Normal_Unreal.png.part0002.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/Unreal Normals/T_Puglin_Normal_Unreal.png.part0003.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/Unreal Normals/T_Puglin_Normal_Unreal.png.part0004.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/Unreal Normals/T_Puglin_Normal_Unreal.png.part0005.txt",
+        "chunks/Bestiary - Dungeon Monsters Kit[Standard]/Textures/Unreal Normals/T_Puglin_Normal_Unreal.png.part0006.txt"
+      ],
+      "bundleOffset": 0
+    }
+  ]
+}
