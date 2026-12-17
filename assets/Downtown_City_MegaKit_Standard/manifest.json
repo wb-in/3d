@@ -359,7 +359,7 @@
   ],
   "totalOriginalFiles": 691,
   "totalOriginalBytes": 254214161,
-  "totalChunkFiles": 349,
+  "totalChunkFiles": 662,
   "files": [
     {
       "originalPath": "Exports/FBX (Unity)/Brick_90Angle_L.fbx",
@@ -7507,9 +7507,10 @@
       "sha256": "a37ca932c4287a67d9cf7f78997b5cc4b026ca7319a4c8454132d076307ca5cf",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 123936079
+      "bundleOffset": 123936079,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Concrete_Asphalt_BaseColor.png"
     },
     {
       "originalPath": "Textures/T_Concrete_BaseColor.png",
@@ -7518,9 +7519,10 @@
       "sha256": "697276f680b34d6321e6b06da208a0fc3516db372d4a7de543fc2c33e895f482",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 124924172
+      "bundleOffset": 124924172,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Concrete_BaseColor.png"
     },
     {
       "originalPath": "Textures/T_Concrete_Normal.png",
@@ -7529,9 +7531,10 @@
       "sha256": "e4de917d2506bff4b17d44380a136336cf16e5ea828edfdb8981f4f27e30a86a",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 126265766
+      "bundleOffset": 126265766,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Concrete_Normal.png"
     },
     {
       "originalPath": "Textures/T_Concrete_ORM.png",
@@ -7540,9 +7543,10 @@
       "sha256": "be17636c061a7c6c4f4bf23c3887a3f894da0e88394e233926e816c735a49244",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 130682536
+      "bundleOffset": 130682536,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Concrete_ORM.png"
     },
     {
       "originalPath": "Textures/T_CornerDamage_Normal.png",
@@ -7573,9 +7577,10 @@
       "sha256": "bcb7b1d7bb9801aae25720f495af76306d11cce7654f52763e3cb6b273845302",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 135347049
+      "bundleOffset": 135347049,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Dirt_BaseColor.png"
     },
     {
       "originalPath": "Textures/T_Dirt_Normal.png",
@@ -7584,9 +7589,10 @@
       "sha256": "88958149742c2ebf8447079edd80ac1133f7b72a5fce0c118206b2f742a350ea",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 137350318
+      "bundleOffset": 137350318,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Dirt_Normal.png"
     },
     {
       "originalPath": "Textures/T_Dirt_ORM.png",
@@ -7595,9 +7601,10 @@
       "sha256": "a2803d1ce2d6ccfdd0896de05a96e3c6aec898000c5897e1669c000faf2b2060",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 147001137
+      "bundleOffset": 147001137,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Dirt_ORM.png"
     },
     {
       "originalPath": "Textures/T_MarbleFloor_BaseColor.png",
@@ -7606,9 +7613,10 @@
       "sha256": "a01f57e2976d3af21a59f1ae18e12be84d2acae7ba3e93d184d2874224f737c0",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 148374510
+      "bundleOffset": 148374510,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_MarbleFloor_BaseColor.png"
     },
     {
       "originalPath": "Textures/T_MarbleFloor_Normal.png",
@@ -7617,9 +7625,10 @@
       "sha256": "52ba88ccfd35f072a51d11c31cdfb6e6ea8cde641ab4521115994d2c3216b451",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 149470224
+      "bundleOffset": 149470224,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_MarbleFloor_Normal.png"
     },
     {
       "originalPath": "Textures/T_MarbleFloor_ORM.png",
@@ -7628,9 +7637,10 @@
       "sha256": "95008e79cdba191b525afce2a95452fe28934efd5546d35919c24ea6cbcc0c22",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 150853052
+      "bundleOffset": 150853052,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_MarbleFloor_ORM.png"
     },
     {
       "originalPath": "Textures/T_MetalConcrete_BaseColor.png",
@@ -7639,9 +7649,10 @@
       "sha256": "adae656323f15cd2c3f1a6453685cb1ca104b700dc114076137cb3a4c253d3d0",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 151420912
+      "bundleOffset": 151420912,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_MetalConcrete_BaseColor.png"
     },
     {
       "originalPath": "Textures/T_MetalConcrete_Normal.png",
@@ -7650,9 +7661,10 @@
       "sha256": "93f95a96c32b27820c590301f00f5ba1d23d4054046d92bf6d58adbf23007419",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 152909540
+      "bundleOffset": 152909540,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_MetalConcrete_Normal.png"
     },
     {
       "originalPath": "Textures/T_MetalConcrete_ORM.png",
@@ -7661,9 +7673,10 @@
       "sha256": "c4d35f684d20c47f199bea2fbe098d60a000fa7d1489df0f00a4c3c1ace4fcb7",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 157725464
+      "bundleOffset": 157725464,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_MetalConcrete_ORM.png"
     },
     {
       "originalPath": "Textures/T_Noise_Drips.png",
@@ -7683,9 +7696,10 @@
       "sha256": "528cbe672c62384aa3bac703f574b60509bd69b4d492291cb2915022a12a449c",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 160169212
+      "bundleOffset": 160169212,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Ornaments_BaseColor.png"
     },
     {
       "originalPath": "Textures/T_Ornaments_Normal.png",
@@ -7694,9 +7708,10 @@
       "sha256": "c1aa6b307d47386b63e775ba88d82992dd0aaf34f1e4c2b7824002e3cc0a795a",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 164945860
+      "bundleOffset": 164945860,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Ornaments_Normal.png"
     },
     {
       "originalPath": "Textures/T_Ornaments_ORM.png",
@@ -7705,9 +7720,10 @@
       "sha256": "c65b673f871e6b4b2fa61fd110286a096d05d9a311e71ca71804cea46811885d",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 172118075
+      "bundleOffset": 172118075,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Ornaments_ORM.png"
     },
     {
       "originalPath": "Textures/T_RedBrick_BaseColor.png",
@@ -7716,9 +7732,10 @@
       "sha256": "ea85bfc02c4c807265a85f7ab50656f7eaa19f6567301d362d78c1d06da161ab",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 176666870
+      "bundleOffset": 176666870,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_RedBrick_BaseColor.png"
     },
     {
       "originalPath": "Textures/T_RedBrick_Normal.png",
@@ -7727,9 +7744,10 @@
       "sha256": "147f14d7f665d2598d0d796bd02a227f6b8b0fbc790c3e0737b1b90128101c93",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 178398933
+      "bundleOffset": 178398933,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_RedBrick_Normal.png"
     },
     {
       "originalPath": "Textures/T_RedBrick_ORM.png",
@@ -7738,9 +7756,10 @@
       "sha256": "dfba8a1da5ca7dcff1b707a051e82717e93013c2ad36c93b7a41b0f331414b70",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 185672592
+      "bundleOffset": 185672592,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_RedBrick_ORM.png"
     },
     {
       "originalPath": "Textures/T_RoofSlate_BaseColor.png",
@@ -7749,9 +7768,10 @@
       "sha256": "2057fecd5f405c56adfc94df056d3f0bcfe7cd3e444779bcabc85db389761503",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 188019551
+      "bundleOffset": 188019551,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_RoofSlate_BaseColor.png"
     },
     {
       "originalPath": "Textures/T_RoofSlate_Normal.png",
@@ -7760,9 +7780,10 @@
       "sha256": "cd5cb711b2cc4f59a846604309cb0d312596b0e178b3aa2cd56e3a2f84d9471b",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 189503243
+      "bundleOffset": 189503243,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_RoofSlate_Normal.png"
     },
     {
       "originalPath": "Textures/T_RoofSlate_ORM.png",
@@ -7771,9 +7792,10 @@
       "sha256": "7e8bafdd2a33af3d5ae9493305b48ed40c6ea8f7354808da6d6e40ec42a1e01b",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 193182567
+      "bundleOffset": 193182567,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_RoofSlate_ORM.png"
     },
     {
       "originalPath": "Textures/T_Street_Decals.png",
@@ -7782,9 +7804,10 @@
       "sha256": "90eca7571c910f713952d7568674e231fd21bc6f6693de5514a563c19c91148e",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 196342843
+      "bundleOffset": 196342843,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Street_Decals.png"
     },
     {
       "originalPath": "Textures/T_Trim_BaseColor.png",
@@ -7793,9 +7816,10 @@
       "sha256": "c3334902f8315783477eec63e2d462f8cefedf9c55b41ef452d8374b5603f08e",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 198576736
+      "bundleOffset": 198576736,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Trim_BaseColor.png"
     },
     {
       "originalPath": "Textures/T_Trim_Normal.png",
@@ -7804,9 +7828,10 @@
       "sha256": "95fa43093067956fa6e206408f3e2f2302c18c7453b75a02f6e29fe57e2cd041",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 202998329
+      "bundleOffset": 202998329,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Trim_Normal.png"
     },
     {
       "originalPath": "Textures/T_Trim_ORM.png",
@@ -7815,9 +7840,10 @@
       "sha256": "52449f201ad3cf606a2eb2972702b10051c369cdc67b6fadd109502b4735d7fb",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 207103202
+      "bundleOffset": 207103202,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Trim_ORM.png"
     },
     {
       "originalPath": "Textures/T_dark_interior.png",
@@ -7826,9 +7852,10 @@
       "sha256": "59e5c77292953d93c3cd239c2f06d4e80e393761195da66d886d3887ad59f1dc",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 209641318
+      "bundleOffset": 209641318,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_dark_interior.png"
     },
     {
       "originalPath": "Textures/T_lit_interior_1.png",
@@ -7837,9 +7864,10 @@
       "sha256": "d20aa9f249a506eb145d76e264e59667cec4bef66c07e4baace6583a28cc3be4",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 209966408
+      "bundleOffset": 209966408,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_lit_interior_1.png"
     },
     {
       "originalPath": "Textures/T_lit_interior_2.png",
@@ -7848,9 +7876,10 @@
       "sha256": "83c3f1b2ad84b65aab88d5744e6997730a04140e41d230e2cecfe9bfb2ae0559",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 210361634
+      "bundleOffset": 210361634,
+      "dupeOf": "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_lit_interior_2.png"
     },
     {
       "originalPath": "Textures/Unreal-Normals/T_Concrete_Normal.png",

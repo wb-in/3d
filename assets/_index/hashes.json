@@ -5,8 +5,17 @@
     "0058f761d01d6465717badb13565f1ad1cfbc3afa7841b993cc6902e3a9bea08": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/fbx/Ranger.fbx"
     ],
+    "0061a21a282ae9c55b501b3caf46e8fc24b25b7e62bd0b3cb0c739b5c2ee8c94": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Prop_Planter_Single.fbx"
+    ],
+    "0071b65d706c669f53e26030967f844d4ba8ae29df26b711786a79946928a067": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Roof_SlateCornice_InnerCorner.fbx"
+    ],
     "00740c23f48581876bc9d1eca8be7d1d35418097901e27b0288b43cd13576d13": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Exports/FBX (Unity)/Imp.fbx"
+    ],
+    "0080309883ded3d6a180a6418b1cdf9743d06c320a4df6e5137a0836c88eb79c": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Plain_3.fbx"
     ],
     "00899e7d2cceebab8c07456ca1c25e54e441eb271bb3427c3d12e371c2ef5189": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_Beard.fbx"
@@ -14,8 +23,17 @@
     "0106bfbd8693392a58869ee5c2f3aeadf48d716e1fd7d40c81ebdabf8675b4e9": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Elf_Female_Roughness.png"
     ],
+    "010f8ad35fec1e365116616c259af9f892c8b1e2a078e2775b2d2447e96a8713": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Asphalt_9x9.gltf"
+    ],
+    "01414f9ca0ad9e7dc9a4e002146f327c4a6a3939924b765596e5454c7f5acb6b": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/DoorFrame_Wooden.fbx"
+    ],
     "019914f20bbfc4ae26402b0a6b8f5d4077a0c8b482186109865d1655218e4580": [
       "Freesound_World_Audio_OGG/ambient_night.ogg"
+    ],
+    "01c4b6b36055e08eacf0ae23026b343b06c052afe29ed9d0aa95fdbaeb23a2be": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_2x2_90Angle_L.gltf"
     ],
     "01c5c2ededd8b164274147ee8713a7a68cf74cd699fad6b969ce5e37c1b7b686": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_Buzzed.fbx"
@@ -32,8 +50,20 @@
     "028db4d1cd8b3471e6ba21686515abd4e36ae582f8b314b71ad2ab1fb5453b12": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/knight_texture.png"
     ],
+    "02d5197bb3adc37bb9bfd0fdeaed230963e56aed84447273e6c7bd9036118979": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Roof_SlateCornice_Center.fbx"
+    ],
+    "037d08964c53a761ea685a490144f44ea424407576e4b5bd9ee3c08634e0e76c": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Door_3.bin"
+    ],
     "038e567eea52edc4182fc2e7fafdaab8ecde78ce0ed792e4c400b6754429157b": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/mug_empty.fbx"
+    ],
+    "04f88264e2ef943dd1aa35482d6d2bcf45fa6ba713740f9453012b148b679f68": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_SlateCornice_InnerCorner.bin"
+    ],
+    "05080b68ad757a7a17ec9150fb4c39e5690c020f5d53e8496e4794db473653a6": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_InteriorWall_1.gltf"
     ],
     "050fe9f39c61f62c00691303fa44f85cbd6548d385f27d95011fa9936d2b48a3": [
       "Quaternius_Monsters_Bestiary_GLB/Wasp.glb"
@@ -41,8 +71,23 @@
     "05120793555ee10de54ee674bea79b39d2a7dcc8c0ca84654edc82bf3662a38d": [
       "kenney_animated-characters-protagonists/Animations/GLB format/attack.glb"
     ],
+    "051f9c674d87e1c6776bf4ade73f2a4b6d7c06d3744e83282f82ab382e5eeb77": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_InteriorWall_3.gltf"
+    ],
+    "0542bb3131d96a42042b6b114f9279730dae418b9a84fb488a49c8649b6a50a3": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_DoubleYellow_Straight.fbx"
+    ],
+    "0548603bb6a569d5ca8aaadae6f351fe3af71d8bf65191aa744990a46a9f51f1": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Sidewalk_Straight_3m_Stripe.fbx"
+    ],
     "0548c3441b3ef0521a18be81a0ede5b0720802350b0fe808504bbf80ed408732": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/wand.obj"
+    ],
+    "056c2f3e9f0c4a47b3755e8daaebfaa7f9914d238b10bd35ef453df5c50f7f2f": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Curve_4LaneShort.gltf"
+    ],
+    "05eac0d1ffd356f450070694162e475887c9b053c711bd4503ccd805c573709d": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Metal_FirstFloor_Wall.fbx"
     ],
     "066f8d2931471d1c5a0e7d82c251e8792de6d2612cedf986e22d0513d7ff811a": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/crossbow_2handed.obj"
@@ -59,14 +104,26 @@
     "0727e7b236eeea4115531e07aeb2bb7690c1a58155f743bbf54282944fb97ea9": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Unity/Superhero_Female_FullBody.fbx"
     ],
+    "0743022ed46e581d989dad0dd01eccff3c5151abcefac98650628b211e3dc2ae": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Column_Small_Top.bin"
+    ],
     "074ff14075fecc038aeabbf3762ac128d5b61233c8b6236e30702c796766e6c0": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Exports/GLB (Godot-Unreal)/Elf_Male.glb"
+    ],
+    "076b7fdaa21221e1ba31d3e616cc8c021f11f2176e18051680b93d49e23ae544": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_InteriorWall_3.fbx"
     ],
     "078e459440ae30ce6aa186f5fc1a5db075f308387c34eec4ada8c8f538ae2646": [
       "Ultimate_Modular_Women_Pack-glb/Worker.glb"
     ],
+    "080b7f850f71d134787b0d2279248e9a7bf37d5ae445a7bb056bef0775736e99": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Trim_90Angle_TopCover.fbx"
+    ],
     "08d72eb26918772a3ae0feb0388aa330a98fc895349299d8c4c6874268ee01bc": [
       "kenney_animated-characters-protagonists/Animations/FBX format/death.fbx"
+    ],
+    "08fd277d0b98f6566c64460c4f7178506a3d2059de0160cdb3c679eb680b7ab1": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Entrance_Concrete_2x2.bin"
     ],
     "090e3e81ad03dd1e5924feeb718d8ee86558ee3a0f4812eae52c472ec9d8547a": [
       "PolyHaven_Terrain_PBR_Textures/grass_rock_diff.jpg"
@@ -74,29 +131,74 @@
     "096a7a4ea5bcadc588f4c1e95f04b3461f8a20f3643a0308cfd23e81e180ab32": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_BuzzedFemale.gltf"
     ],
+    "099002b275669d77f610cd96c41613b1a3de19d8408df7be7d80827c83356f7f": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_Corner_Round_3m.gltf"
+    ],
+    "09cc807564bc46c8e84b8a9453e605943e749b85708cb12fe439023f859ac875": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_90Angle_L.fbx"
+    ],
     "0a3420d6cbbf00694e625d84e55c2afbf0a7284c4280c46642f62f066dbd3950": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Animations/fbx/Rig_Medium/Rig_Medium_General.fbx"
+    ],
+    "0b2730cd637eaff1681a865a829f886b9ea37ca7b5a8dc8888a81e6818677026": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/DoorFrame_Trim.fbx"
     ],
     "0b30d2006292ce70c671953cb87f8b95c76daf931ecf6521f2293563b7fe3ca0": [
       "Quaternius_Nature_Village_GLB/village/Entrance.glb"
     ],
+    "0b3e665b9c8e377bf2f73b10005b4e859aeef2e90877a6817c947ecf89aadb0d": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Building_Medium_2_001.fbx"
+    ],
+    "0b5bdbe19ff1645fe087cf1d028196a8c3465699ebf36846e21d76a371e2998f": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_ArrowForwardLeft.fbx"
+    ],
     "0b77f8b11ff84e58fa621b0697d6226bfdc2c826870de1f33d301fde11038943": [
       "kenney_animated-characters-protagonists/Animations/FBX format/kick.fbx"
+    ],
+    "0bc2e54ec9fe67de394653281ccee626f83f9be7c23ab1e498200a86d218e092": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Stairs_Rails_Metal.gltf"
+    ],
+    "0bd81b0d0c84068e754c3e967a124e17d0bffd95a0fa958eafae4115d52d9a36": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_ArrowForwardLeft.bin"
+    ],
+    "0c0ae3156ba1a7760043b4cff91907684b4d719e0c0806d0581cd901dd152215": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_HalfTrim.fbx"
     ],
     "0c506e4a76c5ef50f7908f5d8c1242315fb3d2f8b6281ff10909cf11785a5ae5": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_badge.gltf"
     ],
+    "0c9335de7ce9d7b4d06728e77a105215bbee64aa94729b9a7e3f73a7df64a112": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_Corner_Round_3m_Stripe.gltf"
+    ],
+    "0ca31d1e8ddebbfd8910a50ee68608841fa8b59b1f91a41df71ea03e5a1054b0": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_FullWindow.gltf"
+    ],
     "0ce0dc3e7a3723b0530e46190cd0f13b14ce712d142f9da4979656d6f4390eea": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_spikes_color.bin"
+    ],
+    "0d7b811d513255ab5748ce91e0de28dc88e26329272fbc1e23c8feece78fa301": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Door_3.fbx"
     ],
     "0d809787d68ebec76099a4ddb7063fab24cd5201a2168209d7c95ce269e574fa": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_round.fbx"
     ],
+    "0db2b0058ce3072bd88fe15b35fbd7203e36cf2e4b0a373197d2708d3a957d2f": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Roof_SlateCornice_InnerCorner.fbx"
+    ],
     "0e02fc89b76722d86445711674982e5f569078c9d01b7ae0ee3564132e09f8c5": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Preview.png"
     ],
+    "0e05bbec65965888ff0328654f62eec0027fbea82ceb2b15355a21870fea9a84": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Roof_2x2_90Angle_L.fbx"
+    ],
+    "0e280ce694b313ae523c8d8ccd5c3f05648e57b939fbf59f5af302496f12a89d": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Metal_FirstFloor_Window.fbx"
+    ],
     "0e52e18a7915c9bfd08ed9d45482a20c9a6a6f8658018f9de6f015440914029e": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Samples/barbarian_Large.png"
+    ],
+    "0e603729056ce04c47b54457bcae421040dab4d7f94f38b37e726e94d85d5575": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_HalfTrim.fbx"
     ],
     "0e689cf61e686a108fb5a08229007e429669ed22b9458aad4c096825755a7c62": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_round_color.bin"
@@ -104,14 +206,26 @@
     "0f4beaf0fe360a7732e58bbe3dbf60a2422367fbea60cb9ea4add968f383268e": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/License_Standard.txt"
     ],
+    "0f4d600afb016a4911c611da8ee5b3f4254ead6f131402211f7e3ae79bbbafa6": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_FirstFloor_Wall.gltf"
+    ],
     "0f54b400d679d72eb3d3c153ec4be02ed2c7ee5d69c7790062cee8e4d5d3c72d": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/axe_2handed.fbx"
     ],
     "0f9411f6b32b8650cfdfd3d54b74a36486925974d9eb8c746efb9013050029a7": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/dagger.fbx"
     ],
+    "0fc2391bbcf1c21f465f3757039fda690d0dec2588cd4e3bdea54c3101bb98a7": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Prop_ManholeCover.fbx"
+    ],
+    "0ff56b4dec2a29057f15b296ec48a7d955ffd3878d21cb82ab2c3e6d762ec721": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Inset_Window_Curved.fbx"
+    ],
     "1005c97901cc6eb09d0d9f8b11fb2a692f1dab90229498b27cd50b87c48f96e8": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Eyebrows_Regular.fbx"
+    ],
+    "105303ac59dd8c22f732f0d06c3a93ae3f823ed384ddd1e4cda6019e34548164": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_CornerColumn_Center_Half.fbx"
     ],
     "106ac5aef624710d5a8e14ce076d73b4fd85312688cc80cebb6bd45cf61daefe": [
       "Quaternius_Nature_Village_GLB/village/Inn.glb"
@@ -122,8 +236,14 @@
     "11422afd50abf7e8c92ea107e2e0bc94abd38023d6d15f55ad580347efbfa29e": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Animations/gltf/Rig_Medium/Rig_Medium_MovementBasic.glb"
     ],
+    "117ba06af5e2c635dd79a882ca7d945b76290cf572936d65550815f112bc1a7b": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/DoorFrame_Trim.fbx"
+    ],
     "11b8092c27f17b329210d057eb69019d73130154b45a396b32801975099ffdf5": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Regular.bin"
+    ],
+    "129c599d35c1ecc5d030815f2a575920bb89a2857577beb04632ef343182ed79": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_CornerColumn_Center.fbx"
     ],
     "12aece21fecd08fb079d2fa390faa40c705e26ea8f779b5005b8bf6cbe501837": [
       "Ultimate_Modular_Women_Pack-glb/Suit.glb"
@@ -134,14 +254,44 @@
     "130bb5c3dc661bc1f01cdcfd27440693b1863b9544ce5d8e025ed6947a2eb706": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_SimpleParted.fbx"
     ],
+    "1311b5c4bffda0beefa95d90590f4fbb0c6f07fca1371c1aa6a1b829e5bb7f11": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Plain_3.gltf"
+    ],
     "13996da35c7afbf8cb5097da37207ee5b7c2e2904d4ab9e2ace9843030fff8d5": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Long.bin"
+    ],
+    "13c25035d8db9e602a314cb0b8c8dc5c418710bc39950d0b25a0c3a35caca279": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_CornerColumn_Bottom.gltf"
     ],
     "13de95ce9bbbdc3b1602e15e402c3e7f424c0947f78deb74e9be9bce9f02197b": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_round_color.fbx"
     ],
+    "1441edef3ce9c9e38e60c03c76de57cb04c31c211f588c65860578236bbe5d78": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_CornerColumn_Center_Half.gltf"
+    ],
+    "147f14d7f665d2598d0d796bd02a227f6b8b0fbc790c3e0737b1b90128101c93": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_RedBrick_Normal.png"
+    ],
+    "149251ed04869c6835c44e4db66d63da7e73afa8a375b1be9ea5f83ff74e6b6f": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Prop_ACUnit.fbx"
+    ],
+    "14b0b264ea9ba0e703f4de6a3c7085320dd7138cef888e850751fa901996517e": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Brick_R.bin"
+    ],
+    "14dbef73dda633571bdae0679008a59ac71162b88417ee543625a711b2e4d5e1": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Cornice_Trim_L.fbx"
+    ],
     "160e6b52e6e696fe363e64ea126b0c49bb410e558808f6a96b18322d519f8448": [
       "kenney_animated-characters-protagonists/Models/FBX format/character-large.fbx"
+    ],
+    "16aad644c9c453a21aa1757ac27149b33bd2f8d06c43f4cd68d5b30d2b18342e": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Asphalt_Curve_2Lane.gltf"
+    ],
+    "16ad7ca6369237311d718b5c6354549353398415c7bd9f39b8c17638355a4dea": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Brick_L.bin"
+    ],
+    "16c03b6a60d1547933afbeb2fe72c0c2b170094402cf86e98803d4d3639e8e04": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Trim_FirstFloor_Window_Columns.fbx"
     ],
     "16e164c50c2f2dbc7038af9ed45ee8d074c6eb6d31eb965ea8fb523f806a3083": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_ORM.png"
@@ -156,17 +306,44 @@
     "173aba7ebb1cda1252d2e96e1310dd90248746a9cc167936be2d5f289527be39": [
       "Ultimate_Modular_Women_Pack-glb/Witch.glb"
     ],
+    "1740d6dcaecb9312a4ec950dbfeaf1870010a729b755ed25c19c0bb3a08ec827": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Entrance_Concrete_2x1.fbx"
+    ],
+    "1742880cfa42e1cf2a824128060ac6c998e0fdd4a5e0c7610f02132b6624e7a4": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Trim_Wall_Guard.fbx"
+    ],
+    "17692958738eec4e0e2cd1fbc5fa6ed26711750aa26cadeff577d15f00905b80": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Inset_Window.fbx"
+    ],
     "177eac4fdaaaf20f6f6cd12eb7b866c0e0727a36307df83224d1323e14ed0fe1": [
       "Freesound_World_Audio_OGG/sfx_chop.ogg"
     ],
     "1785e9ce836107276853a8a8183d7c6fa14e5befbd105d79be1fb7e38de9f446": [
       "Quaternius_Animated_Animals_GLB/Fox.glb"
     ],
+    "17e31f08bd347aa936333234504152d4074665e1ba1d6eacb3d4c191d6850cda": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Sidewalk_Corner_Flat_3m_Stripe.fbx"
+    ],
+    "1829ee5d92645c2a1dd89dfe1401906263be941366942f5f62245c76c64eb230": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_Column_Top.gltf"
+    ],
     "18835fef534eede635b081ee7fe647d01a885550a591d2e6bf071010906167d8": [
       "kenney_animated-characters-protagonists/Models/FBX format/character-medium.fbx"
     ],
+    "18e5aafbb9a0bb4773007f764fb7e04bdcffb67ea9a4c4e5ff2341c2eb5b2289": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_Corner_Plain.fbx"
+    ],
+    "192750b4b643de4894f09bc3b74af8a63bdfc06f4a7cdf450485c9edeed7c6e0": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Only.bin"
+    ],
+    "193fa82b2a7cdfd98e031f51d21e40a733896b30668ec705f46b128a87a9352f": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_Plain_3.gltf"
+    ],
     "194f67985d88a6e4a0857971772a292ab517306c3f6c7820a7302bba4ee40803": [
       "Quaternius_Nature_Village_GLB/nature/TreeStump_Moss.glb"
+    ],
+    "195c6aa9ae228f81a0465385f8e2db012026509acfae339962052dce65434b4a": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_CornerColumn_Top.fbx"
     ],
     "19b9b99c84d41c0b1124fe286ac3b99668d2f2d489d44affa559188881448d75": [
       "Quaternius_Nature_Village_GLB/village/MarketStand_1.glb"
@@ -177,14 +354,47 @@
     "1a7fb4bb8850860eff36aabd60d65d19273a4a072b3c638001fbb38e42add4de": [
       "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Female Mannequin/Unity/Mannequin_F.fbx"
     ],
+    "1a8fed582619dfeafc3660d9f28aae193715c4f3800d5593f354c99ee6723019": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_Wall_Guard.gltf"
+    ],
     "1ad4c7a7329801a6bd22b5f7238f25e5c219595e69e39dabbbf6da251405e8ab": [
       "Aetheria_LowPoly_World_Props_GLB/ruin_pillar.glb"
     ],
     "1b1e55db79d3ddf68c419e892a342c46e1073195e52355f4e7b63cfa2711a60e": [
       "kenney_animated-characters-protagonists/Models/GLB format/character-small.glb"
     ],
+    "1b4d8e91ca4e56d9d0a54cd5fb2b3ba2140352715f4eb0b5d5589ed251fbc641": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_RedWhite_DoubleWindow.fbx"
+    ],
+    "1ba148e4fa5129656a21755c02fb3ede800d8659d8506ee0dd42b58c0f929f7b": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Street_4Lane.fbx"
+    ],
     "1c0e4868e64347f1016046c0904544fc23cf495a87a63ab6b014758a2e19a957": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/mug_empty.bin"
+    ],
+    "1c18a6cfc6e76ee774712d2964e4b71027b45b8c9095f7c638e9ee89fe4e09ee": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Trim_FirstFloor_Wall.fbx"
+    ],
+    "1c46ced7f58205c2f091c4ab8666a53d6b21e8d0e13fe8c24253a411ccc3533b": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Roof_Slate_Corner.fbx"
+    ],
+    "1c5412f4fa23b50a8ffeabc1bf11ae41c36d19911b694dbbd7c9c0fba43566d4": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_Curve_4LaneShort_Stripe.fbx"
+    ],
+    "1c5def54241394a1363b0e04e6310838b7368890e9481c589a65bccb2b0f344b": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_ArrowTurnRight.fbx"
+    ],
+    "1c76d8f796beb76a83b5d01323ff93c02ab6daf787a1788a03b8089cb4acfc77": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Cornice_Brick_90Angle_R.fbx"
+    ],
+    "1cc722bb3145bfe261b004d63dd9eea8418ecb35fb07fd4f28382052f1fb2458": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_Wall_Guard.bin"
+    ],
+    "1cd98cee1bc5482f9cd69ac7aa8a34e584d171ba32c4051294b47893885195e2": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_ArrowForwardRight.fbx"
+    ],
+    "1d65637f8109d26f96204d35750e571c55ff36b434d0d415fdfe57067e479ca9": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Inset_Window_Curved_Small.gltf"
     ],
     "1d9ecad0a65c0c858a216ff25f224d02b18ce86fa0ed4df8f9ecece43f3a745c": [
       "Quaternius_Monsters_Bestiary_GLB/Velociraptor.glb"
@@ -192,11 +402,20 @@
     "1e3ea29e18a13602c76c63571ca66817741efb91adf0a2a39dc355480341c290": [
       "Aetheria_LowPoly_World_Props_GLB/water_lake.glb"
     ],
+    "1ee900fe9e88e9ddb92533b7953c081dfe29659fa5ddb2fc6ae178736e06c534": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Street_4WayIntersection.fbx"
+    ],
     "1f00b2cddc144e3274f971c6f386069789f596292b0241522fd87466d0cb0b95": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/crossbow_2handed.bin"
     ],
+    "1f37e2ca1b234a902fcd581d919cf2a52572a7c1fed98e50790d11e13ca59daf": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Column_RedBricks.fbx"
+    ],
     "1f3a218ea498b47c1c30f4155e2334a3cc297e13b3b56833f598bc7df5839e79": [
       "PolyHaven_Terrain_PBR_Textures/grass_rock_rough.jpg"
+    ],
+    "1f77ccbdca57dc5884975dff472df6be6785ef5a34311857258b867209794ab4": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Asphalt_Curve_2Lane.bin"
     ],
     "1f7d891bde50b879c70965f155b7b765b166dc3f8518e5abb86c0002f191a26e": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/gltf/Mage.glb"
@@ -204,8 +423,20 @@
     "1f9ac00f442c4342fae060150a2cfb5a825f7e3b6e8ffd8ce01044e4fe31f7c9": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Unity_Setup.png"
     ],
+    "1fd155424bf13d98893c72ef0c3ae7466442a0b38dde3e6ccab90a07ee3c805c": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_Column_Center.gltf"
+    ],
+    "2057fecd5f405c56adfc94df056d3f0bcfe7cd3e444779bcabc85db389761503": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_RoofSlate_BaseColor.png"
+    ],
+    "206d613e51d9593a7e1f07913635851012d43241d644446eec34302d855daaa4": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Metal_90Angle_R.gltf"
+    ],
     "206f14b69e05758425278f074eb61a730bfe40250e7cc30e0c433ab0b05342c7": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_Long.fbx"
+    ],
+    "20881f24ce840570fd59189ab873268fb8eb72414ba53a11ac1f4772d94a841f": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_BrokenLine_Straight.bin"
     ],
     "2091b19054c9b97d5ebd71329ed78068ae9825a0aedf18ae8b6302f6cec97969": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/quiver.bin"
@@ -229,14 +460,41 @@
     "23a4c27d4e700159217033c84fcca1ab81c52ba1a3d557581a07543d4edc68b0": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/axe_2handed.bin"
     ],
+    "23af139eb0734b882c79126694e9e495d92a9354b361ca5b42228cdc9d5f0724": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Curve_4LaneShort.bin"
+    ],
+    "23ecbed604e255d4dc7c6cec293f388b9d25278fa5a912c771a55b235e4df03d": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_Straight_3m_Stripe.bin"
+    ],
+    "23f7617b4bd9968da674022e765de186e3cc58f0066165d4319680653aae21fe": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_Curve_4LaneShort_DoubleYellow.fbx"
+    ],
+    "245d554bde6e26bd553c2b42709f6627ce7c6f4b47ecd162d7b180ba0e6fc829": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_Inset_Window_Curved_Small.fbx"
+    ],
     "2469d34f983da0fdd35302c6a0e938deae617463a6f1f87c364da452810f3bf3": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Importing_UnrealUnity.png"
     ],
     "248b55686c0564e118402779a2c98bcc9cc144bb4a31ebc80231bfd825394645": [
       "Quaternius_Nature_Village_GLB/nature/Willow_1.glb"
     ],
+    "2515effd7e8bd9adaa4c13c1943a2c5058314db9db74f8f86f8618ee8f4d4514": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Slow.gltf"
+    ],
+    "253942c661a09da5bad08ced802ecabe17624fbe1907a2fac1a84a60bc968aae": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_Window.gltf"
+    ],
+    "2564153a3597bde42996da5f5a404603a98889309cc49efe84e604317c123021": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Column_Small.bin"
+    ],
     "25646537632555f2a4e5ae90320bce251bbc5af541e8897960ad4514122110b9": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/staff.gltf"
+    ],
+    "25f57010b2f9639c5ff454fdb8293ed8ba9bedd238e2352c2fbda278018c22ca": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Sidewalk_Corner_Round_3m_Stripe.fbx"
+    ],
+    "26121fd7aff20a3274b6e800592cd1af9408aed41088ebad574ddba62fd48219": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Cornice_Brick_L.fbx"
     ],
     "2623e3b80cd5378e780e37bbd0444e0324d67a98ea89a14bd8d26301b06b9278": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_square_color.fbx"
@@ -247,11 +505,26 @@
     "268fd531d2c2ac321783d36fcf106d15c5c76e8923eec2c8704d5fe9de953589": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Long.bin"
     ],
+    "26d761410cce9c648023af2ad819ca0620d7db9b8421df46aa4e6d793bc16b29": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Plain_3_noWear.gltf"
+    ],
+    "270c6af2b8399f31aa4bb7d68f1fd07de517b96810517c648ded5b2ef614d058": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_BrokenLine_Straight.gltf"
+    ],
+    "270fb4bb503ddaec2dc0a35cf6707952fba2634687480d568c17d794cfeaa48f": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_CornerColumn_CapShort.gltf"
+    ],
     "2714595320ca9d7f4a8736e8224796054e684a8489d699856233419bc995e902": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_Beard.fbx"
     ],
     "2724f6fa8456c63941ebd7d734e7403d9ebdf5a93f3c91e300f400739c38d97e": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_Long.fbx"
+    ],
+    "273de7c2b4e55918c40977ea5adee45d465b8e335972f41ef66b1323e6c05cdb": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_SlateCornice_Corner.bin"
+    ],
+    "2759ad2718aa0116d1e6a15d06bd9fafc49141c0252e3072b1de12271fb4fb2e": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Brick_Center.bin"
     ],
     "27622db91dbc2d8deaf89636462cc66291f902c22cc4a5a30411ebde4dd6a2cd": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/crossbow_1handed.gltf"
@@ -262,8 +535,32 @@
     "27e2c63e8f98c79fb600268ffcc92b36c621b8653b5a7dcbadb08328f3f887a9": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Long.gltf"
     ],
+    "286c4a4634d66bb39c7ebd868e8cdcc3d1845a1e92362136e0f4f073f9e3a58f": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_2x2.bin"
+    ],
+    "28a06eaf7f66f94488bc754d99a8a7f74412b9e00ff3dc237e959079d8f09c27": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Curve_4LaneShort_DoubleYellow.gltf"
+    ],
+    "28a1f522866ded3073d89b58f960fde11dcbf1cd8238a16579e9ab320e862fa8": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Curve_4LaneShort_Stripe.bin"
+    ],
+    "293df0f97faf6f94b572b0e2690bad236ba3b06e364cffef8df9e80131f05609": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_90Angle_TopCover.bin"
+    ],
+    "29768f30767ab4b52ee0fe9bd43cdb5f753300a819cb4a102b024e1b29c121e9": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Entrance_Concrete_2x2.fbx"
+    ],
+    "29a343a9c52d995d0326d74668319c2b1a045ba3341f86b8f0fc3e9cc33679cc": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_Corner_Flat_3m_Stripe.gltf"
+    ],
+    "29bf995359e52bd6c20fc297f89e033e10ee13a98d7a399e6cad6989b00292e9": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_2x2_90Angle_R.bin"
+    ],
     "29ca47ba6d5bfec3682bb8b266d67aa5f724dc1108132403a7b91436a077342d": [
       "kenney_animated-characters-protagonists/Skins/cyborg-feminine.png"
+    ],
+    "29d029524454ddaade769a0b1f000080d38979c60bb4c25cc479093ec12099a6": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Curve_2Lane.bin"
     ],
     "2a4abdeee9b9ddc159201e22ac5d5e91b8ee48b89dd1b83eec8a47285bff8e24": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/axe_2handed.fbx"
@@ -274,8 +571,17 @@
     "2a6074d46c3e337f84f0295d0ea862b116fec7d816db8d027d75a464311228b6": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/sword_1handed.gltf"
     ],
+    "2ab7d1031b0e57866a4b746eb1c7beaf601a3a2617e546c52741e4fcf54043a0": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Door_1.fbx"
+    ],
+    "2ab7e490a616f3e33a871efe47751dba468394187619de80b991967e3d330530": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Brick_Center.gltf"
+    ],
     "2ae583e6089eddf48f78ddffe1decd4b05f9d9ce47360a113d44856946d78d5a": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/bow_withString.bin"
+    ],
+    "2afa819c9a10b5f488340536833ef25ff610fbc29e18c76fd6052f249de5bbb1": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Column_Bottom.gltf"
     ],
     "2b5c1b1c8905c7d595517ff3253e31dfd3edac70ff77180bf9dcf27a0da6168b": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/mug_full.gltf"
@@ -286,6 +592,9 @@
     "2b7106437c1d44b393cbf03a6bfd2634d5bf267ec122922b7e00d60b13a7fa74": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/crossbow_1handed.bin"
     ],
+    "2b7641c7b9a0aa5927e2f5ed9cac9c90ceeb7e27799680965ff3a501a33242f3": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Curve_4LaneShort.bin"
+    ],
     "2bb3593575e21c9af39a53e48c42c1314b0a894e9577f3f14abffcb145cd56c5": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Buns.gltf"
     ],
@@ -295,8 +604,23 @@
     "2c92841a569202ec419e8f79c9a6a5fa9e94cae46b707e68ff9faed52408f8bf": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/quiver.obj"
     ],
+    "2ca354edd1a5fb4959f463fcd7fd29778d5807e9970daef0131994b2e84b93d2": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_4x4.bin"
+    ],
+    "2cc5d158695c00dfc47d530d1eda859565edee0b46edef0be943f4e74f415663": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_Column_RedBricks.fbx"
+    ],
+    "2e07d03f08bf1331b5938f0f22e189071bf369caeca0d61131c74b6d3b8d81fd": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_4x4.gltf"
+    ],
     "2e2fc741e20e7e2c85b176c8143b49b769bca0d2ed1a1cfc1807a758a0e4d3e1": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/rogue_texture.png"
+    ],
+    "2e46d350a59b3c9b8ea0a43313fd9523a31590c6f2eaae994f1aa369496d794f": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Roof_Slate_Center.fbx"
+    ],
+    "2e5ae3617cf38e102e1025e5c434338d4cec040030731c1f430e2af2413237dd": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_BottomTrim.fbx"
     ],
     "2ee6cc3fe888d9b144afa8cc4b2ab7bfc5d13a0d5b7548df777f61f64ad65fa6": [
       "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Female Mannequin/Unreal-Godot/Mannequin_F.glb"
@@ -304,14 +628,41 @@
     "2eef4e7b6ec5b5f70638bd7a8355023f6e764c95e218ee0749385c7bff17d8e8": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/fbx/Barbarian.fbx"
     ],
+    "2f086fb062029493f71be9f7906f76b465131ae188cb9cb30ab7e296d0f3254c": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_CornerColumn_Cap.bin"
+    ],
     "2f3519156ebbd28ab47a3d8600cecfcbbea63cc25eba044effa154b280d87d48": [
       "Quaternius_Nature_Village_GLB/village/Tent.glb"
+    ],
+    "2f37dedbb68a521cb3def4d6241bf361823c94c396d0e0125ca3889d3a151f66": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_Column_Small.fbx"
+    ],
+    "2fe1cd8303bd9b78d7ac19e18c503f0cf2aebc5361f9b6aa91944d7f410c78ba": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Trim_Column_Center.fbx"
+    ],
+    "304bcbc390af90a58b8376949c6ddbb71efbf0ee4dd2d7cc2dc26c805b1e2755": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_CornerColumn_Top.bin"
+    ],
+    "30f2803f9314406bf7628b5fe37ea8a22e2219fe1bf62658d538ffc74afab10d": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_TopTrim_90Angle_R.fbx"
+    ],
+    "31adb0618b4e1c468651efcab1ec549ccc49101ce821e01828d879901989173d": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Asphalt_Curve_4Lane_Short.bin"
+    ],
+    "31e75e5a1c14a5fd88ea1c30f84b6797883e036864bed74e4166ed43f4f5a0df": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_RedWhite_DoubleWindow.fbx"
     ],
     "31fc68fc724fef4305db53ccc3d428270c0862e30cae5a0f735385bcdc1f415e": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Eye_Orc.png"
     ],
     "320ecfca92011e7c27baa9e195d5f1003ee3ad78e7b6190b9791d124206862e5": [
       "kenney_animated-characters-protagonists/Skins/Source/skater-feminine.svg"
+    ],
+    "324b94af265d614751154bb21d60cdcf6a32b3f9c0d52690a07b71c352875463": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Stairs_Entrance_Concrete.bin"
+    ],
+    "325a0386fa0b65d1001b806d61d8ee3f486540799c7a4be1f1e8f752f270bbcd": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Cornice_Trim_R.fbx"
     ],
     "333743b52885214b428b0ac53b7cb6a125fee87a9714c6380e00c53a61d06413": [
       "kenney_animated-characters-protagonists/Animations/GLB format/punch.glb"
@@ -322,8 +673,14 @@
     "33b888630a55afed27f0054f036b1f498c487fa71dddd879bac3172923ffb62a": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Animations/Click here for more Free Animations.url"
     ],
+    "33c0384f713df34841d858b43983171e1f7285021309070c5a018a0bfaa22045": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Trim_FirstFloor_Window_001.fbx"
+    ],
     "33c75a91de0734e4679427735117a6e7e97f0a150ab0431b16108456b0a63254": [
       "Aetheria_LowPoly_World_Props_GLB/timber_log.glb"
+    ],
+    "33ebc7641ad57260d19714422ea1eac197e2a2039261b1bdc68dae5ef5d9ac32": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_ArrowForwardLeft.fbx"
     ],
     "33ed062eeaaee403c51068c65428bd1c71c03f8bd97d354f53f0319b7ac5776e": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/sword_1handed.obj"
@@ -331,17 +688,38 @@
     "3447416d55d5cf3a82311c4941578068d544cc4cfa1d49a6a26a28c98b96c393": [
       "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Female Mannequin/README.txt"
     ],
+    "347bbaa8922a8c85952dc76596e26fdff132c29322250b6964c9a03a3fc10e3c": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Trim_FirstFloor_Window_Columns.fbx"
+    ],
     "34818768f3e9298c9580ea79bfca2b79854a36877888a5e1e5df374b015f9e89": [
       "Quaternius_Animated_Animals_GLB/Stag.glb"
+    ],
+    "3494ee7f685037f1cc6a78e6e7dafecba5b1068ac83ecb3c2556012765f67b58": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_RedWhite_DoubleWindow.bin"
     ],
     "34a4de1134f8833b5fd4a96044876e7fa78b63c02e35d90fd00f37b90a8d108f": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_ORM.png"
     ],
+    "3500eaa25cf695bf779ee1f5bcbc3c9b971c77a280b39dc25afad54b726740ec": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Plain_3_noWear.fbx"
+    ],
+    "3510d3804bc07f6f39450eba44fcb07eef8c5f0b16850e37cd5776a2e4ffb008": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Metal_R.bin"
+    ],
     "3645858289beb51643155a924e5148735dd5fe226230532936375c06ba829dec": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Normal.png"
     ],
+    "366dbda681d5895ca77a05f99765bf300d0f6d1ecfbcba89a806b7bd8de16e0a": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Metal_Column_Small_Bottom.fbx"
+    ],
     "37203cfea4150b1b14275fcc7cc8c589a8e13696c84ccfa9014393f463ce3a10": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/staff.obj"
+    ],
+    "37263f8afa40b975aada7646caa8fb625046f54772cc6635d046ef6d65ac920f": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Floor_Inset.fbx"
+    ],
+    "37328e60e3605563ec5b5f02a309829a68ba56c54bbde507c73deaae34d4ee5f": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Entrance_Concrete_2x1.gltf"
     ],
     "37729d358c248c7a43e4e07653c9978d4806d8875c0807e206b74c7ab503a0bc": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_BaseColor_2.png"
@@ -349,23 +727,44 @@
     "37aa60b30cad62c96b71892ff6aadf4a343293242d0e945f0550d465cc42916a": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/Unreal Normals/T_Puglin_Normal_Unreal.png"
     ],
+    "37cb73c307fa6fa6362851213241b960cf3924b8449791320487092eec3c4d11": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Asphalt_6x6.bin"
+    ],
+    "384f33f7eee0eb7496d513a1da721de6e755016f541215f0a3ad42a042406459": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Trim_R.bin"
+    ],
     "38e4e6429d8af5849bb23e9585266f8c17dfe3e987bda89dec58f606aaedcf31": [
       "Ultimate_Modular_Women_Pack-glb/Adventurer.glb"
     ],
     "38fa700321bb27f7578197f37f1bb5d7ab2029b47722670b042b6549f7fd51ba": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_Emissive.png"
     ],
+    "39c65b957ff42ea1fa4aecd5e4b4cebb3ec2bf0be46dbcf45115517b0cf7d97a": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Trim_Column_Bottom.fbx"
+    ],
     "39f1306790e50996916e77797c6a444df98bb5a6215f5af201819ed37eac835c": [
       "Quaternius_Nature_Village_GLB/village/Fence.glb"
+    ],
+    "39fe7fe467d6b17bf6cfe8bc308bf10ae8a64769f7df9690407814a486aab398": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Plain_1.bin"
     ],
     "3a0b0166b9d61d58dcaaa739c3cc0538be46e00d2928dd5cb513d9a41770d2e9": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/gltf/Ranger.glb"
     ],
+    "3a39cc79f8ceae549ae8680fe3927ecde4c592478eb8efe9e302ef903afe8911": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Column_Small.gltf"
+    ],
     "3a8220a485b33d05d879115a50697728b45a151781106033afb8b8c243fca208": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.bin"
     ],
+    "3aac224257ac3743b4406cfddf35f763fb0fdda25e537239c648203ec27b4910": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Sidewalk_Corner_Round_3m.fbx"
+    ],
     "3adb0b163243ec10c4023fd080e7cbd3f2f1f3e4a7f74538d2180ee65996824e": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Orc_Female_BaseColor_1.png"
+    ],
+    "3ae1548b262fc6e276f81d82c02ff5c5e2d789d0aed9811e1c61e83461704188": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_SlateCornice_Corner.gltf"
     ],
     "3b1944cae6b3204187c126bb0f34f3bb43539fb4537813ba7cc94d285ab1c059": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/bow.fbx"
@@ -376,8 +775,29 @@
     "3ba61390f950b12824d7d626cff32393a831e6655bf985e47ff716b39cff15f7": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/sword_2handed_color.gltf"
     ],
+    "3bc500124401ef982652ff1b6e212c947566bfa5908bd620fd5b5e13b2ef2df9": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_TopTrim.fbx"
+    ],
+    "3bf9d43646ea50c441db43cdc56ebffb407cad15cef123b1f33b9f30ce2b2e4e": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Entrance_Concrete_2x2.gltf"
+    ],
     "3c0f04767c839868df1f852cb335848c3ba7d94da3078e4c7f8a422f2369560c": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_badge.bin"
+    ],
+    "3c6c629f7cb342837e192956fea029984a1813c3f2ff4a19d9db08e5ee14e9f9": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Inset_Window_Curved.gltf"
+    ],
+    "3c864724fffd016ca440191bca169d6ba486e14617bb3cafa09ddbac7532f3d7": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Building_Small_1.gltf"
+    ],
+    "3cd7e0fa30917047ad257efbf9eb0d975bd52798dc00f8cc8768c4eefd798cea": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_TopTrim.bin"
+    ],
+    "3d66f940503776289f3d6435ffe975da6a1043f6955f210257910fd1b451414f": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Stairs_Rails_Metal_Straight_1.fbx"
+    ],
+    "3d6e14722508e525e084546abdd2e2fd42cea51a4e742ffd508db2213f931078": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Metal_Column_Small_Top.fbx"
     ],
     "3de2ffa51e7ab27a6649087247894b7f4b9a7614c907f5d2c0ce8719632f35b8": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Eye_Brown.png"
@@ -385,8 +805,17 @@
     "3e02ecfe5a0c0631d0edb0763aa3760a8b68839582f2dd6b71ad53f031d68eda": [
       "Vuena_CC0_Monsters_Owl_GLB/monsters/monster_01_pumpkinhead.glb"
     ],
+    "3e0a958b7e527d4304cf14598ef14977528d63963bbf5a68ac46678b73e4fed3": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Column_Center.bin"
+    ],
     "3e2935470910a093ab696e28502eac0ae6248c288e0ae0b32077bbbc23a2d065": [
       "kenney_animated-characters-protagonists/Skins/Source/cyborg-feminine.svg"
+    ],
+    "3eaf3bdac7e5078eef0ae6fe20dcaa91cad10e69996f7516eadb8d90a7df630f": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_HalfColumn_Top.gltf"
+    ],
+    "3edb3d11849f91f3928d7b2d47d7cc1c4241c2d39719ec2f6fcb26eecad5cd17": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_CornerColumn_Center.gltf"
     ],
     "3f30e5a7b0fc6d04d2980a4e937cc5e4b03ca923c9247869168ef13e1b40b747": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_BuzzedFemale.gltf"
@@ -394,14 +823,53 @@
     "3f9ab46d945748bd8a067c56bdb9abc30ad4493187349b56da13a49556f96056": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/bow_withString.fbx"
     ],
+    "3fcea70b16923151924ea94ddbeaf2ac08905f78a501113b3795b6a71a704727": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Cornice_Metal_R.fbx"
+    ],
+    "40497db4c55a73170ed4be6477743486dcdf7d65bea73c2d7fdbfcf2aeea5159": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Cornice_Trim_L.fbx"
+    ],
+    "408494325ee920164dc2fde68975baf5c181ad8078e7bca90c76b19b9f741440": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Trim_Column_Bottom.fbx"
+    ],
+    "409a6d7067734baa120aebaa0af04f803fec4ef67fd3b3cbbebc4c2e42dbf5f3": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Window_Square_Single.fbx"
+    ],
+    "40aca5717cfc398f66e22a432bc2fea467268fe4efdd1b4ea400802d50c372ae": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_InteriorWall_3.fbx"
+    ],
+    "40e0ace45fc35d65cb62abd9d3ad48fe8df352973c30ae1b2ad8a74f7ee48ee9": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_HalfColumn_Bottom.fbx"
+    ],
+    "40ed805808a83112f1d85ba5b22d8ebc698494e11403ef50b29e1c5601340424": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Window_CurvedDouble.fbx"
+    ],
+    "40f5d3629a5a95980cb7827c38aea901a0d416d9744b6ff1406ab866e0de660e": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Trim_Wall_Guard.fbx"
+    ],
     "415643871da87a21062c541c7f77fde15636f6f65baf6fbc03c63aa5873872e0": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/sword_2handed_color.bin"
+    ],
+    "416bc83c75c60cd5d654afa2551d2c21b8c4dda671e749c2a6041367db1f08fd": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_90Angle_L.bin"
+    ],
+    "4177e84ba0d1560fb161360a69abcd3981c3f90e43c82056a7c29cd68abadc9f": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Sidewalk_Corner_Round_3m.fbx"
     ],
     "419f96dbb8811511e2d515bcdabc085ff2f219ec7b8b4e91050a84cba6888fe9": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Ligh.png"
     ],
     "41aab79b037ac1e3ee7935e73b264c3961c08cd74225ef1a60e2f1ac907e79e5": [
       "Quaternius_Monsters_Bestiary_GLB/Snake_angry.glb"
+    ],
+    "41ddd9a5d2836896f58d580ae31743f2714fdafa76ab56a45242c8df9b07fe14": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_SlateCornice_Window_1.bin"
+    ],
+    "41fe0bc5b1df3679734560d2d25015763b696196b8fd1bfd6c5517a1245fa4a9": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_Only.fbx"
+    ],
+    "423f4b3e709ef5633eac4a94a8a1ce25750aa42fe34e3b983d7aac39846f9a1c": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Building_Medium_2_001.gltf"
     ],
     "42da365328fc8804f44cd3db6becc8bc98729f11862b63e51b42820559d6e1e0": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_round.bin"
@@ -412,8 +880,14 @@
     "4302de7b7390d2a787d40bed6513e914695d89e3e959613c8e22fa586e92ecab": [
       "Freesound_World_Audio_OGG/sfx_footstep.ogg"
     ],
+    "432f91f637f654defbe69f0316b8768e75e320f6f7c954692d82963d7a6d3642": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Street_Curve_2Lane_Curb.fbx"
+    ],
     "434c62e704037b5d2a12a0c7237513617806fc6cf53d67608f120b0908dd3396": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Eyebrows_Regular.bin"
+    ],
+    "43679701cfeaf2d06d0be191c296e01421a099194158b448d186b7662e469c26": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_Planter.bin"
     ],
     "43752a4c8f2464eb2494a8ab179bf7ad237638a3d47fb3de0a38361db40e1451": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Buzzed.gltf"
@@ -424,20 +898,62 @@
     "4496f332ef179aa21e1e895c0f1dd9b84d56d1549ca41fb178268815a3810f31": [
       "PolyHaven_Terrain_PBR_Textures/cliff_rock_nor.jpg"
     ],
+    "44d4456141abee573ceca4a91cb1954470823d85173991f1c7cd3cbeb1685b48": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Street_4Lane_noSidewalk.fbx"
+    ],
+    "450c18482630dbd2590144dc52a605a9c91da8ac2d41370713f97e6145c68904": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Column_TrimBricks.gltf"
+    ],
     "459003f9745853ae562a85506a2b94dd56515c1f37728f9fa3d2ce1a3e4cd92f": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Male_FullBody.bin"
     ],
     "45bc722046efc633090650bd43bfc5394c24712cb06ecff94f1e91a61838c90a": [
       "kenney_animated-characters-protagonists/Animations/GLB format/idle.glb"
     ],
+    "45bec7350e6100257d11e52921a92a0df581d31172c5342b20318b559ca31ecb": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Floor_2x2.bin"
+    ],
     "45cfb65bedb6984510b15cadf12e55c872961380228d971d1e434af438e70f8b": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_Buzzed.fbx"
+    ],
+    "45eed094af9a4fb32f8cbc2d09a677aca896c00f6ffed96aca3565d5587a09f0": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_Inset.fbx"
+    ],
+    "45f1cffc2ee747bcb16e7b78327b6a5f78effb4cfdd4e55ffd852c3469fd5146": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Stairs_Rails_Metal_Straight_2.fbx"
+    ],
+    "45fa80aa2ea960523cf7ee66765208941949cabff3381516301dd2877e29aba5": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Door_3.gltf"
     ],
     "462b3fe6abd76355a9f0ed6259e7af14f2b52a2f1e1ad67b406d476ddd3e20e9": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Exports/GLB (Godot-Unreal)/Orc_Male.glb"
     ],
+    "464f101cf82623698695dcc2462661cc38ea15ab82f2dc4e6ddcdd00518ef1ed": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Trim_Column_Top.fbx"
+    ],
+    "4682a91ca7b936ac40210c2e88ef516e11e3be60860ac462c5a0feb242b04006": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_Curve_2Lane_Stripe.fbx"
+    ],
+    "46a1aa5467decbc6aede1fec8ead0c609ef7cfdc6b929774d319ee88a2f11bc2": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_Plain_3.bin"
+    ],
+    "470b3e65954b30b498702705b47534ef8534e012868ee22ddd22c58a40876b33": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_TopTrim.fbx"
+    ],
+    "472582b2314b0dc9a4ab0aeda4e1cbb5f5185dae6a077ef1fa0b97d70554f6c7": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Inset.bin"
+    ],
+    "4802ff7c657fdc004bf3c000ad4d2b14227828a67f2e8ea9e07be827cc164457": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Trim_90Angle_L.bin"
+    ],
     "48a131db37ea957f3fd4323140cbaf8a7bad3918cacf7835f21caa46d358143e": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/shield_spikes_color.fbx"
+    ],
+    "48db2e34b4b3bf42cb6af7409bd4c3c27691005b3872b7e8fe9fc955d2fb2d4b": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Trim_L.gltf"
+    ],
+    "48e74ddf167f3eac6e0cdefe50c84e8079198f0f714f5e59caae9ca4459a7fd4": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Trim_Window.fbx"
     ],
     "48fcdac8751e85c1d08ac9ff25b5c4d649e5b5d450d37ad8743b9f111a3a7e04": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_BuzzedFemale.bin"
@@ -445,26 +961,74 @@
     "491b2cc1f36bbc0b38fa41f81b2ca10160b9ae6526ea3ced0109708ac7d9d750": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_round_color.gltf"
     ],
+    "4966df93f83778cd8e0d65228fa4bf8dc35cb221b9bace2c7c6bece4ac5036ff": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_SlateCornice_Center.bin"
+    ],
+    "49a6023bb41aa66c9bbd4161fc216c5d903ff3b9f8b5c76e862661176ea85644": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Window_Square_Single.bin"
+    ],
     "49e317a075b33107a612e44d583e3b44fb379b5d05ee87fe4d8000df77ebad29": [
       "Aetheria_LowPoly_World_Props_GLB/crate_supply.glb"
+    ],
+    "49ee80cad031b3e8ecac5937def9fce3f9a5b5be7190fd7f46f5a391d9622d9a": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Metal_FirstFloor_Wall_1.fbx"
+    ],
+    "4a05291a05873e4043c6354c7cae969c0726fd9b4590625a24ee3bcf940a1c9a": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Prop_Bollard.gltf"
+    ],
+    "4a301bf5d4a5f8b47eb3b75621b702f5f9ac33324dc188a85254b480b1be2133": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_CornerColumn_CapShort.bin"
+    ],
+    "4b3495d52da990d9bf08eb9817595724b8496b2f183994d41048f2a4bb369566": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Door_2.fbx"
     ],
     "4b8349a49cd4cde737e31c7130ca03555a66ec22e376f42764180400ecdcfb20": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/dagger.fbx"
     ],
+    "4bfa763a0a1988276fd5604e8e9e1d401c31cf5438401d42a15cf3a7ec3a60fe": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_2Lane.gltf"
+    ],
+    "4c492e958ae6bcd2faa4c5201f884a34a0367b755539616c03b6555d0c9d4d3b": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Cornice_Metal_90Angle_R.fbx"
+    ],
     "4c99456ff976209703441bbb8d1d949251acffd07b34a2152b50e5db9fba9312": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_FantasyHair_Roughness.png"
+    ],
+    "4cae6cee53e17cd547e52fecbdfb6be69be7fedc8126dc5a15b9ab6c61f95fbb": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Entrance_Concrete_2x1.bin"
     ],
     "4cf311c021d81fd418b8eed01dec8f8af743d8f74dd81722f7c5f42f3ba89633": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/spellbook_closed.bin"
     ],
+    "4d13226203c1a27408b5a0c895ffba5dadbeedb1f53c844f09edb4e1f1a45d9d": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_Straight_3m_Stripe.gltf"
+    ],
+    "4d85124c5896d1fa35926b5995d73bbdc85ebcea8e385cfa00b3791a933e2312": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_Slate_Center.gltf"
+    ],
+    "4df9070c62e1dab47846486ab598a878a8ef40da0dfb2d429856646dafd35175": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Roof_Slate_InnerCorner.fbx"
+    ],
     "4e00eb2d8196cebacd027e3360b9da6431d8915e27e1b5262c14f20eaaa6dced": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Female_Roughness.png"
+    ],
+    "4e37fd9b3279bbb3c358e576f0b3805bc23d510699432170ffcb5ec6c7a07f36": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_TopTrim_90Angle_L.fbx"
     ],
     "4e8100535e482ed9e2cdd5b32b1e3dc301dcff92f472bb9f6047d1021f4433b1": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/sword_2handed.bin"
     ],
+    "4e9029f004d6e0031222be220b3494241a88e837b40fe3b6bb1d96b1a55f43e7": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_FirstFloor_Window.gltf"
+    ],
     "4e948103979c35a8b4cfae14bd875b484ae23da2dc2bfe98207ad8b69a640fef": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_round_barbarian.bin"
+    ],
+    "4ed3edb72d5749b564cff8d5c09274cea1e5a528cf1ba7a08e4dab1a43089138": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_90Angle_L.gltf"
+    ],
+    "4f1f388ab271257123edf7768fbd7b36f8ad12b18ecea923ed6e834420b61308": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_CornerColumn_CapShort.fbx"
     ],
     "4f4b130928020e0303ad5fe5fd261deac9d38f7e86b52b08cc92ad19fae74710": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Samples/knight.png"
@@ -472,14 +1036,38 @@
     "4f6d4c010201278483da8d6d46ec40e3beb8d9e679ec2139bed216c561bccd38": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Buns.bin"
     ],
+    "4f79ab53a7934e1e7051372ca70d85ddabdf43e9a99c3c77fe8e33dad7a41b77": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_ArrowTurnRight.fbx"
+    ],
     "4fb88bce730368e362fb833769000a8a0d84e956c09531b7564d63d293339182": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/staff.fbx"
+    ],
+    "50206c75f538f121f3c1461be96a859194332a5f735c3c2d74a40bdccadcf2c8": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Column_Small.fbx"
     ],
     "5079fd95603bdd34700abd42ca6bcf43b615929f29134822aeb63a3a8bb3400c": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Roughness.png"
     ],
+    "5082047ad47292d62d0333bff9cffe883998fd64f62f0ae331882c36e7e6cfc3": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_ArrowForwardRight.fbx"
+    ],
     "50b0cd5ca91c1bbed42d15dba159977e8bca1aa8f0b360401aaecda9b5c3ded6": [
       "kenney_animated-characters-protagonists/Skins/Source/skater-masculine.svg"
+    ],
+    "50d69eb946255b24be841555c8ab436506f8be4443ea07e3814e675f5c5e1e8e": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Prop_Drain.fbx"
+    ],
+    "50ef8e15b087021c8e207a131a65efb0308ac46891297a61c19763b22ba17533": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Cornice_Metal_Center.fbx"
+    ],
+    "50f3d951cfdf6cfb53f272a0584a6d5c7c05e719b18ddc13947094617acecbab": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Metal_90Angle_R.bin"
+    ],
+    "516af4807c1cf2d85559a6c9815e36c30ce49b4b823151cfacfabc85c1f5d79a": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/DoorFrame_Metal_Single.bin"
+    ],
+    "518f90310c4358621e3898ad58a7ddec6898e7b08281409f46865cfe32a2c257": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Window_Trim.bin"
     ],
     "519b910e2511616bfed773c743b67decc30b379d9f24ef5c0d98a238d6e6d2e3": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/mug_full.fbx"
@@ -487,17 +1075,56 @@
     "51e15acb0eec4397e491126423e58f3e4fd85acba41daccbed1170adbe45a44f": [
       "kenney_animated-characters-protagonists/Sample.png"
     ],
+    "523e8f695274db2454a31870cb404ac3b3ed56d8734f47d46abd952242e4abbc": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Column_Top.gltf"
+    ],
+    "52449f201ad3cf606a2eb2972702b10051c369cdc67b6fadd109502b4735d7fb": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Trim_ORM.png"
+    ],
     "52452260770aee865e0aee7a4fbbfad7c19ce0fd62d949e8c8bb2fd76e0af119": [
       "Quaternius_Nature_Village_GLB/village/Column_Broken.glb"
+    ],
+    "528cbe672c62384aa3bac703f574b60509bd69b4d492291cb2915022a12a449c": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Ornaments_BaseColor.png"
+    ],
+    "529ce203b906cdf83b4eb912617bedd12dfc421805b5d89615230605c87c0997": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_Window_Trim_Single.fbx"
+    ],
+    "52aebdb1226754570ae94b70f1c32840b6ec958fe6ee8ded674498fa49e10375": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_Crosswalk.fbx"
+    ],
+    "52ba88ccfd35f072a51d11c31cdfb6e6ea8cde641ab4521115994d2c3216b451": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_MarbleFloor_Normal.png"
     ],
     "52da1303f33042b361e937e0a7a5baba09d4fcf05d92b42a07f17c1e4a29fc52": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Eyebrows_Regular.fbx"
     ],
+    "52e08108d7018519db4112af7c1c1f8066171bf3c3e07767eee344900b4873ad": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_TopTrim.gltf"
+    ],
+    "5356455e6163971a87d829332eb18a24805d6fb05de4f34a575c59e2dda0e539": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_Corner.gltf"
+    ],
     "53958c479ae09944b83b5049a435f657aced8d89e47d14b39d0da99623b2139e": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_spikes.fbx"
     ],
+    "53a77238092e251eb053dffa23fbea3f99fafd1f878985d61601195cfeaa32e3": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_TopTrim_90Angle_R.bin"
+    ],
+    "53ac670b3fdeaf6b55e801f9acc3c8e9ca8e24695f2e961ef0c322997acd0b23": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Curve_2Lane_Stripe.bin"
+    ],
+    "53b7227fade437ae5066359170e88fbcb537f9e96773a6c1ad0fb2bcc0f92125": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Prop_Bollard.bin"
+    ],
+    "543a21a4ad066f1ba35900e8c9d670303c512f24b3a00a768bf254442e2158d0": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_HalfColumn_Center.fbx"
+    ],
     "543c2abf89eee3bf8a3e1a4d066fd47e105c65b318c3f48e0dbc20dfb027dcf4": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/quiver.gltf"
+    ],
+    "54600e6086bef2b92db8b66a9c74a2be808ba8eeaabef9e647fa1a814506fc2c": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Trim_90Angle_L.gltf"
     ],
     "548cb35f9216ffa0e38530a79e1a383cec13b241dd114125e054145bc1abe375": [
       "kenney_animated-characters-protagonists/Skins/adventurer.png"
@@ -505,8 +1132,20 @@
     "54ed559b5b44b1d3fa0af1abb2d97bc72793788148bb9c2af40b5e037904adc1": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_badge_color.bin"
     ],
+    "5506326089bb483d22e71fea9931d5b6cc85467bd7a148a10215c07115e5db4e": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Brick_L.gltf"
+    ],
+    "556c83428cd579d993dce7e0e13f6da35b1c0baad53c807642ee99ec100d8df8": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Metal_Column_Center.fbx"
+    ],
     "55b9782bc22a10e7b36e8e1bde9021ce7d8b4a3a9584aa807d1fea0c3f78c561": [
       "kenney_animated-characters-protagonists/Models/FBX format/character-feminine.fbx"
+    ],
+    "55bd90e86e5e38fa9b0392bdf3d2ad50f9645c39bec9fa992c07c01de0091965": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_TopTrim_Corner.gltf"
+    ],
+    "55bf5b2b916999a08e8f995bdc1c3c51a54dff4b7e1b1d9c3fbe7d5dfc70fbe3": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_Planter.gltf"
     ],
     "5600fb2cd2fc8f6bdd76d48519289c946a14c968008b3712b54c53d04edb80fc": [
       "Aetheria_LowPoly_World_Props_GLB/quest_beacon.glb"
@@ -514,8 +1153,17 @@
     "561ebaa597d65f145bf2391f64a974db391873a871d76c20e3148eac28f0e00d": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_round.obj"
     ],
+    "56484028a7e6cc21f98215a0f3fbb34f1df120622eb41e13c2f65ca6943584b5": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Door_2.fbx"
+    ],
+    "5666aad879306fd0eeb06f4989d8b368d1b4a0fc8136c3acf83db0a90b164fc5": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_SlateCornice_Center.gltf"
+    ],
     "56993ecd73d86a5ada6323f5265ca25e236b331b3ab68f8b81e3052064346a53": [
       "kenney_animated-characters-protagonists/Skins/Source/adventurer.svg"
+    ],
+    "56df2a2fce30f8d2cda980f2cbd7685edff39de53eb15f2e92d415d85f6453b8": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Stairs_Rails_Metal_Straight_1.fbx"
     ],
     "56e1e15b8796b2982c63f2c6beaf7e432abb5b5c985ba6bc7902e63eda884ede": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/More KayKit Assets.url"
@@ -526,14 +1174,26 @@
     "57031e1b6102dd9bec3e27e966655588d18c3fdede34232a6b6497ce57030a85": [
       "Quaternius_Nature_Village_GLB/village/Crate.glb"
     ],
+    "5703c52681951a3434fd9e7fa414dbc84b7abc9dedfd4a700ad576931ddd9142": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_90Angle_R.fbx"
+    ],
     "57270428cb4a7ebf60bac83d5c18093baa8ec28d573f2780b54c3678b52d471d": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/contents.png"
     ],
     "578911e8317bfceb428f801ea2701c8ab4e06cce70beeeaaf965ee9a7186ca62": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/staff.bin"
     ],
+    "5789f172eefbec62f4761a3fb333c9f05f9b5e36bb6558fd9ed41e0fed4c9233": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Metal_Column_Top.fbx"
+    ],
+    "579da09c2b8ce693c9f2ff95a7ef2abd8194cba74c28eb2ab952304545511f87": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_CornerColumn_Center.bin"
+    ],
     "57c6359703a37e346ee38a9c7ba55c8dee761c0a02da99847d06f5a91728f3cc": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_SimpleParted.bin"
+    ],
+    "57cf4fe6ce2c2774737d0515238db4484cfd4384c0ebe20c2022af80db66d61b": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Metal_Plain_3.fbx"
     ],
     "57fd0ad8c96a4d01b38769637e066cecaa285b456f6e48ce00863754a457affb": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_Normal.png",
@@ -542,23 +1202,56 @@
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_1_Normal.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Textures/Normals Unity - Godot/T_Hair_1_Normal.png"
     ],
+    "5986f859976c39141d3fc99f4ea0956ec89ce67df2c657e02b12cbc2870055b3": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_FullWindow.bin"
+    ],
+    "59d896203eb653a1a5f4c7a6f025e637dd6676627c092230cd3982d34169af6a": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_FirstFloor_Wall_1.gltf"
+    ],
+    "59dfd4dd9a6c684436a4dadb75bc64cb07ea33e2c3990d6adceaea01b4880024": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Stairs_Rails_Metal_Straight_1.gltf"
+    ],
+    "59e5c77292953d93c3cd239c2f06d4e80e393761195da66d886d3887ad59f1dc": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_dark_interior.png"
+    ],
     "59ff4f962170fcc51bcf7dac6b15e6a9a0a89184f8a7096de1d23bef7b0b9828": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/sword_1handed.fbx"
+    ],
+    "5a220f2a51bee4e2494e477d91b53c850e86c4debf57b450fab8ce9b519c78a2": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Prop_ManholeCover.fbx"
     ],
     "5a5f5de6f18e9c91cdbc40eb26319ec85cc45070bc00965bc2737beb4b2984ea": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Unity/UAL1_Standard_RM.fbx"
     ],
+    "5a6092eeb46cd61a5b9fe6782574e2d90942e1e41408e41a54ba6413974b0a13": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Asphalt_6x6.gltf"
+    ],
     "5a8481e22de01576473f5722db8b3dafd428e932b49cb76372aa1694ef6cfacf": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_round_barbarian.obj"
     ],
+    "5ab51700931236c2de45c9c8c5c1206ff312d56f00cedf134bfa462da4ef4f13": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Prop_Planter_Single.gltf"
+    ],
+    "5aca0bb65884ab575b57821c7ef5a4b6ce69c55ce2610b9fed495b65189b4e42": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Floor_2x2.gltf"
+    ],
     "5af877d2931c279f7fc2bf574c006e0d8873c6e646029b885286c91d3c1d15c4": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Samples/engineer.png"
+    ],
+    "5b223072e0511802a00295ba8601637f41408096ef5c80094981c8d5f7a8bd42": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Sidewalk_NoCurb_3m.fbx"
     ],
     "5b226ec4d3f5e7794b8034db70e930e869abe08db3665b023b37a7cbdcca5a7c": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_BuzzedFemale.fbx"
     ],
     "5b48037236c126a84d50b971fff24b645f51f5dc22976867aa73b5edd03942ec": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/axe_2handed.obj"
+    ],
+    "5b753138ef6b3d35fff72c279025c398be088802dce1aa7d33fe308a84f8843e": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Prop_Bollard.fbx"
+    ],
+    "5b83dc3d7d3d2d29afb3251d966e22798fd5df95e1762679964a150eca772e84": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_Slow.fbx"
     ],
     "5d4b5452ff879ed1d516694be57d1106c070c7133e747a8c9432b01ebf20e908": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buzzed.bin"
@@ -568,6 +1261,9 @@
     ],
     "5df79fe0537ae4772084e06ff28cf0604c3c78ddffed0ac54fd92fbe39cfd512": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/arrow_bow.fbx"
+    ],
+    "5e0e7e8ea6f2c809cfc6ef720b7770c3c4961abff8e1d473d06f397f79f88eeb": [
+      "Downtown_City_MegaKit_Standard/Textures/Unreal-Normals/T_Dirt_Normal.jpg"
     ],
     "5e2d5dc16c56607733c2b8f44b01142d09c620fde08bf162f836bff78f553985": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_Normal.png"
@@ -581,20 +1277,56 @@
     "5f02a7ecdf80de88f2e35d0001523eb3cc3671d548a01a8aae689a34a952e753": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/quiver.fbx"
     ],
+    "5f5647defab12a8874158c5866dcde9e36d3aed9d4cec730aa1c1863b9731401": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Sidewalk_NoCurb_3m.fbx"
+    ],
     "5f725c0f745f36078c7238968cd5c04843cbc6260689eb6e7f5e2bbd7ffdd7ad": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Animations/gltf/Rig_Medium/Rig_Medium_General.glb"
     ],
     "5f89b2e927fc6a5d4308e829e9c931e3c095ea70ad759cfdfe6005ac4e33814d": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_spikes.gltf"
     ],
+    "605fd11ae38a9f2f511dd01d722464d61e2df4fc548249ad6be3321da3aeeb58": [
+      "Downtown_City_MegaKit_Standard/Textures/Unreal-Normals/T_Concrete_Normal.png"
+    ],
+    "6093748710bae667bb321f22b11b6f4004c56b9d527f970466bd5389c58e1d91": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_Window_Trim.fbx"
+    ],
     "609a1dc35ef8e3b1c632843835b8b48afb37a2e0925bb3631ba67292b970181d": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_BaseColor_1.png"
+    ],
+    "60be1e6671f6ed805ce19a3c58d982b1217bceece84d837200804a4873894a96": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Street_4Lane_noSidewalk.fbx"
     ],
     "60dd845f6c7c149e0465a808539b20906f7439e73a98fa0d82fcd85f660bf6d8": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/arrow_bow_bundle.fbx"
     ],
+    "611c60d835438bc91cd40f3b4617ef28b8fc5775c019ad96e933e476178f6098": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_SlateCornice_Window_1.gltf"
+    ],
     "61c05d351070fb5fb9f7c1b46b53f59cfd9625ddd16ba8de1ef3855f35557f72": [
       "Quaternius_Nature_Village_GLB/nature/CommonTree_1.glb"
+    ],
+    "620135420320a985be718a6ffed19a39e8557dd4c1c29b77c120ef3c5b056d4c": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Metal_Column_Small_Top.fbx"
+    ],
+    "6226b14e10451f341840e03e890c71074c655a69b73fafcc776c71f4a3d8d6c5": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/DoorFrame_Trim.bin"
+    ],
+    "630238dffe8b151f98be6f3a1b7269e2d7ba7e4ecdddfb10e8a81a6aedcf5d65": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_2Lane_noSidewalk.bin"
+    ],
+    "6318f94da7fb5529f9485b06cd7569fb2615870363fc2ab846634fe9ea37ffeb": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Crosswalk_Wide.bin"
+    ],
+    "631c67fc844ca99bcc02f6c02b7a7bee7146a48ba0b3b4830a8bfd0d25e13e9e": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Metal_90Angle_L.gltf"
+    ],
+    "6340876dbe0d4573e16de5f569583a9e76a4305dbd40e5bc0a6ae85f4b7ef6d5": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_ArrowStraight.gltf"
+    ],
+    "6360907b5276cef60c97c08059cf6a8de508bfe8181d2c25b80b2a719cd82e69": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Stairs_Rails_Metal.fbx"
     ],
     "638d07d2e437f19d38f5ce23bec1520ee5a74b434f03399eacefc84aa949191c": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_bow.obj"
@@ -608,11 +1340,32 @@
     "63ac2c5c8ea90c834016557a8bea2336588c03893516cf74cdec640be0b65b9a": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Exports/FBX (Unity)/Puglin.fbx"
     ],
+    "6408cf239a41eee79073fd290d93b10f992d65f2b43fdbd1b18dfcfd99d611c0": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Stairs_Rails_Metal_Straight_2.fbx"
+    ],
     "64684aeb5bedf466af777b5c0d732e13bbb9017a826dfb0d8c8cfa5f21ba11ec": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Exports/FBX (Unity)/Orc_Female.fbx"
     ],
+    "64b21d1bbe6a320095c69bd521d2e2c0f7f7586fe86c73765ff89607664625b4": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Window_Square_Single.gltf"
+    ],
+    "652b4f43e1a033674424dad9414d395dd57a249c061b1b283a326670ace50607": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_CornerColumn_Bottom.fbx"
+    ],
+    "6534db5b3d229378070306a11fcdd767635d9575ec174851ed9943add793efd2": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_BottomTrim.fbx"
+    ],
+    "653ba8898d965063061482add99215c3e8f004de7b1d4663ae1da726182d1402": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/DoorFrame_Metal_Single.fbx"
+    ],
     "656f8a2553d809d5d87e9fd303968c0e76d9de4efd664703de06d8ce9776db26": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_crossbow.obj"
+    ],
+    "65a021d0f069c9d482c12a92f7e174615ecd7bd54a7b2c7c85896404c1071f2f": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_CornerColumn_Center_Half.bin"
+    ],
+    "65f8e0f75eacdf88bf30977d170ff479742d37795c7a981e229732ae33a1dde9": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_CornerColumn_Bottom.bin"
     ],
     "663d262b2c08c9a8a36dc1a4832c2662f3f2b6ac1000cb74bb2fff0acaa529a7": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Eyebrows_Female.fbx"
@@ -623,17 +1376,50 @@
     "66aba5b3d2a9e3e02ced346cc3882b017a2d6d22e9b9de91d9fdbe3ed93a2f89": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/spellbook_open.obj"
     ],
+    "66d67d146800fb8d08f4b6816d40ca7b0090ba9e1cacef06a0a4ae10ddd940ae": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_InteriorWall_1.fbx"
+    ],
+    "672379d6f6730152ba7d6fca68e3c8d53a6ded321ce531e845987dd5681d5a75": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_TopTrim_Corner.fbx"
+    ],
+    "672dd1d26e0c3eae35a4db5cfd3a73ba2131037a88bb5a21f22b09ba8d09b0c2": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Street_2Lane.fbx"
+    ],
     "675541ea0dfc95fe125264bc8c59eee543269469b4793ba7c20e6df58709f4c0": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_Beard.fbx"
     ],
+    "675c58eebda25ffc7b5886a7ba65f82d83825c8de75c2e69edecfbfde10e4b84": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Column_Center.gltf"
+    ],
+    "676563f06d66b421ddbc6b21d45f70ce74e01fdea563ba4d6048934247ea4584": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_HalfColumn_Top.fbx"
+    ],
+    "676a78296b1b4d8d1cde544f7dc070b27d40f9468022a804617587839d73787d": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_CornerColumn_CapShort.fbx"
+    ],
+    "6818b62d5ddea1089245e222f572519e5dc52ded52efd688c20b0b723472a418": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Trim_Window.fbx"
+    ],
+    "682418828731fd26820bd56c763ea697cecbd68c9f21e2111c138d6cdfd66367": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Trim_Column_Top.fbx"
+    ],
     "68ac2de373ef913bb6045bd4339503dcb0285be695bbe5fe2d96c347371c362b": [
       "kenney_animated-characters-protagonists/Animations/GLB format/kick.glb"
+    ],
+    "68ee1dbfe068e8465d19d3f1063d93c76b4f2dea5972863e62ea3293722d511a": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Street_Asphalt_Curve_2Lane.fbx"
+    ],
+    "68fe7e781e53937eb59fde40c86265c6241514bf02f587a12c8a1cf65fc65f61": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_Slate_Window_1.bin"
     ],
     "694766f08e221dcc06a81f9b001765dfe253db1b5fb351b5b296598611be5c74": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Orc_Female_Normal.png"
     ],
     "69591853d817488edaa8fd9bf8fc1d821eaeaf789f8627b3cd23b41c4ed67997": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard.glb"
+    ],
+    "697276f680b34d6321e6b06da208a0fc3516db372d4a7de543fc2c33e895f482": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Concrete_BaseColor.png"
     ],
     "6982fa8504bb22b62cfafe8e03d749ffb79b5e905620844665cc37946c1bd62e": [
       "Quaternius_Nature_Village_GLB/nature/Lilypad.glb"
@@ -650,14 +1436,41 @@
     "6b159306dd9c6c3da29f0bb2f479c560c5a9f6e9d0e787d769d897e272a7886b": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/sword_2handed_color.fbx"
     ],
+    "6b1db4bdff7dec25bcb70d304c14ba7b278755b8398587e3ff0c5272ec7b1952": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_Window_CurvedDouble.fbx"
+    ],
     "6b2eaa91b65e04285be7d6c030228f0d2f33d498b807ee791b1f2cc6449059ee": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/spellbook_closed.fbx"
+    ],
+    "6b3b1d36d6d88e7656c8c47105c9ed79e6e46ec576378baf929bdfc87459e956": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Roof_SlateCornice_Window_1.fbx"
+    ],
+    "6bbc0b870558464cf701c667edf1f21538417e3e0f2562fa8c5ba06f2be863cf": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Cornice_Metal_Center.fbx"
+    ],
+    "6bdd130c019345e051d682894a985d0ccb19eecd12661d3ad4622ead064fb104": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_HalfColumn_Bottom.gltf"
     ],
     "6bf561bb3d4c1d1cfbc32d925f2afb47fa06b1ddabe180426d4cc4d3cfd12ee1": [
       "Quaternius_Nature_Village_GLB/village/Axe.glb"
     ],
     "6bfc168f9394bb98465214eafa72ee9cb130332815daa641f66b9739280808dd": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Unreal Normal Maps/T_Orc_Female_Normal.png"
+    ],
+    "6c12bee03e75d36be98ed85a1bea7bce0c58df2c8e5cc1b9c80fc032859256a2": [
+      "Downtown_City_MegaKit_Standard/Textures/T_Noise_Drips.png"
+    ],
+    "6c162dcf27e81b41447077fb390227b50714742ed45aafe4535f7d464fa784fa": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Column_Small_Center.gltf"
+    ],
+    "6c275efcbe22ad4c30cf18a851d0a532ab071fdba554820c8f4f94ff177b3512": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Sidewalk_Corner_Flat_3m.fbx"
+    ],
+    "6c2a775c846c66f9f91027e8515ac3fff242e82da58d96031c38191f2a3ca496": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Cornice_Brick_90Angle_R.fbx"
+    ],
+    "6c2c45957b44930db0b8ce0d99ebab02efd9f5cad700f8d552fce71d9eb72103": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Curve_2Lane_Stripe.gltf"
     ],
     "6c57c19a6286c4eee8fef85b6aadf6c2e2ff265d62748f74a1f6354cbe6ceeb9": [
       "Freesound_World_Audio_OGG/sfx_campfire.ogg"
@@ -671,6 +1484,12 @@
     "6d3fcc2bc36760e40789c7f86534ef6cc17710f76954f10db8513bdbf9fd030d": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/arrow_crossbow.bin"
     ],
+    "6d8bfb334fab0ae043797824901ce7fe9219217ee74188353c3e3e04ed1a8af6": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_2x2_90Angle_R.gltf"
+    ],
+    "6dccb78f817f03f921d125848470458050b5da6e0f20b65907bed3a7c543f44f": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_FirstFloor_Wall_1.bin"
+    ],
     "6dd13360be3e748bd30e2fb26a20e233905f323f09371f8f38580edc9833e088": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/arrow_crossbow_bundle.bin"
     ],
@@ -683,14 +1502,29 @@
     "6e709c691d4feccda9788df917bf9604e751f02da21cee2bc81bcc3d26b3b580": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buzzed.gltf"
     ],
+    "6e8939afb036aa36d36870d21a92d497b65735f949518efcd356d5dfb13809ea": [
+      "Downtown_City_MegaKit_Standard/Textures/CM_Lit_Interior_1.HDR"
+    ],
+    "6e8be236918316777d8b3707718138501856715d4edb4b667781380d22514e89": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Window.gltf"
+    ],
     "6e9cee13e04b0cc17178680be14b23758e4cc210b7368af1bf4bc9a87d3574c8": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/spellbook_open.fbx"
     ],
     "6eac7a8194dd01647efbd940faa92bbb1c3ec5bc32cb8f6a9bc03d2c122f13fd": [
       "kenney_animated-characters-protagonists/Animations/FBX format/attack.fbx"
     ],
+    "6f0d95ad0378cabbc5b61211e19949caa97668b8bef538f54f7b635a23cd0fa2": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Column_Top.bin"
+    ],
     "6f1ab9bc997b01311dc0635ee165edfe27bd9715222718bc4cf4265e10b933af": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_BuzzedFemale.bin"
+    ],
+    "6f3dddd4e94f870edd31cd3eece1d772b7d9d3213fdc013e578a2b670ad5cbb7": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Roof_SlateCornice_Center.fbx"
+    ],
+    "6f40c4081233c40ec1c86894769fa40d169a687f5c4aaec0afd22ccdc7861073": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Column_Small_Bottom.gltf"
     ],
     "6f8680e5c9afe2c23a30ca093a97601e2a08715f7fe13ab1bb94600031687092": [
       "Ultimate_Modular_Women_Pack-glb/Sci Fi Character.glb"
@@ -698,14 +1532,47 @@
     "6f97a543f469ecd9848d476b14401849ec4a570cafa452c3c1f72f4817ea8619": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/arrow_crossbow_bundle.fbx"
     ],
+    "6f9b512a5bef61cadc822876bf95f3a8502b4c5da13f83bcdef6007de838cebe": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Window_Trim.gltf"
+    ],
     "703d20f529f7bc46763c4abc59db7df636d1a018e74e348c53341b4a1083608b": [
       "Ultimate_Modular_Women_Pack-glb/Medieval.glb"
+    ],
+    "70437a6a1dec0b2a277fc08362c1bfb4fdb4de66a304e2ddccebdc7c9b45e58b": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_Corner.bin"
     ],
     "7074ebfdd6965680cbf4f2f1a6727935970b238aad0bf8785c60083e853b32c5": [
       "Aetheria_LowPoly_World_Props_GLB/terrain_world.glb"
     ],
+    "707d8dc2a242ef9e1852c72f59fa5b898c0b4fe595c05ff41f2d5c86c69025ea": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_ArrowTurnRight.gltf"
+    ],
+    "7106917cc6497900ba6bb01ba3fe827c3a3c02bf0e62c825f646827c76c11721": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Metal_Window.fbx"
+    ],
+    "7173cc34d28bb9f71809187f38488480991e8185dfc4c5f7a414394973c717fa": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Metal_Column_Small_Bottom.fbx"
+    ],
+    "71830b2330248e317ddaae8aea9b0d840d95ec4af64cdf44c434f8db80266ed4": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_HalfColumn_Top.fbx"
+    ],
     "71b2be668dd9bd6af6ead7fdf68427104cabfa6d101f0adb7a7f925decbc967a": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_square_color.obj"
+    ],
+    "71c8dcc458ec8fa31ca7c3f391b1b95dc17864c6bb5c1addbdde899849c3324a": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Prop_ACUnit.bin"
+    ],
+    "71eacf3ef3b4106a9f0b457d8d2fce96d52b2ae04a2ad88934557ab89d84a14f": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Metal_FirstFloor_Wall_1.fbx"
+    ],
+    "7218cbaecd08c4b6f3213bc7436f59ed067d583e4b9ea977d253496d1bed37dd": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Street_TIntersection.fbx"
+    ],
+    "72198c53cc026dc1948ea8f5f5adbb9806d6ac121f3f3ae6e880ba8306674bb2": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Brick_90Angle_R.gltf"
+    ],
+    "72333da7c0ce3d64862369d54ff32dee620073ae719d6ec8ebec37116d7adfaa": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Metal_Window_Half.fbx"
     ],
     "72b356c77ab745b81cae8598935185da282b5e00fbec2148700eab818b471082": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/arrow_bow.fbx"
@@ -713,17 +1580,47 @@
     "7312e2c5592476f14bbd29282f2b13d9893a63d052f0fd2b245bfc1fa66a5937": [
       "Quaternius_Nature_Village_GLB/nature/Grass.glb"
     ],
+    "7351dfc1557c21235d76a4e72f90b6918ac733d63cb737c8e024d412d9141333": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Prop_Drain.fbx"
+    ],
+    "737147fb2cf691dc7847b794d8f53331f7f53892c2252cf2be7892fe4a19ed12": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Asphalt_9x9.bin"
+    ],
+    "740c56eeda980f416505bdf4010e9d45ad60e314d803c0b238f30680cc3c5304": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_TIntersection.bin"
+    ],
     "743f811857db0b950f3ad09a0733dfa4888801ead332313ca25becea14c54f8d": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Female_Light_BaseColor.png"
+    ],
+    "74436ee7872423856eee83d78aa4dfce7fa8a18d4cb2c71795c423e9ac27cd43": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_Slow.fbx"
+    ],
+    "746218f78b5ef7f68d2029731e15ab7e920dfe6145180dcc3c9177912bd2d24e": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Street_Curve_4Lane_Short_Curb.fbx"
+    ],
+    "74ae118e8315e58e64b48efdfdea4ef182674d0aa0656d3075cefdb47f2f0c9b": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Column_RedBricks.gltf"
     ],
     "74d4c91022414875ec61ab80835705a9c0e9415aa0dd413fc8e83cbfd861a5c9": [
       "Quaternius_Nature_Village_GLB/village/House_1.glb"
     ],
+    "74fce888573b6d0a11400767b2bf855abc82816556cd667b80b4f0335644c6f4": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Stairs_Entrance_Concrete.fbx"
+    ],
     "7612975d40a7520f5a3ca4df19685a88da37ecd3e5c7d10b198a2265baf98047": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_SimpleParted.fbx"
     ],
+    "761eeb26fec563eacf343a02d74f1a70c2df9f1917f9572d93b2de2bda795ef6": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Curve_2Lane.gltf"
+    ],
+    "76a5808c601f2cbf94e0d63cd75baffadaaa6f1c7cc04f15e1523aa6bc6e34f3": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Inset.fbx"
+    ],
     "76a948f4c5222a63850716af9f4839ccd61361cd8ba0dccb7c2afe619ccc2206": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/shield_square_color.fbx"
+    ],
+    "76ae3f0766121a5a77bfbd9cc5cc073818b9ed1cfeff730a56c933d1135e5672": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_Corner_Flat_3m.gltf"
     ],
     "773515aff299de98f621b769e3ad1ac5552eed54ea686791f75000014911e203": [
       "kenney_animated-characters-protagonists/Visit Kenney.url"
@@ -731,8 +1628,17 @@
     "77607a8bb6a91e07e9c396f57fef71bb0babcdbbfddc5652c34102968afcea1b": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/shield_badge.fbx"
     ],
+    "776e5a3d396f4699b6611bc5b5f2b4f72ccb994f07d02562fc7120834a993f4b": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Metal_Column_Small_Center.fbx"
+    ],
     "77cbb6838bf207fc948848ddb389ea43d4bb30c52ec62c5a2fc84bbf35c88c52": [
       "Ultimate_Modular_Women_Pack-glb/Punk.glb"
+    ],
+    "77d8241fa9bf7233a975618f51035cd204dfec7a46352720d59143fa6e08234a": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_Slate_Center.bin"
+    ],
+    "78056b925805a3d4616147fe11b64a9e2b4ebac188dfd287294d7528dd43db6d": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Cornice_Brick_L.fbx"
     ],
     "781cf9b719d75a9f8d73881d2ca0713fe580d774edc96adaded392aad37a72b7": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Beard.bin"
@@ -743,20 +1649,47 @@
     "78ca7eef902206a47c48370445ef3d0ef04fe912dbc3fc688caab5396c7063c5": [
       "Aetheria_LowPoly_World_Props_GLB/tree_pine.glb"
     ],
+    "78d1e3cc823fdeb16530f1a60f3236e63ba7bc86095b0f106b7ac07c7fd3f64a": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Cornice_Trim_90Angle_R.fbx"
+    ],
+    "79007aaca6d7a402b6485d53810e1dc11ebf2e42ac36363e19a44726707cbf74": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Cornice_Trim_90Angle_L.fbx"
+    ],
+    "790e09bd7f9b7d4cf0f2acce0e153bd6dd8040c64b54368d1a7d9ec00b381374": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Trim_Corner.fbx"
+    ],
     "79344418d754a59730b79d1874752e9592143db34abe8adf138fa9a92a4768e9": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Unity/Superhero_Male_FullBody.fbx"
     ],
     "79764da1cac9d9e6b647e2718097f5e128f9c14980721b0da8a452de12d0e597": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Unreal Normal Maps/T_Orc_Male_Normal.png"
     ],
+    "79a41d327aa8486b4ca461d3d3fd012f2dd5486ad8493cf823271ea5ace745a9": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/DoorFrame_Trim.gltf"
+    ],
+    "7a35abe9d699556718cd0b49317140231f069ebd893486bcd2f73ba89e9c8ffd": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_Corner_Flat_3m.bin"
+    ],
     "7a450832ca276c3d8299acaf78cd83c53b4290d79375c85266286ef617932e46": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Female.bin"
+    ],
+    "7abf0a393a650bae471d2c1df7527dd4448663483cb97312a64e3ae0ec9c4dec": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Plain_3.bin"
     ],
     "7aed63aeace79f98ffea5d61572de06e9e853cc65325b37f4b8bbc26e11bd516": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_BuzzedFemale.fbx"
     ],
+    "7af802a105ded702d80137425e7b1027da373abe81fd17f9424dbe0b412fdc81": [
+      "Downtown_City_MegaKit_Standard/Textures/Unreal-Normals/T_CornerDamage_Normal.png"
+    ],
     "7b32bfdb51cad1bdf147d2c4539c01a4c6a8abc8af16d0911dacc798abad0cb0": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/mug_full.bin"
+    ],
+    "7b7ecdc57f806049ff3d4140e7dcf09f5d72ca07d78d9b9da3f2fd8f5ebd584b": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Bikelane.gltf"
+    ],
+    "7b82f19ea2f955eeb335383a8bd3d8a1b843b862181d5bb4593b2ae12a89d513": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_TopTrim_90Angle_R.fbx"
     ],
     "7bc22bd17cfe7621aa1f480fdccc52c821502d927e87b54f1f839367eb4347bb": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/staff.fbx"
@@ -764,20 +1697,56 @@
     "7c2611eb48e885863cf9256bd7350351efac3714e5224c6964d26482c805bf8d": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/shield_round.fbx"
     ],
+    "7c5a96d5fb7ab3ff10d5284f39a89d0584a70171c788696f661f0555a2f84712": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Stairs_Rails_Metal.fbx"
+    ],
+    "7d2ea282513082d26e63a4f2bf52ae08b095a25ccc60983e0ee52a1a07e65d90": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Roof_Slate_Window_1.fbx"
+    ],
+    "7d4265164de99347b2cb2089b978492d69ec5f6928a48df2e9bedb983a802f9a": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Plain_1.fbx"
+    ],
     "7d4331bf03be5944efcd58833c65f0bc0c8aa1344e60263fdc701ca68523b294": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/mug_empty.gltf"
     ],
     "7d70e034e5af0cde3a6e8b2cc53da46af01f6981c79917ad0c6501a7f5c87d16": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_square.gltf"
     ],
+    "7da77c66dd258133406c669c8c8840bd70b1bb55bdbf7e2cf5acb9e05a253135": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Cornice_Metal_90Angle_R.fbx"
+    ],
+    "7e8bafdd2a33af3d5ae9493305b48ed40c6ea8f7354808da6d6e40ec42a1e01b": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_RoofSlate_ORM.png"
+    ],
     "7ea543e11042564631aec7da1ad33b4a03ef1b518f1aacea91e5041cd47079a2": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/bow_withString.fbx"
+    ],
+    "7ef67e718e81968e0ab046a997d5005526d24fc303ae915b9bab841623b3c27b": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Metal_Center.bin"
     ],
     "7f09fb14db28de6fcc323706ab0add72ed1d6824e33164c3fa21d50c1a8aa4c2": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/spellbook_open.gltf"
     ],
+    "7f7e92ab9e250961c0eb93d65a1ee2dd4c6e260bcf414e73fdab42cf1f59a5cd": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Stop.bin"
+    ],
+    "7f91f6095d2a1e07bb01fff5801742fec545ca939b63210c65a0757ad6e6bf30": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_Plain_4.fbx"
+    ],
+    "7fcc5bd1f43d717ff305bf3e91cae93e1aa277fe9754304adaf77f2525d7a102": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_CornerColumn_Cap.fbx"
+    ],
+    "7fda1b1102b8d7fbdaa0f172f0de32c03740e97c79d3514808ab323da0044f6b": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/DoorFrame_Wooden.gltf"
+    ],
+    "7fe57e28ac11bc3c6b43feeb90844c98f0481e074eee702348ec1c44f82bc1d8": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_CornerColumn_Center.fbx"
+    ],
     "80013b9791ce12c65fbe693cf669b02ef5c38091c653bf13b9415d2d8380e0ce": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Beard.gltf"
+    ],
+    "800bb55774d47a1d7895c5b74ca02e946b617ac2edbfb51a8c58a710dd289d66": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_2x2_90Angle_Center.gltf"
     ],
     "80104d5558cf66120dd60519d7b974ed46f968ef024d08338a8ceeb28220c377": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/axe_1handed.obj"
@@ -785,29 +1754,95 @@
     "8018e42eca984a3ed87fd4711dad594f1e2598660ceda9718af4b5ed95ab73ec": [
       "Freesound_World_Audio_OGG/sfx_splash.ogg"
     ],
+    "8020a2c52a5f447d3288fd2652cd6608d085252ad05d7deb73f0cdb2f6c03320": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Roof_2x2.fbx"
+    ],
+    "803e27bbc308e7657faa585584d0c68b707af7d3468776f5fbd127628694cd33": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Metal_90Angle_L.bin"
+    ],
     "805019aabff03c7a2b2df2f1e64a19a51eb10c64efffbe37c11a8610f620fcce": [
       "PolyHaven_Terrain_PBR_Textures/earth_path_nor.jpg"
+    ],
+    "808dc9e62c4ab249330838f1a9defe5dd64395f9d70eb8ab6f13bbf39674c6a2": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Stairs_Rails_Metal_Straight_1.bin"
+    ],
+    "810291427ed841a77ba8401461c86528b80217468d50fe4d817de0df89bd9cfb": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Sidewalk_Corner_Flat_3m.fbx"
     ],
     "811606cc84f0bfdefa2e6f1396f3d94c35138308a96d78a4f447b2e7dfc6ed6c": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buns.bin"
     ],
+    "81479571b9d20de0af4af6fe53e384687f9abf00d62d3fea83596584b8d8c7cd": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Metal_L.gltf"
+    ],
     "814eee878f82934992d3ea746c539df25e981487109c591f5efbb8dd03286f99": [
       "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard_RM.glb"
+    ],
+    "8159865dc12204f5f775fa9eb8a9b9eb5e5d5e4486dc7cdc618f2fd72f93efcb": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_2x2_90Angle_L.bin"
+    ],
+    "81744213e0cf4f4a32dc4d43c67723dcdca6b9be4a19811207fd4b8303507add": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_Crosswalk.fbx"
+    ],
+    "823bb979d1eb78647647b8900204e03acc21d034e0c06eda3e69368170486631": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_Column_Center.bin"
+    ],
+    "82a239d64e0876478a3fc57fbb627a7f2fdcdb432e5f9665d3a4b419bedc1766": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Street_4WayIntersection.fbx"
     ],
     "82c2e4f9737c7b97358974b684b64b791efd4f342653c37aeee725158b7aad44": [
       "Quaternius_Nature_Village_GLB/nature/PineTree_1.glb"
     ],
+    "82c9a04e6e4f1c43b330cda65633af3908a3bcc2b76a2f560431270cf136d99e": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_BottomTrim.gltf"
+    ],
+    "83806df826ed159d9f627ca58225b4f33e15d1663dacfd46e5d5137ef9f01947": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_Corner_Round_3m_Stripe.bin"
+    ],
     "8382f3d3b97e2338d2fd26190ddcc095d34d642d0e97105bda807ec87ccfd534": [
       "Quaternius_Animated_Animals_GLB/Wolf.glb"
     ],
+    "83b2fbf597f1fc83e276c8aebb620a363e32227e3e86f5b3cab886266fed7bb4": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Door_1.fbx"
+    ],
+    "83c3f1b2ad84b65aab88d5744e6997730a04140e41d230e2cecfe9bfb2ae0559": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_lit_interior_2.png"
+    ],
+    "83dc14923b3bf5dc432bedff80db6d2b413c9a884419555c3bef095c20cc34f2": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Street_Curve_2Lane.fbx"
+    ],
+    "8419de99033818a6cd1fa7ea071815c505a5e52e211a8ac3d2cb3807f1ea96d5": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Metal_Window.fbx"
+    ],
     "844ca0cf2e8dece29a07fdbf1037e4bcff5a90c23c0e2ff7529ce6ffe9f301ae": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/bow.obj"
+    ],
+    "84666ee8ccf19e43c87d25742a5fb411a428de94d3db07dc25c849249d783b4c": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Entrance_Concrete_2x1.fbx"
+    ],
+    "8478fba841e6779eac0f02c8906c0d37071c05a946ecfa4e6dcc996b38d8c15c": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_CornerColumn_Cap.gltf"
     ],
     "84933b9356eb69987e0e07f7fb187c04fbc6ba0639f742868d662e31abf5fcda": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Preview.png"
     ],
     "84be5ef26b07905fa7e196e943c9807bf84138c3a71d87f51c6fd57b85c48c34": [
       "kenney_animated-characters-protagonists/Visit Patreon.url"
+    ],
+    "84caea809434b67980cd52f0303d38fa6b42222a25e7faf7ad917771483d914e": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_90Angle_R.bin"
+    ],
+    "854c5af1aa0fbd732a803ab496774dd86c6cd8c25228c465e628301a27fe20f8": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Floor_2x2.fbx"
+    ],
+    "857fa4e7122af4a143c734322af2e5a01bc068dbba9d4c1887b8c01195dc5f1a": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Plain_4.bin"
+    ],
+    "85b21a653d1dc695cd96b0fe9125c231cc4bed1855343efaeb60c03954d49d7b": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Metal_Center.gltf"
+    ],
+    "8645a6e3a0cfd3018d0b53655720dbe5a23ecbd24b98037593b5892caf2748aa": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Stairs_Entrance_Concrete.gltf"
     ],
     "8698b59caab1efe9ab924bd82c555e9582ad5c7d0d23c9c40efa4047d2a9e2fe": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_square.bin"
@@ -818,17 +1853,35 @@
     "871a758f7b42ef4957efc1f80589303a2d0c5cc79ba19fd7e565da248442e68e": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/smokebomb.fbx"
     ],
+    "8724d3a7c6f5e3b87015b6a08048a3511e40cdc28594998d534be5f0cbe374ad": [
+      "Downtown_City_MegaKit_Standard/Textures/Unreal-Normals/T_Ornaments_Normal.png"
+    ],
+    "87caac2246b2096624a550afac051032d7c9b9f9af5f5ab2580208eb519bd754": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_InteriorWall_4.bin"
+    ],
+    "87ecc083ee5629090d29bf7ed113b33fb64f27cdcefda5f6fd9687e149383841": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Cornice_Metal_90Angle_L.fbx"
+    ],
+    "8833a80e1439c2ef7ac18019fb223a052d4c8481eabfcfbf0682fee150d2fc70": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Floor_4x4.fbx"
+    ],
     "888b97d364e48759b7156bd7aab93e998b3cf45d24c47d0426960df7978d6e97": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Variations/T_Elf_Male_BaseColor_3.png"
     ],
     "888e45aff64aba1bea6ef3abfad27024b2697f7adbab319c089bc70c077c4a5b": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/spellbook_open.bin"
     ],
+    "88958149742c2ebf8447079edd80ac1133f7b72a5fce0c118206b2f742a350ea": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Dirt_Normal.png"
+    ],
     "88c21c52240617b5761b0e5b710603bf9d6ecba4045782a6725027f3a96ba9b7": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_spikes_color.fbx"
     ],
     "892ccddb266e96fdef4116371b39b7363279f90af3e46cc1f8b645722ed3aa86": [
       "Freesound_World_Audio_OGG/sfx_mine.ogg"
+    ],
+    "89716ad7749ffb93c3d3615cfb1ced474ae27c6df3e844fafb2ebe111fcd2892": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Floor_4x4.bin"
     ],
     "8984a0ddd618504ef013edb8ba97a6a3ad9e44ea04bd7cd9cdd7c9e3cf131b57": [
       "Aetheria_LowPoly_World_Props_GLB/tree_oak.glb"
@@ -839,11 +1892,32 @@
     "8a4decd4e28cd500c4023d453e83a13f1eb37aa53d3e5ea55675569aafbd2a0e": [
       "kenney_animated-characters-protagonists/Animations/GLB format/run.glb"
     ],
+    "8a8bd4462ff5f784e0ea7fbe753b009713f4017192c9d82b467f445eae88a35d": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Building_Medium_2_001.bin"
+    ],
     "8a9e7bf4ba09c172aef34b1e79d2447c7a9022b4253c9c9ac7ea689fe23279d0": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_Buns.fbx"
     ],
     "8a9f1798d2e0f8a14cb7ed8880dc82af43f1b277b31bbecd5ae1b8ffb93b865a": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/spellbook_closed.gltf"
+    ],
+    "8b19cd3bc621ddc233478b488a9f9ff357d357fcb04a6af6e005de2401c8ae7a": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Trim_FirstFloor_Window_001.fbx"
+    ],
+    "8b5f986d0a0af83827a8a84cd9ef189a6d70a20a6256801daecca8ab963f37b5": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_Slate_Corner.bin"
+    ],
+    "8babb9e800f7d97289c1a31e589ac4450a5b03e39f1db17067d38513d8fb890f": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Curve_4Lane_Short_Curb.bin"
+    ],
+    "8be766fc0e0072649b4dba52acccb91b238b5fd6b1a308a76d58c20564067cb8": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_HalfTrim.bin"
+    ],
+    "8c6a6ad8885f3f69faf9951708482531a07f4ec8be91ea4efbc020aa92695906": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Brick_90Angle_L.bin"
+    ],
+    "8c863fe4c1cc4b2327f0ccc549380d9a3e9c830eff2e376caf0e3feee7c19d1a": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_Slate_InnerCorner.bin"
     ],
     "8cee20ab1bc55130092447e810e26df22dd2803eccc54f52137a7d54d7ab88a8": [
       "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb"
@@ -851,8 +1925,20 @@
     "8d0a87d7165e5da0761418491511d2187e46de359e2f65110538f8b91a48e6af": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Puglin.glb"
     ],
+    "8d430051d60c29aef48e76abedafc075c38ad2cf0bc44fc44a2649b4e99e88b9": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Roof_4x4.fbx"
+    ],
+    "8d44b3e94c008900d25598d7b79fcb5c4ba331bd91254a0dbde8dcf60bfe7958": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_TopTrim_90Angle_L.bin"
+    ],
+    "8d7d18a89100cfe3c6d2ea853f6e10f9fe13b77e99237fd234c4fc1bd4f9fb65": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Column_Small_Center.bin"
+    ],
     "8dce54037272c4144bc78cb5754c91baeb04bb2b7e1debe04413f5cfaf458a78": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Unreal Normal Maps/T_FantasyHair_Normal.png"
+    ],
+    "8de10ec94965170b0e19216ca258d4e2b7e3b9effdcc035e58af76e5de0afcbb": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Roof_2x2_90Angle_R.fbx"
     ],
     "8df8a98f513dd2236789992f575dbab9552a724e6dd9ce9d2e061690eccfa439": [
       "Ultimate_Modular_Women_Pack-glb/Soldier.glb"
@@ -860,11 +1946,23 @@
     "8e5158984421cfd8ec5040a318a2627911a6dcd7e4b43172bdd7d36f367ad3db": [
       "Quaternius_Nature_Village_GLB/village/Well.glb"
     ],
+    "8e6640a53ebc0eaa81e77537e025e87d75f40098c202b29359b22799f290f69e": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Metal_FullWindow.fbx"
+    ],
     "8e67840391ea3e8866fad4941981310aa498f10258a73eb787bc8f45cd050101": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/bow.fbx"
     ],
     "8ef51a6d398b2f07b99c310d8533b2ca8fbc9f7086df150d3e098728e828ac00": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Samples/ranger.png"
+    ],
+    "8efba320fb2ba607ee7b8e64d276800d70aec6b2ea943cc8ac8968ce2341d5b6": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Metal_Window_Half.fbx"
+    ],
+    "8f09eec0dbc98fb3c9431420b5f51b0d0df819ce17f171fe4b9389cfba8e8f42": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Metal_L.bin"
+    ],
+    "8f6cd7be5f64dbbfb59bea9880750f6c4cb728da94278239cc7c2f34be40a4e3": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Slow.bin"
     ],
     "8f8a94e33f1e366313a91260db42d23b58861d3ba6bad1d627b0b2db4691d228": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Samples/barbarian.png"
@@ -872,8 +1970,14 @@
     "8fb5b782848f66a3a7170f4c5da723e1441671938d7434ecc3dd417cebaf4fff": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/axe_2handed.gltf"
     ],
+    "8fba0d29315abbc4f2573bd62311cd7d2b0e6047d97b279bbc9df8a18fb805b5": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Street_Asphalt_9x9.fbx"
+    ],
     "8fde3e49385c3b3dc214bfe2bc61dde6f873a06f57cab9b245c8fc2543bc7496": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Godot_Setup.png"
+    ],
+    "903209b63ad4e151190dce32ccab47a2c0dc256c09d999835984a0459ef2bd91": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Building_Large_2.gltf"
     ],
     "908fe034ca440664a3c7af11b96d7638e453b05b62544160deceb055f397b996": [
       "Quaternius_Nature_Village_GLB/nature/Flowers.glb"
@@ -881,8 +1985,53 @@
     "909561b9e5774d2ab0dcb1cbe66e1c0ea116b6eef5fcb4780ed56fe834b07f58": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/axe_1handed.bin"
     ],
+    "90d5116ba1b8e6f694fa007803fbc9ab532c10492345c889e4a9ef20106aeac8": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Prop_ACUnit.fbx"
+    ],
+    "90eca7571c910f713952d7568674e231fd21bc6f6693de5514a563c19c91148e": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Street_Decals.png"
+    ],
+    "90f98398692ed9c78481540144072da216e5d0d023c77ed9a7f13436f27d3d79": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Trim_R.gltf"
+    ],
+    "91062c81770b84f6bced8fc13f58d2d323d7a3c29997869300fdca32cd9dab3c": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Stairs_Rails_Metal_Straight_2.gltf"
+    ],
+    "911ac30b25d7fcdb3990c6db23d932040d53ee390a73c3fe210bf130319adaf1": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_FirstFloor_Wall.bin"
+    ],
+    "914768bf5f374c9a918aa41ea707bf939ff1a7a3ace6bb04b74e805eb4f6c33f": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Metal_Plain_1.fbx"
+    ],
     "914f8c886f5cbeaccae82792642a2ea111f4f8ac7ec26bb5e23505c35f5a83ec": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_bow_bundle.obj"
+    ],
+    "918e7351c076ab021080346ecc1c78482f7f138b84386fc75aaa8eb64ca7845e": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Column_Small_Bottom.bin"
+    ],
+    "91c5f14349ab1e14b2906b63e83260b046c9c523e845c9e595051f107a91bb02": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Trim_Plain_3.fbx"
+    ],
+    "920613466dd0a44c8efef6ced1ba5c9ad7d8c62226a1fc82296f690fcfde9e4d": [
+      "Downtown_City_MegaKit_Standard/Preview_3.jpg"
+    ],
+    "921a9dcff066adddf25ba2336037f1881c71e7542fd9c4e3640cd5425d8539eb": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Inset_Window_Curved_Small.bin"
+    ],
+    "9256ad009d182531b1b77f6740d57f08b036cceebbed82301f714ca5809d4d11": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_Column_Bottom.bin"
+    ],
+    "926b21443fc7a7d616cb1bec554d7d83b908edf83741f8899932f7dee8402ad9": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_4Lane_noSidewalk.gltf"
+    ],
+    "9328772f010bf15ac1dd5beb7d55cd1228a0012eda51850c498baebcfa0395cd": [
+      "Downtown_City_MegaKit_Standard/Textures/Unreal-Normals/T_MetalConcrete_Normal.png"
+    ],
+    "932c916c68889d18a261f271cbde03db4d7b04c9cce529c0a28ae0bd13f6d92a": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_Curve_4LaneShort_Stripe.fbx"
+    ],
+    "9350eb1b2bf17f057c8d57b9a59de8dc0c4c0bf8ec3580bba13fc7d0f9016e91": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Prop_Planter_Single.bin"
     ],
     "9365070cd62179eee4704e49838ab3f9aaf1392952bedfb66107ee4136d3f0eb": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/sword_2handed_color.fbx"
@@ -890,11 +2039,26 @@
     "93706b75e2bbfc2e6711e0d2ed035facfc2aa816c8e79510c55823b88260ae16": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Patreon.url"
     ],
+    "93f95a96c32b27820c590301f00f5ba1d23d4054046d92bf6d58adbf23007419": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_MetalConcrete_Normal.png"
+    ],
     "93fdc2c3b16fe39bcce37961e287cd17101721a98ddbd2bd94cac8bcda85826b": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_square_color.gltf"
     ],
     "94500e2e37e09efc8b8b920b8c6437ef1c76ca35863992b82d0d5de6e77122e9": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Long.gltf"
+    ],
+    "9491e1f973c8a4a795f5ee46dc6cf68bad087a20d4bc14c018c76e8aeab3aefe": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Brick_R.gltf"
+    ],
+    "94a852cc914f7f84a9f1d9d63f1a43294228abe01075233c329143392d7f0425": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Plain_3.bin"
+    ],
+    "94dfaa525fde0344e38f9dde7ea1efc420a2a8e7da31eba1cb2349cabe8ef1b2": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Metal_FirstFloor_Window.fbx"
+    ],
+    "95008e79cdba191b525afce2a95452fe28934efd5546d35919c24ea6cbcc0c22": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_MarbleFloor_ORM.png"
     ],
     "9550d99d6eafdcf1cc7468c58573d9556d7eec71fc111bd8e3a3b8a7ee79afaf": [
       "Aetheria_LowPoly_World_Props_GLB/obelisk_shrine.glb"
@@ -902,8 +2066,38 @@
     "95cf71aecd87086be74122f5785da8d082634c386ca0ddb2d19521ea5c67a247": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_BaseColor_2.png"
     ],
+    "95fa43093067956fa6e206408f3e2f2302c18c7453b75a02f6e29fe57e2cd041": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Trim_Normal.png"
+    ],
+    "96304dc44eccfb4a41659cb181c4ef20411c05ce0a042fa84837338dc8139d84": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Door_3.fbx"
+    ],
+    "9663df957d76e68a0f2d8636e18d029a78148090ff4cf8bba2b46fff58f3af66": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_Slate_Window_1.gltf"
+    ],
+    "96b0f11af3d622236bb2beefc458295e70a77de8048e706b11fdcd7b8df0c0dd": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Floor_4x4.fbx"
+    ],
+    "96d2ad44e8aa2dae3e54ac56002b0d17a2979f84819caa12a0311479f7142a3f": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Street_Curve_4LaneShort.fbx"
+    ],
     "96f196572282816d798fa34fc2485e963d79b58d666b02ac24170adf7c476954": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Samples/druid.png"
+    ],
+    "97093ac7d25611db5985fa9f59d24a87d3ecbe30261b05afbaa28a98f7b6961f": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Cornice_Trim_90Angle_L.fbx"
+    ],
+    "972a45e2f7e1443c90a7924126dd5f4036bdc4e5b3216007c852e29167839781": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_Crosswalk_Wide.fbx"
+    ],
+    "974d25a3d6f29e7851de17db814ea8bcd09e8e4b6dba15141baa33a04984282e": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Trim_L.bin"
+    ],
+    "979b6024af70ca61270ce07c89e0996d2eb2debf1357e7ca10d5fc559d6b2c90": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Crosswalk.gltf"
+    ],
+    "97da02e9f0bbbc9036d282a49f50fca7f4383ba176a31035abe0f22db3f0afe7": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_FirstFloor_Window_Columns.gltf"
     ],
     "97dfe9e14f580f1e95f13b32d1fecad617ab5cfbc379eeb955ae7810863ace4a": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Exports/FBX (Unity)/Elf_Female.fbx"
@@ -920,8 +2114,29 @@
     "996806cadf03c7ae8ea08602e140e00c5588a46d25ae2e082c8ccf67768a07cf": [
       "Quaternius_Nature_Village_GLB/nature/PineTree_3.glb"
     ],
+    "99ab3bb041a54547dae1426797ef060bbcb3441e88c587c4bf845d7365d7edf9": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_CornerColumn_Top.gltf"
+    ],
+    "99b927a3175d6a9612803298f61d9e9ce9f463430cad9b0ae1c4af1ee3404729": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Plain_1.bin"
+    ],
+    "99e9e11c5ed0a778416d22adcec01478d328dd0e6aca54b85737fd29dae3593d": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Ornament_Horizontal.bin"
+    ],
+    "99f7c206eec1cb5e66d46c57936e7574f30390cfb4fd7731a4bdd75e9260bc61": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Window_Half.gltf"
+    ],
+    "9a52e0435a50a18677fdacbbd560f46bd9141d09c04b0b8fd1ea6d7af3217018": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Window_CurvedDouble.gltf"
+    ],
     "9a7725f296769fa902bdcada8b596c8d5e82f7541c13206be904f856714c5b97": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_badge.fbx"
+    ],
+    "9ad9a89e2dbc17f8109d819a816a417d64fd2ea550fd3471629ca209a1bc16c1": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Street_Asphalt_Curve_4Lane_Short.fbx"
+    ],
+    "9ae2b6f202c0fd14378be5aa1599de6b9d61e796d64e11330679062e7b71dbc1": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Floor_Inset.gltf"
     ],
     "9b25cf9200216eb754b79cf4c63b5380c419780788322f3c57cdd2b3e02679a6": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Male_Normal.png",
@@ -933,17 +2148,38 @@
     "9b32cd2e7aa4099342145c08587b85bef17562850abe19ef0332544f03b71821": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/crossbow_1handed.fbx"
     ],
+    "9b4c0aa7cbc50c5ce6030542aabef351ae4ee3eaba40123d303a362b7a522bec": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Curve_4LaneShort.gltf"
+    ],
+    "9bbf05ce0ae134ba9b07da45250a5320b33250160507c3b716058b2bf18c0520": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_Window.bin"
+    ],
+    "9bf54a1a568d6c2f2c6965eda5c1830e7376e84c62aff6a4e0e3df4dc0c6572a": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_FirstFloor_Window.bin"
+    ],
     "9c249b127154b605b514315c5b055d2baab4e730cdae5ad352a9141a2f7bf960": [
       "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx"
     ],
     "9c65b9990301f4bcd9e851eb39793f71ba8dcbd6a9f9e8bbecd8ad18b0f960bd": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/smokebomb.obj"
     ],
+    "9c9a46878faaae3ab8cb054161a1dde84040bb7317e875816d13563731448c07": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Roof_2x2_90Angle_L.fbx"
+    ],
     "9cd829fc58b232b0c1e713518ff9afb0b47efd16422f1b78e898ddf7c0c3f948": [
       "Aetheria_LowPoly_World_Props_GLB/rock_boulder.glb"
     ],
     "9d24b43ac63197c3c242349d54d599d7d8dd5bdee6e7ce37847224f3ff1fb14d": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Eyebrows_Female.gltf"
+    ],
+    "9d3ad49841d73a535615516cdc82d4feb1ec90d225aecb3f13daf663ea5a18e8": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_HalfColumn_Top.bin"
+    ],
+    "9d9ddde3d40dcb062213109a60e4467f9bda6be8999b8af7481be7209c7a05b4": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_Stop.fbx"
+    ],
+    "9e0637a0b35978385cf4f23921214a229d6cffbce5f69d0019f600b68ef702b9": [
+      "Downtown_City_MegaKit_Standard/Textures/Unreal-Normals/T_MarbleFloor_Normal.png"
     ],
     "9eba3317227410cc1fb0aa3560bf94756b0389777cbd1e09d58a534d60e08547": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_bow.mtl"
@@ -964,6 +2200,15 @@
     "9f52b25d4cc0d4221767cb3f441587e64365b7809a9855d022d76d341429d212": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Importing_UnrealUnity.png"
     ],
+    "a001fb360f9ebf71beac524ef4a462dbade3d728a7475eb0362dcb6dbf686662": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Cornice_Metal_90Angle_L.fbx"
+    ],
+    "a01f57e2976d3af21a59f1ae18e12be84d2acae7ba3e93d184d2874224f737c0": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_MarbleFloor_BaseColor.png"
+    ],
+    "a03432dc29d99ea378b6111f233b34d447041340dcfe5478a954e5a60b4d2a7c": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Building_Large_2.fbx"
+    ],
     "a06d5a433da93bd583536c3f1a636859ad75e5e594a82f33372c0b503e4245c7": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/smokebomb.bin"
     ],
@@ -973,11 +2218,50 @@
     "a2212729826b718e59e698211ed3951c22459b48733b1ee6a24fac0abf74dca8": [
       "Ultimate_Modular_Women_Pack-glb/Animated Woman.glb"
     ],
+    "a2803d1ce2d6ccfdd0896de05a96e3c6aec898000c5897e1669c000faf2b2060": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Dirt_ORM.png"
+    ],
+    "a28cdfbf78600105eee0bb1f68db30e50f3e12dfd1db886b008bc9fc4dc916ec": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_HalfColumn_Center.bin"
+    ],
     "a2b181785297befb8b9e4a48141fdc627162aa3ceaf35f363a33998ed6cdab45": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/arrow_bow_bundle.bin"
     ],
+    "a31be51d5d6cc36a290b94c1412f802f9a0a59e1f1e4a3dbd47eee5867c56ba0": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_Bikelane.fbx"
+    ],
+    "a3214c95ecccbb9604e2eb0ed417148753965c0e4eb4ad1cf93d51326c61158f": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Window.bin"
+    ],
+    "a3675ce26420c2aac2a89b877f9b7786cbda9ac8f32a6c0c0b80c5343d088d58": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_2x2_90Angle_Center.bin"
+    ],
+    "a372a8755eaac3d095a4846d0bc0011c9b6f31a4ebdec58281cd27fe12f60787": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Window_Trim.fbx"
+    ],
+    "a37ca932c4287a67d9cf7f78997b5cc4b026ca7319a4c8454132d076307ca5cf": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Concrete_Asphalt_BaseColor.png"
+    ],
+    "a3dd4b04968f1bfdb1ae209c515595d0180eb3d7578fbaa2e1d50a2c6a80ce1f": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Street_TIntersection.fbx"
+    ],
     "a3ea019a6ac39dfdffd90f115e480122deffea802a120a5a842c165085f5be89": [
       "Quaternius_Nature_Village_GLB/village/Claymore.glb"
+    ],
+    "a3ea0903bbad3d0922c72107645b5b89d519d0398974428d3d01cab86b912914": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Asphalt_Curve_4Lane_Short.gltf"
+    ],
+    "a4329876c74953b6ee059439acb782c0d37dc0b548f1b8bb90b8dc57d91804a8": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_CornerColumn_Top.fbx"
+    ],
+    "a4748f7d046887f229d8691814fa1bb675ef2a62b9bba6cfc164c2cf46a3dc8b": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_ArrowTurnLeft.fbx"
+    ],
+    "a4a6514e043eee868b48fa592ec50cdeca18008e63ddf961aad95bf4b21032b6": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Floor_4x4.gltf"
+    ],
+    "a4b6852bbfa188d826ded39a8d09ae653cb9fba31e02507cbaadf538b1fd6d5d": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Metal_R.gltf"
     ],
     "a545bdde72151134f3f6d94bf55c5cfd73b0c865d52908bfefb454bb2a178925": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/wand.fbx"
@@ -985,14 +2269,35 @@
     "a57c38b606178da9eecba24d4bf3041d79993d20ab14206e8012026a1bd7eb88": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/shield_spikes.fbx"
     ],
+    "a57f4cdde2338ac09f8a33a9a607855482bc07f16dfc373d5748ebc96958d583": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Metal_Column_Bottom.fbx"
+    ],
+    "a5ba2a9331e2ac60f1083d05d9707373f49052362509720943d2dd978b0845bb": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Prop_Drain.bin"
+    ],
     "a5c29ba321cb9fcf0bd6826724dacd0a55ae9376019675f63fa8c11f0a6bd19c": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/quiver.fbx"
+    ],
+    "a5ebf4c237e70d845931c4c6ad2cfe1f7b89eedef3364ba5a7ca2184d05db4a1": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Window_Half.bin"
+    ],
+    "a5fb691fe7ab0d93d5d47eef51af576f2d65bd78103c92c9e714215b26d679a2": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Building_Small_1.bin"
     ],
     "a60ceefb5f7784094174856a0a1deb355f140d3255c60cae5d7ad08200c34949": [
       "Quaternius_Nature_Village_GLB/village/Bonfire_Lit.glb"
     ],
+    "a6491c622197586749240c08789623f60fb27553ccb1a757171e28eeb3bd0174": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Trim_90Angle_R.gltf"
+    ],
     "a6522fe53d15de21130a957d1bf2b8a9a58d4e4e9a12af646645b667a9bb2d17": [
       "Ultimate_Modular_Women_Pack-glb/Animated Woman-nIItLV9nxS.glb"
+    ],
+    "a6651fb8b9723e1a85a6c55998eeafb713cfbdde699586bf5e4c3b752d5d1fc5": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_InteriorWall_1.bin"
+    ],
+    "a685c523d30c796c4f0179ada638d16453ca7de2c3460a695be527b7f553853f": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_HalfColumn_Bottom.fbx"
     ],
     "a6be650e97a2ef53306aee1f2747148dff61086adee977dd51233ba6c6ad1306": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/spellbook_open.fbx"
@@ -1003,26 +2308,92 @@
     "a74aa37050f26fe336e7dbe5d1e9f01942879dd541c67be2f836633529bc68b7": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Eye_Normal.png"
     ],
+    "a803382671d55fd5e01c262395fa0739d06ace51139405110a152d1f465d1831": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Sidewalk_Straight_3m.fbx"
+    ],
+    "a88fb9059fc75277a4bb7d0ecc9a10384c144ee47cddac5a4aead1c27063b093": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Cornice_Trim_Center.fbx"
+    ],
+    "a8d14945f2c9f1aaacb85b776d9f833aef021a9a1139a2c80b18067707c810c8": [
+      "Downtown_City_MegaKit_Standard/Textures/Unreal-Normals/T_Sign_Normal.png"
+    ],
     "a8fd86d091e20fde9411248eea913738618dd608ec604c57b9e7a605d9571dd3": [
       "kenney_animated-characters-protagonists/Animations/FBX format/crouch.fbx"
     ],
     "a91059d18fad4bd3af7546a4226976d8a2139eb82c3fe0790a1c5287c6ac6ed8": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Eyebrows_Regular.gltf"
     ],
+    "a95161e3ecf186e89bf12e65dbb8c582cc45954494ec12badde51c868c59ea69": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_CornerColumn_Center_Half.fbx"
+    ],
     "a962c42961a6b929f338646d112fc3a3f21cc90bf5b0288fdd0cd3209f4999a1": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/smokebomb.gltf"
+    ],
+    "a9647cff1b30bfbf04a1353adbd768f71a161e3eee7b929969cbe538a8181892": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Roof_Slate_Center.fbx"
     ],
     "a98c4e2a80d92946813eb950b4a75fb3736bb4c2959655f2bbdd3fe6d72e4168": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Unreal Normal Maps/T_Elf_Male_Normal.png"
     ],
+    "a9d21b06fbef9f1a588759d5401bc32bc9ffd4e8dcd9fdff34c87a2f87b442a1": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_NoCurb_3m.bin"
+    ],
     "aa2b2d543fd61b6b781ffc23c173eda4baeb026dabb53af5ff3e781ba77ecf68": [
       "kenney_animated-characters-protagonists/Skins/criminal-masculine.png"
+    ],
+    "aa64ea656cd4d885ec1cce0f7229140d2aaeee7929c9ef5fda09369086186368": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_FirstFloor_Window_Columns.bin"
+    ],
+    "aa659813ed2e2a043f8f13c83b24b129c4d293573d22a2910f636b89a0346385": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Cornice_Brick_R.fbx"
+    ],
+    "aa7eded237f0360958ab4897614f690a3dd4a9dfa92e6266d2038903f390218b": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Roof_2x2_90Angle_R.fbx"
+    ],
+    "aab90d5fd65ef3ea829446ecf19cd5674052658d50cc26bfab601a8d8a315e59": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_Window_Square_Single.fbx"
+    ],
+    "aabd6b023e59cacf564ac830d467f56105f4f69354acc26f83dbfa5360440a6e": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_Inset_Window.fbx"
+    ],
+    "ab18b7b07c1d07eeea586a55a19c4ba503ba28111ee28946fefdf722d207c932": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Roof_SlateCornice_Corner.fbx"
+    ],
+    "ab8916db75268964b5b5bcdf14379eabb2dbee7fed0a9ccb1315b51f5c24954d": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_Corner_Flat_3m_Stripe.bin"
+    ],
+    "ab8c5789e11b582b600f65652c8c66546d1faba18af8f464dbf2f18dc13c0e5d": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_ArrowTurnLeft.bin"
+    ],
+    "aba9719c9e46a166177eca4183f8bd5f0273fcd62f37a0b28e5e614b89aa8709": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_Inset_Window_Curved.fbx"
+    ],
+    "abb196849bf789dc5d2dc1eb204eb8bec037fbf67f708e23fcc938eba035b68d": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Street_Curve_4Lane_Short_Curb.fbx"
     ],
     "abdb63f3ee81da3fe8919c1997a2d343c5a73f078f93ec7d6c1edaa84ade60a7": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_spikes.obj"
     ],
     "abdecfe3fa864286eb91a9befd5c455770a5443dc01fa22052c634702d0e698a": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/wand.bin"
+    ],
+    "ac0b11ff6c5fbb11f23e8d0165858f4c1475103898ffd267f25bdb4fd829931d": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_CornerColumn_Bottom.fbx"
+    ],
+    "ac7c9b2043a7f9f7c8f0230965db056b8a58d04d568ca329ca0ebd29a46d8f1c": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_4Lane.gltf"
+    ],
+    "ac841da2f7dc6b2cf76c3cf709130e2194e12f0bfa5d728451185cc3edd031f6": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Corner_Plain.fbx"
+    ],
+    "aca265db771345220b5c0b0280c9312427bd914db3c175c358e9d338d722f4e2": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_TopTrim_90Angle_R.gltf"
+    ],
+    "aca4e28fe4691516a8319b167662fdf42c3e09adb74b4ad9e2f56946b7719629": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Metal_Plain_3.fbx"
+    ],
+    "acbc5abd46bbdbd8ee88db13640a78241a5f95b85a22823175b5cbf3bfbeeae8": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_ArrowForwardLeft.gltf"
     ],
     "accce97dcde54ddb83b6512f616b7a5f5892aad28a7405b518116ec864725a81": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/crossbow_2handed.gltf"
@@ -1036,6 +2407,9 @@
     "ad51676d10157c4a695f25612b3ec6dc2749a3234759698235f0526f80681bc3": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_BaseColor_3.png"
     ],
+    "adae656323f15cd2c3f1a6453685cb1ca104b700dc114076137cb3a4c253d3d0": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_MetalConcrete_BaseColor.png"
+    ],
     "add0a2984ccf854ed8ce5e383b3e5678ab6c06a400e5b0f3e1e99053a6d5a36f": [
       "PolyHaven_Terrain_PBR_Textures/cliff_rock_diff.jpg"
     ],
@@ -1045,8 +2419,14 @@
     "ae488acdc40d4ddf5076d4b5f75c157dc408e7a45b53059a843e6fdf5d176f32": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Elf_Female_BaseColor_1.png"
     ],
+    "ae5a66d919bac7debd44faacb00d320243105d103a3d8e51912f60303218e3db": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Roof_2x2_90Angle_Center.fbx"
+    ],
     "ae6fae77b743a069c94de27005033bed5004e2b3bf4e637553dfac2f15ae5df8": [
       "PolyHaven_Terrain_PBR_Textures/sky_equirect.jpg"
+    ],
+    "ae71d723ba95e6517d9fc5dde66921c8259aacb9c9c7b1128f667a24b3894526": [
+      "Downtown_City_MegaKit_Standard/Textures/Unreal-Normals/T_RoofSlate_Normal.png"
     ],
     "ae883fc2054cb7125c1545a0352779eac60cb51932b52692d63fa1272cc576a1": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/sword_2handed.fbx"
@@ -1060,11 +2440,35 @@
     "aed51b99a3c7244fe6fa4fe0a4446666278289838dab1124dc2c02e64729d345": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/dagger.obj"
     ],
+    "af26a4877af7681b504907fcd5920139c2e1baa61f5b5025900459342585bee9": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Inset_Window.gltf"
+    ],
+    "af4ec353a8a5399f6b1235069152def55a2b6d5744f0f17374ae3f5b9dbeea46": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_Stop.fbx"
+    ],
+    "af76a79ae93a5e49ebaed430c55b466254ca6444a3c1233ba523d17dc357b201": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Roof_Slate_Window_1.fbx"
+    ],
     "af954ddf85466f5c1c7b9dcd5e9efe94d5c00d50a2f0fb9119e6cb365a824811": [
       "Aetheria_LowPoly_World_Props_GLB/chest_loot.glb"
     ],
+    "afac5819301671301c41e90402d26e4ade5e459ad58fdf77f142147410862f1f": [
+      "Downtown_City_MegaKit_Standard/License_Standard.txt"
+    ],
+    "afc624c461fb12ff6c6e37c9e671d996e189d6b74117fd6ad86f2bb40914b894": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Building_Small_1.fbx"
+    ],
     "afd0780c94485f2fc4d9c6e3847cc8d478f4819d6a0c8fe0bb09637b593ef528": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Exports/GLB (Godot-Unreal)/Elf_Female.glb"
+    ],
+    "afd3e0a931cdfffa40d21c3304655f6433314d27aa752d86a0b8c08d68e6ea6a": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Door_2.gltf"
+    ],
+    "afd7cf79e97b2e4b3414d2863608ba09f1d4248339bcccd775e9f29d4df66a88": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Inset_Window_Curved_Small.fbx"
+    ],
+    "b0aaf39451a0b6601715254817cd7bbb0cbcfe97ee024c84a4f9b8c8fc5789a1": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Roof_2x2_90Angle_Center.fbx"
     ],
     "b10b1e7a8dfc8253b93a37d757feb708a7c046f9f7b940e7cf83338011af5165": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/mug_empty.obj"
@@ -1072,17 +2476,62 @@
     "b15123d4d1f24097d89d358a1c495f13ef78a59fc747515ed4039125be691180": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_FantasyHair_BaseColor_1.png"
     ],
+    "b160eeecdefe135d61edd91391bff8c3f60a40499b555d87b2ae4e1008527649": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_Straight_3m.bin"
+    ],
     "b1f3286b601ad2909995d739eebff5b79c6b011c6cfe4b1101709fc968c2ce1c": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/shield_round_barbarian.fbx"
+    ],
+    "b1f3e90cf190f67a7629a84c4c78de53f0f57032ba64676abdea849260c6a73f": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Trim_Corner.fbx"
+    ],
+    "b23e49104a68fdd618a3246e8596febb4dc475dfe661cd84e1d815cdc09ae1fd": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/DoorFrame_Metal_Single.fbx"
+    ],
+    "b26844243cf82d51f1106308b0bdbcf4c53ac7e1f093c7187e479c690712b193": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_4WayIntersection.bin"
     ],
     "b27f71cc5c494b556f36ab22de8a41072b07215945fecf0fe2970d9fc37ce7c5": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Orc_Male_Normal.png"
     ],
+    "b2b72ef925b72f38e60a8f75a2de5b42baee479e8ce60f06a7c74d8dbf3fb25c": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Prop_Bollard.fbx"
+    ],
     "b2e4b0fc7ab3c619e7f37d36545633ad32d2e8b8f89e1431589421294ad5568e": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Unreal-Engine-README.txt"
     ],
+    "b2f0e2df08b9f152ed42772ea361b9383fb1b195944963f60bffe067a5b6b613": [
+      "Downtown_City_MegaKit_Standard/Textures/T_Curtains.png"
+    ],
+    "b311adc4cdeb84543c103c9e25c94c89da2ea73950beb182972fb7e7b068312a": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_Curve_2Lane_Stripe.fbx"
+    ],
+    "b332bf9afd47ec6ae1c19151f8eafccee3b45037f4dfff2f115001d9d4cac34e": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_4WayIntersection.gltf"
+    ],
+    "b38e18d68168bab1f9b7da76ea1884613ce959aa09ae220d2b23eccdaf570979": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_ArrowForwardRight.bin"
+    ],
+    "b3ce4e567ae5e8dd517436953f81710aef9f4f688d924ff85f7b7781950e8c65": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_BrokenLine_Straight.fbx"
+    ],
+    "b44e2ef775e8d7a8b8c93a9e98f8f2ff1eaad5f889ca6b207211832d5469d0cb": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Trim_FirstFloor_Wall.fbx"
+    ],
+    "b480fb44f735e44bfc2988743a87a176c4819f880cf557885f916066f0fbfed7": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Building_Small_1.fbx"
+    ],
+    "b51682ed8ecbca1ec7dd5ad2242e50307f8d8b0d9ff69b5f00ff3c310011a72a": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Cornice_Brick_Center.fbx"
+    ],
+    "b5775a5efc9397caf2a97f6c73d64810ce671fa84f74fe3eb31ea072aa9e37e3": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Metal_FirstFloor_Wall.fbx"
+    ],
     "b59019f054055c5c1356a8c75a93a064f334180183112ab374526000ea6c9f2a": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_badge_color.gltf"
+    ],
+    "b5ba48c6ea83bcc6f5e4cb2433556071526be395838b45189cd5745caf5d366d": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Curve_2Lane_Curb.gltf"
     ],
     "b618577d3566575e6fe6f877203e3f9efce8ccfde8c82aca7e92061cfeafd008": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Orc_Female_Roughness.png"
@@ -1093,8 +2542,26 @@
     "b6558249bfb225313c35dd1b6c91d832b2031d064039bb6b3600a624a882a174": [
       "Quaternius_Animated_Animals_GLB/Deer.glb"
     ],
+    "b658da1280f20ef01f1ab9f2a2ea8d887c1cd8a52762bdc40baebfa6f1518b75": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_BrokenLine_Straight.fbx"
+    ],
+    "b6dec6c4817e76cce835d714d834aa3f6229d4a2afc8b2c9b1d042110f6524f7": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_FirstFloor_Wall.gltf"
+    ],
+    "b778a9493dc333451fb3cbbb976d90dc889c075140f02fa290b8e21d7d9045e5": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_Curve_4LaneShort.fbx"
+    ],
+    "b81de6bf5cac90f6b62cd739218f4ee0a82cc930226af2060e9616ec7a5ac75f": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Prop_Drain.gltf"
+    ],
+    "b8483b899291629b843e7921f338e64d0610482e4dcbd916d6d14353f99c93e5": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_ArrowStraight.bin"
+    ],
     "b88429077a7a1af5d3f55f43cfd8ce0f7441b4f6f7bb15a8070d7ed15d275f74": [
       "kenney_animated-characters-protagonists/Animations/FBX format/jump.fbx"
+    ],
+    "b8ecb3ec2514027af88d61b93e844ce004d21e759b730b27d73d880d9a270943": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_TIntersection.gltf"
     ],
     "b95b529111d74351bc1a0bcb73f4d5ff812d54de31144c52a7d836deb49429ab": [
       "kenney_animated-characters-protagonists/Skins/Source/criminal-masculine.svg"
@@ -1102,14 +2569,29 @@
     "b96361e8395701d05fdf86abff7a77afc5e321d61020c392ec0e698bcf12ab91": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Elf_Male_Normal.png"
     ],
+    "ba7d55788d8a7a7fd351855ea7bd6c5b9915b1df9c8748f1cba3abd07201718f": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Sidewalk_Planter.fbx"
+    ],
     "baa6dd9a5940ff1d13d51cc6939c1f0213836216368e0af3f297989cd8e7bbb9": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Variations/T_Elf_Female_BaseColor_3.png"
+    ],
+    "bacd2cdc3bc34eee4eaf6106ab559683ef7d427b42b0e6bf9b777d7c1b67b8b2": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Floor_2x2.fbx"
     ],
     "bae2cb31cb110e481c038e22cb02f78d298385d7d11d805798e61a1085e011bf": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Variations/T_Orc_Female_BaseColor_3.png"
     ],
+    "bae951d058abd6e059cc51d0eaf91bf1ad000eee6da79fcd82ea573bd111291f": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_InteriorWall_4.gltf"
+    ],
+    "bb0fb55bdcce37496fe021c2cf3c00e29e65910b6950f1e8506e2934ad9205bc": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Brick_90Angle_L.gltf"
+    ],
     "bb27bb56c5001df10f4c64236f07af9acbcd0ac2f05ce962aec79b3727c1d558": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Eye_Green.png"
+    ],
+    "bb34ce16d7f208cd5c2116ae6ca2a162504493f5cbbc310aa5df93875b911a76": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Brick_90Angle_R.bin"
     ],
     "bb61908a02052bc344c075a148c7cec89fa906ef3d446abf92c2cad0de73b906": [
       "Quaternius_Nature_Village_GLB/nature/BushBerries_1.glb"
@@ -1125,26 +2607,83 @@
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_1_BaseColor.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Textures/T_Hair_1_BaseColor.png"
     ],
+    "bc86dfb9e5bb4d6fa4e7c38fd541a5b82ce8d9eb99557ce6228b480c68552bba": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Plain_3.gltf"
+    ],
+    "bcb7b1d7bb9801aae25720f495af76306d11cce7654f52763e3cb6b273845302": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Dirt_BaseColor.png"
+    ],
     "bcbdcfc1caa8981b66efa16b93d0a7e2e277ccfa792c5c705878b7a7022bd3fd": [
       "kenney_animated-characters-protagonists/Animations/GLB format/death.glb"
+    ],
+    "bcfb02d59e66c5b67631c03d57a6c2d01fc7fded6c96a39b385787525fb03d05": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Sidewalk_Straight_3m.fbx"
+    ],
+    "bd1e5d281572a3ca269ee52242243911be7dddcc726877f50dc5c6ff6525ecf8": [
+      "Downtown_City_MegaKit_Standard/Textures/Unreal-Normals/T_RedBrick_Normal.png"
     ],
     "bd79ca6abc16f03881c5f53f4149d0a29dfe283bda8d5e2ee5b086ad175d352a": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/arrow_crossbow.fbx"
     ],
+    "bdf612f6c96eedfdcb98edcebe6387938e44d0f608a22d6e97e215917850086a": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_ArrowForwardRight.gltf"
+    ],
     "bdff6b1f573110f1704d4e33201600bba6140c7d750f928ebf6037feb1c16b24": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/arrow_bow_bundle.gltf"
+    ],
+    "be17636c061a7c6c4f4bf23c3887a3f894da0e88394e233926e816c735a49244": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Concrete_ORM.png"
     ],
     "be684571ed655a1b892c2c07e6e2aeca053b606c442d34004adaf1d944090d01": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard_RM.glb"
     ],
+    "bec1da9a798551b0318d20f65190c718e60eba5789d2759cc131ae277329fcb9": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_InteriorWall_4.fbx"
+    ],
+    "bef9b255fbd7ceedfa95a264283589ef0a641c08e4a7739c70961051658d44a4": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Corner_Plain.gltf"
+    ],
     "bf2f46ef5808665ef31082f787bc68c51ff063e81b76ca1a51ac86a9ae723be7": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Beard.bin"
+    ],
+    "bfd203a326d45adf646b4d9b63d47a73afc92175d6bb901b86ea49caae6d5788": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_Column_Top.bin"
     ],
     "bfea34878b92eb05d9b2c584c3a9e97abe2b402141b9c7b4b3f1ecb55a29df02": [
       "Quaternius_Animated_Animals_GLB/Fish1.glb"
     ],
+    "c05340bc02773198d1d935cab8e0a7fb6b74248af02cfa89ad0861bbc55e9105": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_CornerColumn_Cap.fbx"
+    ],
+    "c0dc36072fc3af9c3e507a5e71ac5723bc2de7b3e33f2ccffc50f267fdac4133": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Cornice_Trim_Center.fbx"
+    ],
+    "c1aa6b307d47386b63e775ba88d82992dd0aaf34f1e4c2b7824002e3cc0a795a": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Ornaments_Normal.png"
+    ],
+    "c2161af30c65a3001c309497fd0e1ccb83bcdf6f8e2695a771126ab639c92796": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Street_2Lane.fbx"
+    ],
+    "c2324731bc3ef3b9981436539379c746b3c7ce84609c8a8c88eb866acbdbd36b": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Street_Curve_4LaneShort.fbx"
+    ],
     "c2c64e659943c634f538329ea0904f7902ab4194d0aaae77ac486d236171d00c": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Unreal_Setup.png"
+    ],
+    "c2f95d4767662888738b5b0b9b947b65470b7c291455bda76b250ce6745ddcf5": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Stairs_Entrance_Concrete.fbx"
+    ],
+    "c30cbb493a15191ea6432f246b601d741694015b9e6826ee80759bc66587a39e": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/DoorFrame_Metal_Single.gltf"
+    ],
+    "c32ac81ec8485b1b0b03186ac8e43573266dfcfd8c39dde1b97e8522ef61546b": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_NoCurb_3m.gltf"
+    ],
+    "c3334902f8315783477eec63e2d462f8cefedf9c55b41ef452d8374b5603f08e": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Trim_BaseColor.png"
+    ],
+    "c384e2c30e7880a708067ea1cefc8412f1736e1443dbe7355801eac388502944": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/DoorFrame_Wooden.fbx"
     ],
     "c3984ea2c5ef17c9dfdb922bf4fa75f80224bb6a30742bf2ec8c4ec364826351": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Samples/rogue.png"
@@ -1152,11 +2691,17 @@
     "c409839e791bce9801614434e4b27dec80bc880d478de8fe9fee6b0c1fdb8efc": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/arrow_crossbow.gltf"
     ],
+    "c414d1ee2a530750454572cf492cf88d89dde44d6c4baa73ff20ae9b4b9ce540": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_HalfColumn_Bottom.bin"
+    ],
     "c452d75ea45e1020057edcd5b5e30fda36a9d7f350a8bdc5c1e3935ece88c5d5": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_square.fbx"
     ],
     "c498542aabe04830cf371d5c41b7c4ae8219ab8a9966a8ad6730e26db241a9d8": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Samples/mage.png"
+    ],
+    "c4d35f684d20c47f199bea2fbe098d60a000fa7d1489df0f00a4c3c1ace4fcb7": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_MetalConcrete_ORM.png"
     ],
     "c55e025638cfbdac33e117a83abac8d01b8d7056a0f7514c72daf937512de932": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/bow_withString.gltf"
@@ -1164,8 +2709,17 @@
     "c56921f3f092a186dc2e8069c187bd66310f7470fc6aefb91e660f084f46b62d": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_Emissive.png"
     ],
+    "c5b2e77e5cdc2bd09183534112fee4d730e18d087b7c6dc23ef80713d4074f1c": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Street_2Lane_noSidewalk.fbx"
+    ],
+    "c62996fd9a3882c3a6b6d3744fc159bbedecc6870b665a15a2869cbd43ff516f": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Cornice_Metal_L.fbx"
+    ],
     "c63c3203208c86e026be8c65915e986450d305f9d31c5941e772cfc2639d45e5": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/License_Standard.txt"
+    ],
+    "c65b673f871e6b4b2fa61fd110286a096d05d9a311e71ca71804cea46811885d": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Ornaments_ORM.png"
     ],
     "c6cba0fbcfc293ef797936c2f45f49f1aef1274481338dd5abc186fedafe726d": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Preview.jpg"
@@ -1179,8 +2733,23 @@
     "c7b399c69074200879887cbddda8f96dfd942538aea7c5f523f7b46bd70f9d1d": [
       "Aetheria_LowPoly_World_Props_GLB/ore_crystal.glb"
     ],
+    "c823712c5d3647384f97242611696e614f74f05f045c945f4a6f732bec4cf4ce": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Street_Curve_2Lane.fbx"
+    ],
+    "c83c4a12e1a35343fa6a44d1d809c6437cfa60fb91b9d8e9e688117dc9f35b2f": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Column_TrimBricks.bin"
+    ],
+    "c8519276b3628a217ec7ae0198e598868279046e329f9f6d16b3eec3e0aa2fc9": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Prop_ManholeCover.gltf"
+    ],
+    "c87b4ad7582059f73677a088fb38453bd2dc407b58c913701913676df65b7b3f": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_TopTrim_Corner.bin"
+    ],
     "c8a24e0294376ee5a195c56752a13310e1c0b5f8588a4db50e094120e3e4cc74": [
       "kenney_animated-characters-protagonists/Animations/FBX format/idle.fbx"
+    ],
+    "c8a8b6fff86908c332600edb91596a3e1135975ef61fb07e861f6be3aff0560a": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Door_1.bin"
     ],
     "c8acdc21adf19257e66b78e86d37855474a0a9fda796c39b39d6d08a5ca34bd5": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/sword_1handed.bin"
@@ -1190,6 +2759,9 @@
     ],
     "c91ef54606aad25a9d1191deaba90cb411c0067d8cef262b2f4819f242e5b365": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Beard.gltf"
+    ],
+    "c9712444e0e0d760680b795265127021ce78480e24c457c6a9c2fc1ab9f6dd5d": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_DoubleYellow_Straight.bin"
     ],
     "c98938e3295cd3d8afcbb6f05856618f39e72d11e75038bca2105ee3b4602930": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Elf_Female_Normal.png"
@@ -1203,11 +2775,20 @@
     "caaef31203799b6f31431add1c2bbcd4e8365e3d7ec9270d2c2e51eb42bbb5fe": [
       "Freesound_World_Audio_OGG/sfx_hit.ogg"
     ],
+    "cac648f85f3827e5986d66663f111287ba717b6884263142ee898305c9728d27": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Sidewalk_Corner_Flat_3m_Stripe.fbx"
+    ],
     "cac991031020e199290c1352739886947f618821cf9f0fdeb6dc6a9f46ee7d80": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/fbx/Rogue.fbx"
     ],
     "cae5d9b2f08d53f7b4ab2617d9f42f021c546eb10920455fdcd82a110867fae4": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/gltf/Rogue.glb"
+    ],
+    "cb0f9c9526496ec6102cf56bc734db68055c5a2f61b51ba9edc95e0f57e08c0d": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Cornice_Trim_R.fbx"
+    ],
+    "cb25cefaa8c3b2fd6f1f10cb1d528184b1f16fa8d6d56d44e03cb46c6afaa73e": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Inset.gltf"
     ],
     "cb45536c0e8c2b715732d9a75a33849239ca5e788c7dee4e17998daa0986fdfc": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_Buns.fbx"
@@ -1218,14 +2799,47 @@
     "cbdd6f509ec8f1021361b53da6fa1a077b95762ebc8bc2d8acae59bb0cb263c1": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buns.gltf"
     ],
+    "cc618b977b9840e14e3600ccb0768402a18c6a126366aca420faec138167da40": [
+      "Downtown_City_MegaKit_Standard/Textures/T_CornerDamage_Normal.png"
+    ],
+    "cc87f18dfdd109c56eda49a49c3d8a20aabcdf415621747be11e4ca5ffbb0a9f": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Trim_90Angle_TopCover.fbx"
+    ],
     "ccd02718886b5a57f10f0a8911a38cfe10c36880e1d6dfa3445923fba32d2a72": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/README.txt"
+    ],
+    "cd30951c3d67ba2e811367ed09d0714d4fecc62625ca8fb72642e86355447523": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Window_Trim_Single.gltf"
+    ],
+    "cd5cb711b2cc4f59a846604309cb0d312596b0e178b3aa2cd56e3a2f84d9471b": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_RoofSlate_Normal.png"
     ],
     "cd7e9ae52d6366c8e482a99f30afffdc7930cb88d8a111726a364cf72dbf85d9": [
       "Vuena_CC0_Monsters_Owl_GLB/monsters/monster_10_skeleton.glb"
     ],
+    "cda515067d781c1358770c9bf10487ddc7fce7bf3918193c8a36633547aa28a1": [
+      "Downtown_City_MegaKit_Standard/Textures/T_Blinds.png"
+    ],
+    "cdd1ff1774682db15ba114121b7dc8ce4834d44267363ecbc5b44d42c207e67e": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Column_TrimBricks.fbx"
+    ],
+    "cdf51bc6d02c595264af2532e2cd64607c65bf6e302728bb9f2032f63e672c8d": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Crosswalk_Wide.gltf"
+    ],
+    "ce4037a07295d723231df5fb39d8c4e97b2bcf41936d040d018c8b3febe0b93a": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Stop.gltf"
+    ],
+    "ce638f9f66e9a5a5b4755068b81f6d40e4beaa50719d9bd1c459467a51f78a7b": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Metal_Column_Bottom.fbx"
+    ],
+    "ce6c60ad9f01df692fe85dd1dc9e0feafd1d6052a274d77b8409814910a5d013": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_InteriorWall_4.fbx"
+    ],
     "ce6c666d00bcca2baa0c58d0442505f90f8feff952592effc4697a2341e9e56d": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_SimpleParted.gltf"
+    ],
+    "ce6eedf8abfa656477ccf16eeb0f45ece50d3f52d9d43916dcce747a80d17e71": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Plain_1.gltf"
     ],
     "ce78f3ba853db89d84081f010b9e22dcf28f4cbbfbd6893dfb5cb86c25b8b450": [
       "Quaternius_Animated_Animals_GLB/Horse_White.glb"
@@ -1233,8 +2847,14 @@
     "ced6afcce12cc72a27e30fc06880401aff2b3fe883a01739299a5b49e5f7509e": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Regular.gltf"
     ],
+    "cede57bb7574c75f459ab7903299bd88866e38367b3b3677fabe1ca0587b925b": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Floor_Inset.fbx"
+    ],
     "cf325a7131471e4e10fd2e31e74bfc4f383560aee040bd6fe5cfb39894cceceb": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Variations/T_FantasyHair_BaseColor_3.png"
+    ],
+    "cf4f9462fce98e96ecfda01758304105ad00fb31810a9135012b2d2a436d0ab4": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Floor_Inset.bin"
     ],
     "cf922460b43ccd31e983e34db05514c9d451dd2f9cdd01a843978e797719f859": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Normal.png",
@@ -1259,11 +2879,17 @@
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Brown.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Eye_Brown.png"
     ],
+    "d1027aee520bbfce862393ceb9d89fa2fa838d27e8ef95dbd4f5272d7fe19e8d": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Street_Curve_2Lane_Curb.fbx"
+    ],
     "d148deb20a31a76b2afbc09b9f91af2433918f8ccbde2ecffce5783ad396e5b0": [
       "Quaternius_Nature_Village_GLB/nature/WoodLog_Moss.glb"
     ],
     "d16c16e23da42cbfd60ceca412715e480ff6b997d47e186c99621a26c86371b7": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_badge.obj"
+    ],
+    "d20aa9f249a506eb145d76e264e59667cec4bef66c07e4baace6583a28cc3be4": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_lit_interior_1.png"
     ],
     "d2338ee402f63a8626995ff7e9b4c057ef45776621c8858e0d3402abcfa0a302": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Eyebrows_Regular.fbx"
@@ -1271,14 +2897,29 @@
     "d2547c3e508ee7c03325792ef87af2de659f6fb79f93df4528479276588b4c56": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_Long.fbx"
     ],
+    "d2695f6238f5c9c43369552df157ace9c222510aa3b9211aa01bf8ece6eb3377": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Curve_4LaneShort_Stripe.gltf"
+    ],
     "d26d0e9f4a202d473194c056045143095a605a53ba1d823ef24055be4b86851d": [
       "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx"
+    ],
+    "d27b9eeeb5803ae02f59e3be22160ef1a4dca9594d32ef221b04b2fc4915774b": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_TopTrim_90Angle_L.gltf"
+    ],
+    "d2830f63d0487f0d67db64ee0b1c94e718bf4bdbb89285d336b3d57ae3e12a1d": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Crosswalk.bin"
     ],
     "d2beabf2bd0313e32c68dcdbb80dca371a6e994fabf96efa97128bf9f14fa57b": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Roughness.png"
     ],
+    "d2d37e85f2a1ee2cf54176db81fb5f51c7c0bb2f60c762ba032405afa2b8be95": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Trim_90Angle_R.bin"
+    ],
     "d329eaea58b06e4c098aeaf0e6954572f472bf8f79b9242816341aa3e203abb6": [
       "Quaternius_Nature_Village_GLB/nature/Rock_Moss_4.glb"
+    ],
+    "d35be7cf9f3a27232554c20b318d76afb9f7f8fb281225de3f8b6f4ac1e4c50e": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Plain_4.gltf"
     ],
     "d366843ee7d9e9f37ec87a0e1c98c7f2e45573c08eeb80a51a6d9344e68cf288": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Dark_BaseColor.png",
@@ -1287,14 +2928,47 @@
     "d37824a1d6e8e8af57ef9ae4a87e9271c3986210fbc432fb44670749a577ccac": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/gltf/Barbarian.glb"
     ],
+    "d3e80aa99e89533fe2af979a45be9004684926176bbeb79860c45cc574cb9506": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_FirstFloor_Window_001.gltf"
+    ],
+    "d46d0cc414ea73b954e1ab39f9a56d2e31932c5318ba36aa065045ed356f9bae": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_Curve_4LaneShort.fbx"
+    ],
+    "d48f180d3f7ebe16a13db0f3aa196aed40a8a07c1ec36e9e70f1122314571ae1": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_FirstFloor_Wall.bin"
+    ],
     "d4adc31660d1db22eb60eba648e01db41577548f6fa1a3576cb4a6283dae0a58": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/License.txt"
     ],
     "d4c10e7867680b51cf401a952834eacab08174b45d5f00e5290f450795469fc8": [
       "Vuena_CC0_Monsters_Owl_GLB/monsters/monster_03_ghost.glb"
     ],
+    "d509fdceb7e51f90fea1260e8463528b385cda6ec39ef42523b9905b816c4bdb": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Trim_Column_Center.fbx"
+    ],
+    "d5117cd4e224ffab1d0a44a6d3b4a198c548ecadda2f2704b306d587ac00afde": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Street_Asphalt_6x6.fbx"
+    ],
+    "d51419c4e483b7aa2a35fcf5b9b76635d11f9af60e5bb3b4dcfd97ba7e777023": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Stairs_Rails_Metal_Straight_2.bin"
+    ],
+    "d563b5cb640a41eb8564742af4b65a7217be263d1a7346d72fa6766daf67667c": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Curve_2Lane_Curb.bin"
+    ],
+    "d5db5faffb29b42ce04b8136e0ab02e4344f8cbe8fe4a9e9a3400ea2fe4b27d4": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_ArrowTurnLeft.gltf"
+    ],
     "d5e6d6ee99ff8eeffbd21fb146a82f28815eb25752119566c2422a08cc62ffb3": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Exports/FBX (Unity)/Orc_Male.fbx"
+    ],
+    "d63f9bc78522c3ce9524af8784dcaf46038e1d078d9954e51d3f00662a53bcc6": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_DoubleYellow_Straight.gltf"
+    ],
+    "d69862b5da35a3bc3b45aa54e61ff471e46a7b50d9f2805a193d5d6059443cdf": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Corner_Plain.bin"
+    ],
+    "d6d686673647f6ab827c412d92f1284acb42081b989e0c35e2a32bb1937f604c": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Curve_4LaneShort_DoubleYellow.bin"
     ],
     "d7472607ba27dc3c9bc59007e525e69dc6e5e9ca4fd216ccec284750dcfa9809": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/mug_full.fbx"
@@ -1305,17 +2979,41 @@
     "d7a44110e1e0e3d53522a644a7b24cb510a845d4f369bc847decfce7329b4a61": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_square_color.bin"
     ],
+    "d7aed09650f98c6fd64e550708803131c499d8a07529d5a9f244f2f1e0f8369f": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Roof_SlateCornice_Window_1.fbx"
+    ],
     "d7f709641472fdfd4344faf1787bff9ea8e5ad49d323e3ce2ddf0427b2562f42": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_square.obj"
     ],
     "d802dcfaf6eb5c267157baec1e724371c092aebe160e216be9466d2074518384": [
       "Quaternius_Nature_Village_GLB/nature/Rock_2.glb"
     ],
+    "d86c00f8e64605089bde480bbbcc0887dc0af0a2fa4a42597ba275674046675e": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_Curve_4LaneShort_DoubleYellow.fbx"
+    ],
+    "d8b63f79dc675f4cf5bcccc83278e25b6155f800fb123ae1187d79b38d468c22": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Building_Medium_2_001.fbx"
+    ],
+    "d8de7e55c7ffef07091f5ae8916ef6523bfb0e189a99d3a254661a5048472662": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Street_Asphalt_9x9.fbx"
+    ],
+    "d901fdb0580eaca6fe08cffd355a7987ecd23fa8ea34a7d70cc753fc0736fcfb": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_ArrowStraight.fbx"
+    ],
     "d927e96b7646a4faaa474ffe891ff346bd4aecae6a5209cfd2dbd215617f16ac": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Variations/T_Orc_Male_BaseColor_2.png"
     ],
+    "d9331e9bc042befeb72ad244deddff7ead2de1a164ff801d79763a396c196342": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Door_2.bin"
+    ],
     "d96160192eca609b88890040e9e98e0d196a06e30189747f391ed639fff641c8": [
       "Quaternius_Nature_Village_GLB/nature/BirchTree_1.glb"
+    ],
+    "d992fe75a6e4038d5bf02fab07de11a0023bb7b6c58a7fc340ce72a4ba4ed3da": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Inset_Window_Curved.bin"
+    ],
+    "da27cbf8e53c2dab5bdeb59a260e1f2473209184a71c400dc9c350cb9eae150e": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Sidewalk_Planter.fbx"
     ],
     "da2e46910f958452dff29c8955609e1c7796aab7130a223734de38ab06856a0a": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/crossbow_2handed.fbx"
@@ -1332,14 +3030,44 @@
     "dac08f4ffc81561ef8ea6c43dc345d760aafe9134a59d629e96c95f49ae7a20d": [
       "Quaternius_Nature_Village_GLB/village/WoodenTorch_Fire.glb"
     ],
+    "dacf60a6ed17d206e4672d056e82d13fa344b976640d04be56ca09a8f56ba93e": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_InteriorWall_1.fbx"
+    ],
+    "dad133455c9b132f366bc5eacf5c52e75120ac4d38f6dd964e4ee6031a834917": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_Bikelane.fbx"
+    ],
+    "dae8b8c25500ff0510a4dbd9623fb9f4be153e076d948c7f57eef998127e3eb7": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_Corner_Round_3m.bin"
+    ],
     "db324dd13443d48b736fe4dba5e24090f4b476dd8d9ee53cf7c6718f00c47e1a": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/dagger.gltf"
+    ],
+    "db49354fd6878f6d99756cb8ee1ee1b91f75795e9359274221e3bdefdb8b7438": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Curve_4Lane_Short_Curb.gltf"
     ],
     "db8d6c4bcf7f6119703565220770241a4d98047f22dcd011e66557cb7df795c1": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/arrow_bow.gltf"
     ],
+    "dbf6f30c68d87892325df42bcef27779113c690af336a07eac34de2e42e4c719": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Roof_Slate_Corner.fbx"
+    ],
+    "dbffd2712b7627695cad14dc5e51c2aa2f5d6361b6281a92ac8c553a479919cb": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Sidewalk_Corner_Round_3m_Stripe.fbx"
+    ],
+    "dc1799571ffa226c97f5efdb13e12f35dba43f3d70bb30d83274f9b221669165": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Street_Asphalt_6x6.fbx"
+    ],
     "dc1fbb4cdb647a9d40d5ee1fd77dadb201744749bc8777c840af400a8ccd168e": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Orc_Male_BaseColor_1.png"
+    ],
+    "dc3b291e630eaa8cb13695766e9c2f62c8ec873393ff2bff87d8a780dcb25c3b": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Metal_Column_Top.fbx"
+    ],
+    "dc4e4ecec8daf753aa21f3ef7a78c6cbb05288f568e9dd303951d77b0bd72c68": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Prop_Planter_Single.fbx"
+    ],
+    "dcc53d999ad89bb94f25ee8fa9f53c7f1081c2f01b47cfddfdc328a533eb4860": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Street_2Lane_noSidewalk.fbx"
     ],
     "dd052a109d5a003fa7ebe4641c31e89a5189ad8d606ee8fc969d05e2d99dab38": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_round.gltf"
@@ -1350,14 +3078,26 @@
     "dd5ff936dcdbbc1608ea42261ed4585331a7486ac5aecd93195b04abd159e06b": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/mug_empty.fbx"
     ],
+    "dd99f1fdc0797a50633961179623738767d073c150eeb54d47fb7da0fd14a6f0": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Cornice_Brick_R.fbx"
+    ],
     "dd9ee535d8108251ba3987eda679da1707b4d691da397b0cc4b0e564a02743fd": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_badge_color.fbx"
     ],
     "ddcc2dc4e18f6a6b850978ec993de901d62047e3c67550f00d0b585301febaac": [
       "kenney_animated-characters-protagonists/Models/GLB format/character-medium.glb"
     ],
+    "ddead0e764f0201b5d9a987dd3a7c5e30e355e15dec802c3a22828113ee5ea25": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Metal_Column_Small_Center.fbx"
+    ],
     "de615f1d5bd01a6562a91d0f41960e50c4e35712388b38af4e549832b0677e0c": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_spikes.bin"
+    ],
+    "de8edeb728cac5469eea1e6e3fed6fc0f4afe875d7c416ec14dc03886650daa7": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Prop_ManholeCover.bin"
+    ],
+    "de90d6f6fee0c57fbbdcc6779d4823786e273d1fe56c04ba6348c69ee9823eaf": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_HalfColumn_Center.gltf"
     ],
     "de978d50afcc66ba30edb42e8d040bf932ae7308942b1b4e1400d252ccb8e1fb": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/bow.gltf"
@@ -1365,15 +3105,27 @@
     "dec30f8ca7c3cc9594ca0588612ec850a679906cbfbb3c26592c5f7b8fe2055b": [
       "kenney_animated-characters-protagonists/Skins/skater-masculine.png"
     ],
+    "ded4f3a0aab515b6ec6b0e779c98db2cc657ba693458dbba8dc62e74cde1b873": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Window_CurvedDouble.bin"
+    ],
     "df680cbc1967a61e85998bfafb8f7bc0a36dd604bb3266486c4b06b1a184bb45": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Male_Dark.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Dark.png"
+    ],
+    "dfb41d83741b5675e1e1251084c74ff9b3b735b99eca3bae5bcad075fe896998": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_Crosswalk_Wide.fbx"
+    ],
+    "dfba8a1da5ca7dcff1b707a051e82717e93013c2ad36c93b7a41b0f331414b70": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_RedBrick_ORM.png"
     ],
     "dfc6d03f7ca806a129a08d86f7480abc20c1cf8c5a4a31a4717b21170d6183ad": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_FantasyHair_Normal.png"
     ],
     "dfef92e4557006dff93beec9cfe53aa6ba8abae80979cc370118d49b9de1b736": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/sword_2handed.fbx"
+    ],
+    "e08839f48d8a52b1d9cb2241d2bb3248b3dd398734ab9e8b29b4fb4245711e67": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_ArrowTurnRight.bin"
     ],
     "e09dd599e6f06fb5402f9a187aba0dde3f6c040382e62ff1c77b46815963c643": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Elf_Male_Roughness.png"
@@ -1384,6 +3136,15 @@
     "e0f1a93739518b3547370d982f9b14bfb8cd5b10e87d6073c862b9bb1e28b0b4": [
       "PolyHaven_Terrain_PBR_Textures/grass_rock_nor.jpg"
     ],
+    "e1182fec82b13929557d44b940649e340b8403e6ac01d2fa47bea23736f722fd": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_90Angle_TopCover.gltf"
+    ],
+    "e143bc26d17ff677d2ef5b1a80176e7159757649d0e35eb8f16d87fe40b1c951": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_Plain_3.fbx"
+    ],
+    "e175afbcc25cfb54df3d06281ab9ea273c3d649888fd7dcce88963c14659a7d1": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Building_Large_2.fbx"
+    ],
     "e1b238d61b6e9d1d65cfef3444fe86da5d635ace9ef558b069a0412e84db81e0": [
       "Freesound_World_Audio_OGG/sfx_ui_click.ogg"
     ],
@@ -1393,8 +3154,17 @@
     "e1da73c3a8c7ed5fed1e5a14b5d2f7251e70e1e8453e973ab77f3cc4307d883e": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/crossbow_2handed.fbx"
     ],
+    "e20376304b550782f1818d282d2245f78ff0485019b08fb750280fbbd4fffae7": [
+      "Downtown_City_MegaKit_Standard/Textures/CM_Dark_Interior_1.HDR"
+    ],
     "e247770b53fcf0a93b7f83f3542633fcf072e7666bf2b06507685d183b66a4b7": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/arrow_crossbow_bundle.gltf"
+    ],
+    "e251a3eb1ae85c757e385acf519f771c48495625855b59d39f5490af6be7c8fa": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_BottomTrim.bin"
+    ],
+    "e25636464da7b96a346f89314e498099ce33d3b0e9b1f8d9cba3eee94b63fac3": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Building_Large_2.bin"
     ],
     "e26837e42f583941cbc2f357fb81d7eb261cde1346fbd33e2bda248e60720a2c": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/wand.fbx"
@@ -1404,6 +3174,9 @@
     ],
     "e2ab4c1a05eb2f709e9d6545f529ceab5d0cae1c560ddbdf8e51bf18c3702b33": [
       "kenney_animated-characters-protagonists/Skins/skater-feminine.png"
+    ],
+    "e2f541ed4594f426ef9c53d5f0a8b9b2934c2f3f943fc08b4912a8ee44adb1c0": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Street_Asphalt_Curve_2Lane.fbx"
     ],
     "e35adb03ed6f146fb549e6da9ddf0e9527c275ee2bd6b4b45fc209a94731f386": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/spellbook_closed.mtl"
@@ -1426,23 +3199,95 @@
     "e4ac48fa3cd4f78fa00fa766414aa94089af8fc36951710dad9b3b22da3395e5": [
       "Freesound_World_Audio_OGG/ambient_forest.ogg"
     ],
+    "e4d3c36450150494e09f417a043ccee95094731d82090f4b55105f0f086e9e56": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_SlateCornice_InnerCorner.gltf"
+    ],
+    "e4de917d2506bff4b17d44380a136336cf16e5ea828edfdb8981f4f27e30a86a": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Concrete_Normal.png"
+    ],
+    "e52a0390adb589df73afd5ae6ff82594f578ba891cfcb5ab662add51eb4ace31": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Metal_Column_Center.fbx"
+    ],
     "e559d8f874c8b91de88480238a46e7fa0224d115ff3538a8d7a213d7e308b433": [
       "kenney_animated-characters-protagonists/Preview.png"
+    ],
+    "e56c89d11bc481116e3f1e896b405519f57e37cc978224dadce839093b6f06dc": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Plain_4.fbx"
+    ],
+    "e5952b1fe4fce2d26b88e2e5363e8b6942608bc9fd43ec56e61df78f83db34ba": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Plain_1.gltf"
+    ],
+    "e5d1572c38d3110a9963d1cc28674d1566f42eb2f9fe36a97693e37e51dfcba5": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Column_RedBricks.bin"
     ],
     "e635461fc8dace85ec67a7f7941e949a7c3f108b51ae4d2da1557e6e01749df8": [
       "kenney_animated-characters-protagonists/Animations/FBX format/run.fbx"
     ],
+    "e6502296fb3e77aa8a0611b4d920cb8128f96676e46f39c7b1b367e280c95084": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/DoorFrame_Wooden.bin"
+    ],
+    "e6748124610892b08c0184db2a1d667d96cbb3f9e2adbd357ae67200595da187": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Column_Bottom.bin"
+    ],
+    "e701d824c588d4d4f3a3552f27332807f3d8c6b56633f7665a6ab53bff495467": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Sidewalk_Straight_3m_Stripe.fbx"
+    ],
+    "e789ab9382cdd2f937ace381507b4c6adf9467ee86c5168909950ea4a761f873": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Roof_4x4.fbx"
+    ],
+    "e795de38c8771076907e01a84863e52823fde5bc7fd0d8e53f1462c0695c94ef": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Inset_Window.bin"
+    ],
     "e7fcea214ecf8855afbf910b50de6f9c7d1decfb71ca28bad8a4481452dafeb4": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Male_FullBody.gltf"
+    ],
+    "e85382434c1dc4075624588313b3bf654f6732c4f6549a60f9887621a7ddcf14": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Cornice_Brick_90Angle_L.fbx"
+    ],
+    "e88f8f4a2a880f2e3d4aa715d7a468d5ceb052aa7d442057dbaea1e458614593": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Plain_3_noWear.bin"
+    ],
+    "e88fba4e62a0a56d0f5281c73cee218432ef2f1fd37fe947b64c5fa137883d0a": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_DoubleYellow_Straight.fbx"
+    ],
+    "e8bcc90434b7d6f15e3250ce42ddca8397b3f953dfee167439f53b492f8e5204": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Cornice_Trim_90Angle_R.fbx"
     ],
     "e8f3233c6db190506fbef3ad855683e6cb8bd7350de637d923e14a08aef088dc": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/gltf/Rogue_Hooded.glb"
     ],
+    "e92a19398d6dbaa4b94603764004e5c24d6aee39ec500bb920e264ca7e3ef81f": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Window_Trim_Single.fbx"
+    ],
+    "e96726f352e599ba2ea69aaeee99282a35cf4eef3ea6947a8ece910c74fac1fa": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Entrance_Concrete_2x2.fbx"
+    ],
+    "e971c8d8826a45ab921e6545c95a134e6c326925cdfe5fb9c3dd4f47d5ca4a3c": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_Column_TrimBricks.fbx"
+    ],
+    "e976a9a697ef479f4d9490d93e2747661360013af6c9495fc8e878c7f0fba2cf": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_90Angle_R.gltf"
+    ],
     "ea6a6d1a3deddcf24b984684543c53693425560e670957e8486b4d2ba7b345dc": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Eyebrows_Female.fbx"
     ],
+    "ea818dfa37288175f7e2b9dd8431bc2505144b516e7a72d0481865d6ade81aeb": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Trim_Center.bin"
+    ],
+    "ea85bfc02c4c807265a85f7ab50656f7eaa19f6567301d362d78c1d06da161ab": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_RedBrick_BaseColor.png"
+    ],
+    "ec20827cc1ffb7d075bc4556cfc5a27d3f72c8b3f4f964c28487422414074fa7": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Street_Asphalt_Curve_4Lane_Short.fbx"
+    ],
+    "ec27ff39874221a19edcb6f4b275a041c78d7c59a1a573e056ce623e94ce1884": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Trim_Plain_3.fbx"
+    ],
     "ec294eb3dbe1b2027090e336255fa34ade5f2182c8964530404f3af7ad45939e": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Female.gltf"
+    ],
+    "eca4e9021b192e17ebe27d0f2baf8c92cf657fd5402570721b798927583ce5c3": [
+      "Downtown_City_MegaKit_Standard/Textures/CM_Lit_Interior_2.HDR"
     ],
     "ecab8daaf9070a55cf93d5cef47b3204ef81a60ae0d99c3b0a9f354d66438397": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/License_Standard.txt"
@@ -1450,17 +3295,50 @@
     "ecd7c81959f3985d6254458a440daaaa18a8bfbb1dbe111c68a04a72374d54db": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_SimpleParted.bin"
     ],
+    "ecfc8c7c7b802afd0a6171409d05abc887162c2030e9d012bc89549f33e76c5f": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_Straight_3m.gltf"
+    ],
+    "ed0164cca8c3c4f103ebcae5c31f04b5d883148f2eeb59026b8520c18e5b7614": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Street_4Lane.fbx"
+    ],
     "ed6ca1d71cf97686eadf3631cab2e9f6bb54d80e42b0a0fbd7f0a12419837775": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/Unreal Normals/T_Imp_Normal_Unreal.png"
+    ],
+    "edd64e0e6f764dcf8b5738d5a26c407a3f760133036000fb80bca6b2dc3505bc": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Column_Small_Top.gltf"
+    ],
+    "ee0e4caa681d3a2064e2855ca012fbe10b236d9f094f3e3c63353a23425c73fe": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Cornice_Brick_Center.fbx"
     ],
     "eebdae322d2611854c4fa6befb29d9a32e0367c495b817212f8431f02ab46a1e": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_round_barbarian.gltf"
     ],
+    "eec62c028fa604c73e5ee31b4fa3f9e4ff286a68e43d37b34b6296fa5bf48500": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_Ornament_Horizontal.fbx"
+    ],
     "eeda8e963b704ecfa25025c18e3f41e2295a7da5db9f40f05c7c5832922b491e": [
       "Freesound_World_Audio_OGG/PROVENANCE.json"
     ],
+    "ef11ce92b54b734f769fe2c10d17ca1b83c6d52726470f9462755cb438f4202c": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_ArrowStraight.fbx"
+    ],
+    "ef540db1d55ace3f0f02d6bc267afb53e7d4215bff9ddf75eb523e0d0872bd32": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Window_Trim_Single.bin"
+    ],
+    "eff42380f0f1d9e740929cafe9872f88c363499bfa3c9a8f0745a5fc89ab9fca": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_Slate_Corner.gltf"
+    ],
+    "f01d04eeb99a1bc486703e27f8f05e3976a73c08493b828ed9e680e68c6a6b43": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_2Lane.bin"
+    ],
     "f0676d282e7f5a927701699b48a6f561185628aa1227fe7161b5e3854da1cbd0": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/crossbow_1handed.fbx"
+    ],
+    "f0c529811ed6d2fc5054e28d9499f0153280df47a223508157af8cddd2cb86c8": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Ornament_Horizontal.gltf"
+    ],
+    "f0f7fea4fedf844fe4afb4cbf1d01d5c8ccf9290c72be1f5092ea31f3645df88": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Only.gltf"
     ],
     "f103514119fbb071abde8a62cc1fc1a1f05fc3bdae8a78e1abb9916a79664f7e": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_BaseColor_1.png"
@@ -1468,38 +3346,113 @@
     "f11434d3e5e4df929dacd2c69d15734effb82babf8176a80bb040d2007f5f882": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/barbarian_texture.png"
     ],
+    "f15b477dc597969ea0691fc75002861e8045e7ce22abdc37b29b1ef26ed1e1a3": [
+      "Downtown_City_MegaKit_Standard/Preview_2.jpg"
+    ],
+    "f1a09d1804280cd7af279b7449db697b846da91520b6afad0d63284b6cfb68d3": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_4Lane_noSidewalk.bin"
+    ],
     "f1cd6862051117a0f55320c665bd2fe4796c26f735e3ea1840a77e90a1302e1a": [
       "kenney_animated-characters-protagonists/Animations/FBX format/punch.fbx"
     ],
     "f270d908581df06e40add9ae094caab02193a24f29d477fd4912c384e72d9763": [
       "Vuena_CC0_Monsters_Owl_GLB/animals/animal_owl.glb"
     ],
+    "f279bc0543d0344c2e28edbbd4e01df9095d1ed668d2bbc95f4f54b23ace91ad": [
+      "Downtown_City_MegaKit_Standard/Textures/Unreal-Normals/T_Trim_Normal.png"
+    ],
     "f2896dbea0bfba2b9ec34ea68a60cf322bb8a791232bc4ee6453a9ba90c20098": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/mug_full.obj"
+    ],
+    "f2c47895c2f33c1f70b54e05cb7eb3b6ab25034979efdda511155a45122cb7b4": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_Plain_3_noWear.fbx"
     ],
     "f2efdf2b9d44137630ff4df01cfd9068fe3c3f8c2896c009860404ea17989dbf": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Eyebrows_Female.bin"
     ],
+    "f303445eff9af5f3904e7ea4e8bdf1f61fab7290318ae42decbe1a983dea2f8d": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Metal_Plain_1.fbx"
+    ],
     "f3350f34273f076e0adbae0097c899f8f107131b4fcd38cae8c5bc1719f583fe": [
       "Quaternius_Nature_Village_GLB/nature/Rock_Moss_1.glb"
+    ],
+    "f399e311565967fda33f8dd010831b71fcc5f143a39ef4d9851d5aae40d25649": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_FirstFloor_Window_001.bin"
+    ],
+    "f3a3d0cb4e82cd332b8f9a76138dac3cb9573db1c4f1dc5b77b787c3e605d4c8": [
+      "Downtown_City_MegaKit_Standard/Preview_1.jpg"
+    ],
+    "f3eb3f7c39fbd6b04fefe763e1bc55253b7ec2f66090be6c558d99d66bcb3610": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_HalfColumn_Center.fbx"
+    ],
+    "f3ef1b10390061bdcc73902e89f41350401945fe32e3a0336bb65f58c889cc3b": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_4Lane.bin"
+    ],
+    "f42457e1d39744f1ccfe7e1459052e2acbb74f076baaad9f62059d53b661d3b4": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Door_1.gltf"
+    ],
+    "f42f5182cae3fc2b369555dd35e46cee200ce4b1b4b3a9793541f41b39504bad": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Cornice_Brick_90Angle_L.fbx"
     ],
     "f439a3d3abece99e73cf3f408237de1fc1bba018034fec62229a55373693ca16": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Variations/T_Orc_Female_BaseColor_2.png"
     ],
+    "f4b783191477c8a19fe1d8bb104da6123ec9a4e1c293dea5b0c43fc89cba82d8": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Roof_Slate_InnerCorner.fbx"
+    ],
     "f4c260118fead5cf6ef4b60e9ea0283880b8505800aa7d117252ec0807bffcec": [
       "kenney_animated-characters-protagonists/Animations/GLB format/shoot.glb"
+    ],
+    "f4d537874274a1a49b13c5dd9d8409f8441d5a375c77f8fa0a17fb09822117cc": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_RedWhite_DoubleWindow.gltf"
     ],
     "f58deba91c67f26671388d837f24d1e8edbaf9a5a3a0d8f100e329dd063c8b00": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_badge_color.obj"
     ],
+    "f5d8108ad037804c8a0a169723b9ba36c3cf36c500516f58cd0827fe0e1d6912": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Cornice_Metal_L.fbx"
+    ],
+    "f65896e3fd0621aa232f336818256bf2f5635a2f0aa13114dc5caa8906436ac4": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_90Angle_L.fbx"
+    ],
+    "f6721652f63854841c4ab327957aaeeace18c15e255d55a341399e36ab9adc73": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_InteriorWall_3.bin"
+    ],
+    "f69d933bae59e7baad74d5403ced00152c264e0c39293ef0b17e20f36d628d61": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_2Lane_noSidewalk.gltf"
+    ],
     "f766ccbcdc332209abf5a7be56af4ffc65dda8abdb29db5496cc619fed44ac87": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/fbx/Mage.fbx"
+    ],
+    "f77d008d196b00d317d596160d0aeeb08273d5d8ac30625d2e02f7f30bbaefaf": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_90Angle_R.fbx"
+    ],
+    "f787104e34d233492be866a8f8ee2b0309307e4113779633b80bd81546e8f388": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_TopTrim_90Angle_L.fbx"
+    ],
+    "f7afbff03d4f3a240f84b586eabaea6a1651180f32b99adbbb7b1a39e6d4964b": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Roof_SlateCornice_Corner.fbx"
     ],
     "f7b073ad629a0ca6da2fe2a1bfe0a5cbcf8f5fab7c364628189135737a7bf1f3": [
       "kenney_animated-characters-protagonists/License.txt"
     ],
+    "f7e8de0af8c9e1afb4c5cf93e37d860a809f4c1e0f3373f124baa1a15b093328": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_HalfTrim.gltf"
+    ],
+    "f81096f5308845bfa39752b194e220c3f32a681c79678842d72684e2290dfa00": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_Plain_1.fbx"
+    ],
+    "f81fae2b49804312d23cc5c56fdf36f6bec89f342df9d135c1565ed31a7e968d": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Prop_ACUnit.gltf"
+    ],
     "f857d0391c663a15cd4995ab75f198854e5a3801a5cd650e62a41f9ac1b7af63": [
       "Quaternius_Nature_Village_GLB/village/Chest_gold.glb"
+    ],
+    "f8d4a7f80615df50166a9c8555d9815387cd9d5f15c6eec80efff72592799e50": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_Column_Bottom.gltf"
+    ],
+    "f9dddbfd0dcdd7879ed543d350531c7579aec239fde952b43a6e56060a8a02de": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Ornament_Horizontal.fbx"
     ],
     "f9eeefcd3a1516bc70aede8135cdb05dbc9d5b041fdd4618e315f28d9869179b": [
       "kenney_animated-characters-protagonists/Models/GLB format/character-large.glb"
@@ -1512,11 +3465,32 @@
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_2_BaseColor.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Textures/T_Hair_2_BaseColor.png"
     ],
+    "fa474248cba72e10e5a7e7c690c320c9040bd367062ae17d3815d26b08365037": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_TopTrim_Corner.fbx"
+    ],
+    "fa4e663dd5db7e413e1ac25ca2a551ec88c9553487a71c793dd42b228897056c": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Cornice_Metal_R.fbx"
+    ],
+    "fa912f72d8ae847d6b93d06062d991c3b1f683ea7f98e18a423d57ba203d78f6": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Roof_2x2.fbx"
+    ],
     "fadfe8e5e6cd4b12e1444bf2643ace00833d8a49b91ca6b689045d200e944615": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_round_barbarian.fbx"
     ],
     "fae75d689095ad7f9c728adecf89ee3cc0094da3b34fd55f832cbfaf080ab627": [
       "kenney_animated-characters-protagonists/Animations/FBX format/shoot.fbx"
+    ],
+    "fb7e93f04dc266887bfdcc9d7e74a7b9faa6e1ad8c07c9e3efe9cda2ff79d458": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Bikelane.bin"
+    ],
+    "fb958970f01b27c795e6d9f44398a6b2abcb9b4cc131d9cb4bada6865b398273": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Stairs_Rails_Metal.bin"
+    ],
+    "fb9686ae868cad0a566767f4777c7dfc3ebb7917296eac8528c2d2ebb225159f": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_2x2.gltf"
+    ],
+    "fb9b770f25b45dc0a22e247716149c0621547a499ad0eb9e6d7eb89d04c7364b": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Metal_FullWindow.fbx"
     ],
     "fbb918342d3189848a357818465cf2f8abb74e8246d763a4341cffcc4fdcec5d": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/axe_1handed.fbx"
@@ -1528,11 +3502,23 @@
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Hair_1_Normal.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Textures/T_Hair_1_Normal.png"
     ],
+    "fd7d634c1bad3ac6a9820f2951e8a346c7f291db5ac5c230904fa608ffb0bdf7": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_Slate_InnerCorner.gltf"
+    ],
+    "fd9f6a4b5f440375f3ca3ac3b04cc61b84b08824632225c747fe02f25ab9f839": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_ArrowTurnLeft.fbx"
+    ],
     "fe0f354d7f95d83d38e15c60794dcc063fa4d60550706f3d7ba51491cdc07c56": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_SimpleParted.gltf"
     ],
+    "fe4c40e61284b264da4b366ae738d8e573afc2a536658bb4dedf2f1bdcc3d9b7": [
+      "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Trim_Center.gltf"
+    ],
     "fe60ec103e17295503ed9848876ea96fe297d7104e4266702f36816ec18a73e1": [
       "kenney_animated-characters-protagonists/Models/GLB format/character-feminine.glb"
+    ],
+    "ff3f269d16ec6ff98f3740a99e6ee2479d7ba449a55fe8ad5513c2ae11368a45": [
+      "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_Only.fbx"
     ]
   }
 }
