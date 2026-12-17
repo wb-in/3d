@@ -107,7 +107,7 @@
   ],
   "totalOriginalFiles": 204,
   "totalOriginalBytes": 70342162,
-  "totalChunkFiles": 97,
+  "totalChunkFiles": 203,
   "files": [
     {
       "originalPath": "3D Card Kit - Fantasy [Standard]/Cards_Atlas.png",
@@ -2349,9 +2349,10 @@
       "sha256": "35e077841d89032552fa98743dbdc47dd0671f8cccddce88ca5f0821af737f7e",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 70313881
+      "bundleOffset": 70313881,
+      "dupeOf": "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Cards_Atlas.png"
     }
   ]
 }

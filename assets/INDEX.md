@@ -4,6 +4,7 @@ Find: `python3 tools/assetkit.py search <words>` | Extract: `python3 tools/asset
 
 | Pack | What | Types | Files | Size | License | Tags |
 |---|---|---|---|---|---|---|
+| [3D_Card_Kit_-_Fantasy__Standard](3D_Card_Kit_-_Fantasy__Standard/README_AI.md) | 204 files (data, model_3d, other, sprite) | data,model_3d,other,sprite | 204 | 67.08 MB | ? | card, data, fantasy, kit, model_3d, other, sprite, standard |
 | [Aetheria_LowPoly_World_Props_GLB](Aetheria_LowPoly_World_Props_GLB/README_AI.md) | Low-poly PBR GLB world kit: terrain, lake, trees, rocks, cottage, campfire, chest, crate, shrine, ore, logs, q | model_3d | 15 | 0.57 MB | Project-owned (generated for Aetheria RPG) | lowpoly, stylized, environment, props, terrain, trees, rocks, campfire |
 | [Bestiary_-_Dungeon_Monsters_Kit_Standard](Bestiary_-_Dungeon_Monsters_Kit_Standard/README_AI.md) | 22 files (data, model_3d, sprite) | data,model_3d,sprite | 22 | 46.53 MB | CC-BY (auto-detected, verify) | bestiary, data, dungeon, kit, model_3d, monsters, sprite, standard |
 | [Characters_-_Fantasy_Races_Kit_Standard](Characters_-_Fantasy_Races_Kit_Standard/README_AI.md) | 47 files (data, model_3d, sprite) | data,model_3d,sprite | 47 | 96.45 MB | ? | characters, data, fantasy, kit, model_3d, races, sprite, standard |

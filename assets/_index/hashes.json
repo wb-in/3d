@@ -77,6 +77,9 @@
     "01ce29544f56c7f1d0828fe8268b45ff3d75a4612b067ac3707c9bfb11a02f7f": [
       "Quaternius_Nature_Village_GLB/nature/CommonTree_3.glb"
     ],
+    "01d64f420991559854e67cbdf4dcdb462f0ed5007649580c91cbab42cc295759": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/9_Hypnosis.png"
+    ],
     "01f3a91102605046b4bce90717e71ee836737409fdcef8f7f9bf7e92ea8767bc": [
       "Stylized_Nature_MegaKit_Standard/OBJ/CommonTree_3.mtl"
     ],
@@ -101,6 +104,9 @@
     "02bf57b4357d7c829006fc80596254fe95ab7a68e3dedf4f7c56aadf1e8fcd80": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Overhang_Side_UnevenBrick_Long_L.fbx"
     ],
+    "02c2894bf1c43389519c3fc0f0ebf1f966211e491a27451f5676c0473a7bbab6": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/1_Fireball.mtl"
+    ],
     "02c5cdbb6768de6ac674a343265c020c5bd6ef70fd7ba555d9b9dc7445179366": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/T_RoundTiles_Roughness.png"
     ],
@@ -112,6 +118,9 @@
     ],
     "0302ac3f17c28916b8a3376e302db7cdba06fec91a1a2010ba9140973ae9f017": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Prop_Vine6.fbx"
+    ],
+    "0317b4990f93ceae8fd59460f96bc48d4009f11634127dbefcd7e57637ed5b59": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/21_Element_Lightning.png"
     ],
     "031c380ad522cae16c4fdbc8d74b18017e3ad3214f05ff1e8696624fc6329a4e": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Window_Wide_Round1.gltf"
@@ -251,6 +260,9 @@
     "072aec94b161be78512df87a72844bcba7203f9143c937a7360c165de16d85f5": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Balcony_Cross_Corner.fbx"
     ],
+    "072ef93490788657182a33dac69b9def5d5c675fc02714c378693988b193597e": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/19_OceanTreasure.bin"
+    ],
     "0736df35025896b0a08c7a391a9f572c2a7837ba80868668ac7a920d9e986ebd": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/Pebble_Round_3.fbx"
     ],
@@ -275,17 +287,26 @@
     "07a455d19f55c6b3663a5423b1b0d9f7b94efd2fae8b78d7884e1bbe2af16d2f": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/FBX (Unity)/Modular Parts/Female_Ranger_Body.fbx"
     ],
+    "07b275c524f19703b75b032c820d49e3f5175ee9939bec90976038ba4ae5fd31": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/26_BloodRing.png"
+    ],
     "07c76860f1065d1868b28da86fe697ffae02a50efcc0ea847a15e40953bd9141": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Male_Peasant_Legs.bin"
     ],
     "07d34b621ea375292e907a92f9231da9539d44224b7b54ff0aaf8d4cc871dc09": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Prop_Chimney2.bin"
     ],
+    "07dbbeb1041172a0a323f0c3c0e9b7c4a78d8a6b5f632e1e597b15d4ee57dea3": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/19_OceanTreasure.obj"
+    ],
     "0800f8ef9585be5632eb1446289bfee125c112ba3c16dbba1cd1c4f19f5db6f8": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Corner_Exterior_Brick.bin"
     ],
     "080b7f850f71d134787b0d2279248e9a7bf37d5ae445a7bb056bef0775736e99": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Trim_90Angle_TopCover.fbx"
+    ],
+    "0831b8fca03a254076bee0e4a7d691163c14be7dcbc408c63726ecdf917904fd": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/0_Card_Front.fbx"
     ],
     "08574144ff7901cb4e84ebf01978733cfdbe3bb018abde992f629f0403e43bc8": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_Platform.obj"
@@ -320,6 +341,9 @@
     "099002b275669d77f610cd96c41613b1a3de19d8408df7be7d80827c83356f7f": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_Corner_Round_3m.gltf"
     ],
+    "09c6b6d5ae4c92e6de533bf5cae926b049fd0f120f8fd62d53bf0adef7dd08e6": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/10_Beehive.mtl"
+    ],
     "09cc807564bc46c8e84b8a9453e605943e749b85708cb12fe439023f859ac875": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_90Angle_L.fbx"
     ],
@@ -344,6 +368,9 @@
     "0ab259a7264873e292d73b8ee0a50527535beaa2ffc5097eadbbf59e8799b338": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Floor_WoodDark_OverhangCorner.obj"
     ],
+    "0ab2fdc671f493458b1bcdf67ebbaf3408c98eafb98dbb62c43c18bc917710d1": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/18_WaterDragon.fbx"
+    ],
     "0acfe677e0a80c4551ffe079d0b4b4e3db1531dc3bcc0cfefc04031a25da28fb": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick6_Half_L.bin"
     ],
@@ -355,6 +382,9 @@
     ],
     "0b347db7975bcf39d97b7df77e884e2df8877b024f396b517d0a7cb6bf56332e": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Door_Round.bin"
+    ],
+    "0b3d9dd115856e45d0f5f30e03dc1c2c9623819f1b5d07f5f91b3d67060668fa": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/4_Market.mtl"
     ],
     "0b3e665b9c8e377bf2f73b10005b4e859aeef2e90877a6817c947ecf89aadb0d": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Building_Medium_2_001.fbx"
@@ -413,6 +443,12 @@
     "0ce0dc3e7a3723b0530e46190cd0f13b14ce712d142f9da4979656d6f4390eea": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_spikes_color.bin"
     ],
+    "0cfc1619f90fecc52185b5d848cd6eb231e786296077234b23a6140505e6ec84": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/13_SeaMonster.mtl"
+    ],
+    "0d1b07cf8e3a64c24436e5bf192e360688acc7f17d498f3918afa8593a4c2d94": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/21_Element_Lightning.obj"
+    ],
     "0d1c10451cd028689ae358c0e2415bc42815dec10eee0f0b724ab0951b7a0679": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/Plant_1.fbx"
     ],
@@ -443,6 +479,9 @@
     "0e05bbec65965888ff0328654f62eec0027fbea82ceb2b15355a21870fea9a84": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Roof_2x2_90Angle_L.fbx"
     ],
+    "0e101d8652d6e273f6d82c8bad6ec63ee82b4a1af2f97167f656f538f6149a22": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/25_Element_Earth.bin"
+    ],
     "0e1f7ac2f5a349dbeb3560c820f9b8588ab5c205fc2b0b70f852c153a19c6262": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Peasant_Feet.bin"
     ],
@@ -451,6 +490,9 @@
     ],
     "0e459b56b14c0e81b1b7cf3d1e8c6f0bb71790eb6c46bb02a76a922d8df646ea": [
       "Stylized_Nature_MegaKit_Standard/Textures/Leaves_TwistedTree_C.png"
+    ],
+    "0e51a40badef0c0c20745493cdd15e766b7dff0f51e37947e388761f134a6224": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/23_Element_Water.gltf"
     ],
     "0e52e18a7915c9bfd08ed9d45482a20c9a6a6f8658018f9de6f015440914029e": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Samples/barbarian_Large.png"
@@ -475,6 +517,9 @@
     ],
     "0ee476e4a574183b5c12236a159ea09eb9ec6f5b5dec7a00074c6cd7034f3d5f": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Wooden_2x1_Corner.bin"
+    ],
+    "0eee3a8083fb8e9fc943264056e9919ea71456efd4f4ad3c2a2d81e302cbfe97": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/22_Element_Air.fbx"
     ],
     "0f4beaf0fe360a7732e58bbe3dbf60a2422367fbea60cb9ea4add968f383268e": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/License_Standard.txt"
@@ -527,6 +572,9 @@
     "10cd71e2453e577fdd43e912b6016a99baf64964f0593e524bdd304855e15e2a": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Textures/Base/T_Regular_Male_Normal.png"
     ],
+    "10cfba8b48879f31fa8139f5ca4fa3345638d7c51e2be6aa8e9cbb82f32d0d04": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/28_RollDice.fbx"
+    ],
     "10ef55acbb4cc3c9b4e6e5d8ec5b20d8ec82663ed229f993379aa7040f81536c": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Log.gltf"
     ],
@@ -542,11 +590,17 @@
     "11422afd50abf7e8c92ea107e2e0bc94abd38023d6d15f55ad580347efbfa29e": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Animations/gltf/Rig_Medium/Rig_Medium_MovementBasic.glb"
     ],
+    "116fcf20b30a1cc85b2a72e9f6486d963a96133bdceb0a32584e0fd3d3eb97af": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/0_Card_Mask.bin"
+    ],
     "11749feb4c196bc69eaba0c0ad938fab09e3fe33c02e0d0f86b329eacf633b55": [
       "Stylized_Nature_MegaKit_Standard/glTF/Plant_1.gltf"
     ],
     "117ba06af5e2c635dd79a882ca7d945b76290cf572936d65550815f112bc1a7b": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/DoorFrame_Trim.fbx"
+    ],
+    "118cef41fc91ba6c1699131d7c85775651f8849ecb426c750f3b4d0aa6f9a302": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/30_Wizard.bin"
     ],
     "11909ffc21d64ed9dfcca9d78552e1fbf9bb8a011f6b05f4fa43a5186e20285a": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Male_Peasant_Body.fbx"
@@ -586,6 +640,9 @@
     ],
     "12aece21fecd08fb079d2fa390faa40c705e26ea8f779b5005b8bf6cbe501837": [
       "Ultimate_Modular_Women_Pack-glb/Suit.glb"
+    ],
+    "12e9bb1a099d5d7f437fad5fd85aae2e36ca0e5828ef4b4bcc515c57b008d105": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/21_Element_Lightning.bin"
     ],
     "12f9554a73891dabc3c2faf5d411e4f6c7c41be29ef43e584fc2c1f76b607ba1": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Rock_Medium_2.mtl"
@@ -656,6 +713,9 @@
     "14b0b264ea9ba0e703f4de6a3c7085320dd7138cef888e850751fa901996517e": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Brick_R.bin"
     ],
+    "14bacb137bc207597292fc6c2e49db61623009645f80f23210ce091ca1548bbf": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/0_Card_Front.bin"
+    ],
     "14dbef73dda633571bdae0679008a59ac71162b88417ee543625a711b2e4d5e1": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Cornice_Trim_L.fbx"
     ],
@@ -676,6 +736,9 @@
     ],
     "157fc338dbec6a4833a613b43740247f67fa58d3a2b5c94d0428aa1a1e0894be": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_SidesU.obj"
+    ],
+    "15b1ababff2142e129d4f9c2ca594d789cbfc6b520e2687ec2e3e517cde01500": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/29_Block.fbx"
     ],
     "15b5a3392c06c044e47e03e0ede1d75c7a53a05b011ac72c4638a8fed8543263": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_MetalFence_Ornament.mtl"
@@ -704,6 +767,9 @@
     "1682a858f2c498fe3825afb65621ab2df0a6e48599a73f3dd236b727f348ca4a": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Overhang_Roof_Plaster.fbx"
     ],
+    "168df82fab204a3cfc23a378ffb8ab30b0d24c1e98ee21dd49b6a96ed603cd09": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/6_King.obj"
+    ],
     "16aad644c9c453a21aa1757ac27149b33bd2f8d06c43f4cd68d5b30d2b18342e": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Asphalt_Curve_2Lane.gltf"
     ],
@@ -713,11 +779,17 @@
     "16c03b6a60d1547933afbeb2fe72c0c2b170094402cf86e98803d4d3639e8e04": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Trim_FirstFloor_Window_Columns.fbx"
     ],
+    "16ce2f4b89be9961ce0e0bd745846cbf23a81d4e74cd81c299f7a7057d516c4b": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/27_Book.gltf"
+    ],
     "16d70096f9dd338171d8ca9875d51006e7a0e57a697532792ebd9ec256fa89ec": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Door_2_Round.bin"
     ],
     "16e164c50c2f2dbc7038af9ed45ee8d074c6eb6d31eb965ea8fb523f806a3083": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_ORM.png"
+    ],
+    "16e21f6f1640cbcf4720f879bdafa033f5b72108b5edad4bc6bfd502d17b9f72": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/18_WaterDragon.mtl"
     ],
     "171ad1c8fa6ddde351a3b3c9e2b1457d5c7a4a43ba4fd55a83801029db797151": [
       "Stylized_Nature_MegaKit_Standard/Textures/Leaves_NormalTree.png"
@@ -843,6 +915,9 @@
     "1a0736d9c476008e7d2a635d13a0fc2e5730cd0a0dd1a6fa5659c239230e0e81": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_Side_Plaster_Long_R.gltf"
     ],
+    "1a499d02736828457b840c95ecee82af2b148d375a184ae46f69c1b323caffea": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/4_Market.bin"
+    ],
     "1a6e70a03414d24f917e6e55909225b581174c79444bf7086471f3a0fc151dfc": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/HoleCover_Straight.fbx"
     ],
@@ -891,6 +966,9 @@
     "1c18a6cfc6e76ee774712d2964e4b71027b45b8c9095f7c638e9ee89fe4e09ee": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Trim_FirstFloor_Wall.fbx"
     ],
+    "1c38135b9816fea332d0cead1a3d83a7eb89984238897c8341c490de8e0c188f": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/20_Element_Fire.png"
+    ],
     "1c46ced7f58205c2f091c4ab8666a53d6b21e8d0e13fe8c24253a411ccc3533b": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Roof_Slate_Corner.fbx"
     ],
@@ -915,6 +993,9 @@
     "1ca6b7f07788567d4ababb02ca04903b5eb01f7f854fc3955729b94802687ca5": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Pebble_Round_4.mtl"
     ],
+    "1ca7b0a2ab0187b52393bd5a471df414e3847ca278fddd136fc208bed04a0a43": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/17_Rebirth.fbx"
+    ],
     "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     ],
@@ -923,6 +1004,9 @@
     ],
     "1cc722bb3145bfe261b004d63dd9eea8418ecb35fb07fd4f28382052f1fb2458": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_Wall_Guard.bin"
+    ],
+    "1ccc66aad540414d1b455f5fe6aec4eb978ddc4d3442d00f565ee6c8272485bd": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/3_Monk.gltf"
     ],
     "1cd98cee1bc5482f9cd69ac7aa8a34e584d171ba32c4051294b47893885195e2": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_ArrowForwardRight.fbx"
@@ -965,6 +1049,9 @@
     ],
     "1f00b2cddc144e3274f971c6f386069789f596292b0241522fd87466d0cb0b95": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/crossbow_2handed.bin"
+    ],
+    "1f1ffde352a9fb97b5d9d5b3ac25d4d96b137c67da9ce0a1771ad6da1bff71a5": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/16_Belltowers.mtl"
     ],
     "1f2a4f23570c8b815f6c4c0799d9e69f8c0f745b807bc7d9e8f63b51d96080bf": [
       "Stylized_Nature_MegaKit_Standard/OBJ/DeadTree_4.mtl"
@@ -1035,6 +1122,9 @@
     "212ad937eaf473efcdc2abf120f919e9a42f7f0be8b4f8af45027c18e1cd9ea1": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Stair_Interior_Solid.bin"
     ],
+    "21363b77d923e71afa3655dff7e9b33ceaf9503b980ea22965eaee645d5ef5df": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/26_BloodRing.bin"
+    ],
     "214dff8981ab87319b2acfaf1ad9143db020989afa14896a0d70048a667e17e3": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Hair_2_Normal.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Textures/T_Hair_2_Normal.png"
@@ -1060,8 +1150,14 @@
     "2205075c87d65d157c735206450b45183dfc24f8185e2e5db706974ac2b5567e": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Floor_Brick.bin"
     ],
+    "2260e089d675f4159784e72df2f3926a36918db6ac11b798f050271923b5be92": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/7_StinkTrap.png"
+    ],
     "22829fc04111958f6b5618f16ee5f83db8c4566ee31b1b09389319857a6d3099": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_2x4_RoundTile.mtl"
+    ],
+    "22861c1488d57f25500e5ecedc7d709f244dc7b35c8cbe91b4d0938513873c8e": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/26_BloodRing.fbx"
     ],
     "229bbe88716f5cecde0ceaaf9470a8ea07002db8d0d50e923d62bf7acebfd8d2": [
       "Freesound_World_Audio_OGG/sfx_sword.ogg"
@@ -1135,6 +1231,9 @@
     "253942c661a09da5bad08ced802ecabe17624fbe1907a2fac1a84a60bc968aae": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_Window.gltf"
     ],
+    "254f92023bb2f38856d6aefcbbc82f08ff70ba565cc295f40a7160845bc897c6": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/19_OceanTreasure.gltf"
+    ],
     "255b027854649d71db0f7fe197f31ab0c6c1cca3d5379d0018abde7ca442e2d6": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Pebble_Square_6.mtl"
     ],
@@ -1173,6 +1272,9 @@
     ],
     "26597c810172db209076d40296ca8a5c1c72b2b2ce67b7f490398f26d80237ca": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Outfits/Female_Ranger.fbx"
+    ],
+    "266f30ee31a3ca62bc787bf73f3a416ae0128f17bcbc90477236d265e7f31345": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/23_Element_Water.png"
     ],
     "268fd531d2c2ac321783d36fcf106d15c5c76e8923eec2c8704d5fe9de953589": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Long.bin"
@@ -1231,6 +1333,9 @@
     "27e2c63e8f98c79fb600268ffcc92b36c621b8653b5a7dcbadb08328f3f887a9": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Long.gltf"
     ],
+    "27fc2ce5cb99d02a5ccf73fa2a80570ca26ac2729d275815443c88c8529394d1": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/License.txt"
+    ],
     "285a41cedf7a75adb309cd0d6fccd9f7c70a71a1792a08084185d2882b65534b": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Roof_RoundTiles_6x12.fbx"
     ],
@@ -1239,6 +1344,9 @@
     ],
     "286c4a4634d66bb39c7ebd868e8cdcc3d1845a1e92362136e0f4f073f9e3a58f": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_2x2.bin"
+    ],
+    "2875e2c7b21c3124b9372ed6f973b45afe8834237592856f99f737f28b8cf5ba": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/3_Monk.png"
     ],
     "28920434f313593af43cc242ebf8a432f4cf7b987cc7657e98bd52e83af7ab71": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Male_Peasant_Arms.gltf"
@@ -1315,6 +1423,9 @@
     "2a9de46dee87ea46c6b1ff9d4da811817cc48b2c287c15db5edf13f9475591ea": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_8x14.bin"
     ],
+    "2ab15d350336d5a418326b2634aa666a553aceebeb1be65481db22a7ccf1eff0": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/0_Card_Front.mtl"
+    ],
     "2ab7d1031b0e57866a4b746eb1c7beaf601a3a2617e546c52741e4fcf54043a0": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Door_1.fbx"
     ],
@@ -1339,6 +1450,9 @@
     "2b3ad46a61f9d4b313d8d537c9dd2444c855992471661f86fbd62bb44cb692a5": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Roof_RoundTiles_8x10.fbx"
     ],
+    "2b41c87c5862d5199955f77b043fbaa324df69130cfcdd8ed0867c4c72c13476": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/19_OceanTreasure.mtl"
+    ],
     "2b5c1b1c8905c7d595517ff3253e31dfd3edac70ff77180bf9dcf27a0da6168b": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/mug_full.gltf"
     ],
@@ -1357,6 +1471,9 @@
     "2bb3593575e21c9af39a53e48c42c1314b0a894e9577f3f14abffcb145cd56c5": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Buns.gltf"
     ],
+    "2bd602fab4b884e1f7c5473e76aa84701c27d53db90096b2b8176f7f53a80447": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/8_LightningWizard.gltf"
+    ],
     "2bd98ffd65ff218b04ad9ec071669fbf2188d0f1855702f003be94dd03c35ab6": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Floor_RedBrick.fbx"
     ],
@@ -1365,6 +1482,9 @@
     ],
     "2bffcd77e2df4b2b61b50a491b0b9cb270c6dd39d6019775310795f268ee145d": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Plant_1.mtl"
+    ],
+    "2c250cecbeed0b84bf2032c3cb5137af49396266b146d35d34108dc86e2d761e": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/2_TrenchcoatMushrooms.bin"
     ],
     "2c39d78e29a0576ff85aa95e7a1c6690433cf36b7daa3a7396b3210a2ca0fedd": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Corner_Exterior_TopDown.obj"
@@ -1444,6 +1564,12 @@
     "2f37dedbb68a521cb3def4d6241bf361823c94c396d0e0125ca3889d3a151f66": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_Column_Small.fbx"
     ],
+    "2f5b7ce9156132fe3964469a8a366b5409a6bbfbedb6303d751cbb791bdcffa3": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/25_Element_Earth.mtl"
+    ],
+    "2fd091d75692ad3ba6089fd5aab28f25a122d24952ae6b41890658ecef4f0bc2": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/12_Mimic.png"
+    ],
     "2fe1cd8303bd9b78d7ac19e18c503f0cf2aebc5361f9b6aa91944d7f410c78ba": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Trim_Column_Center.fbx"
     ],
@@ -1455,6 +1581,9 @@
     ],
     "3065d7788d7e844c156f34e1282619acbaa05f433aabdad22b870efec30c5ebf": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Window_Thin_Flat1.gltf"
+    ],
+    "30c7bc1f34988bafb8751bbde4ae6639277d67d27be24ea3b87be67e5122f446": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/14_Coin.obj"
     ],
     "30f2803f9314406bf7628b5fe37ea8a22e2219fe1bf62658d538ffc74afab10d": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_TopTrim_90Angle_R.fbx"
@@ -1500,6 +1629,9 @@
     ],
     "325a0386fa0b65d1001b806d61d8ee3f486540799c7a4be1f1e8f752f270bbcd": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Cornice_Trim_R.fbx"
+    ],
+    "326cae8d362411be0293147a1e55dc6b811f94040712bcce6f6e9e2bc7cecfa9": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/15_Cult.fbx"
     ],
     "3270d2076a759a5a6dabcb530863e643bbcc8640f0493b8d6c69589ef12ac532": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Roof_Wooden_2x1_Center.fbx"
@@ -1588,11 +1720,17 @@
     "3510d3804bc07f6f39450eba44fcb07eef8c5f0b16850e37cd5776a2e4ffb008": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Metal_R.bin"
     ],
+    "35198d2d7daac15af38d1c1a88372ad20ccf8eea3a5cdaea6c4e28984e7b1c5e": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/27_Book.bin"
+    ],
     "358116789c2f18d22dd768b8eeb010a266d83e793c155703c60e21a524577d7d": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Crate.obj"
     ],
     "358299b0017ae71a205b51d9bdc44dfba74f0bd1bb2ade4510b66ae871b9e582": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Floor_WoodDark_Half3.gltf"
+    ],
+    "3598d7a6251f71069bc43702e61151bd2ceeaf8a4cdbbb0360f92d08782a3133": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/5_Steal.obj"
     ],
     "359c661e40a94b904db98a026464b4cf26b281c2f8fe3870ed8dd6caefa5d40e": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Textures/Ranger/T_Ranger_2_BaseColor.png"
@@ -1600,11 +1738,17 @@
     "35c4350bed0931ad015cd959d9750de0d103d7575deb3ac4c257488daf294b54": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Feet.bin"
     ],
+    "35e077841d89032552fa98743dbdc47dd0671f8cccddce88ca5f0821af737f7e": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Cards_Atlas.png"
+    ],
     "35ebfa4a7a67acdc5e2e06cae5450a60d7a34fc480678f43a74ac424bd43007d": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/FBX (Unity)/Modular Parts/Female_Peasant_Arms.fbx"
     ],
     "36151e61e2c8dd41de2bc6ad6963c960a8d1f36b19a4660f3842bda498da6316": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/WindowShutters_Thin_Round_Open.fbx"
+    ],
+    "3618dc64ae8a388c664dac29b737a4b47b9f2dcb8fb17bad8f064a7c1b5aa1d6": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/30_Wizard.gltf"
     ],
     "362c5bcb880ac74f155946ef80fff69ee257067d61609e421883c009a6273b11": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Male_Peasant_Feet.fbx"
@@ -1645,6 +1789,9 @@
     "37729d358c248c7a43e4e07653c9978d4806d8875c0807e206b74c7ab503a0bc": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_BaseColor_2.png"
     ],
+    "3791d9fa034f28355d58476fcd380e784e36e83f7c5d96bb74d39e9d870438dd": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/27_Book.mtl"
+    ],
     "37aa60b30cad62c96b71892ff6aadf4a343293242d0e945f0550d465cc42916a": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/Unreal Normals/T_Puglin_Normal_Unreal.png"
     ],
@@ -1665,6 +1812,9 @@
     ],
     "384f33f7eee0eb7496d513a1da721de6e755016f541215f0a3ad42a042406459": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Trim_R.bin"
+    ],
+    "38cf4dbb8598992d306d274cc4518ddb0bc8d83c94bf51d9650530260be4f5bb": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/15_Cult.png"
     ],
     "38e4e6429d8af5849bb23e9585266f8c17dfe3e987bda89dec58f606aaedcf31": [
       "Ultimate_Modular_Women_Pack-glb/Adventurer.glb"
@@ -1716,6 +1866,9 @@
     ],
     "3ac30b4c9eaa5078a17c061aa29e2e9618cc9eb58cb6d5d2ab0c07fa0b851ae1": [
       "Stylized_Nature_MegaKit_Standard/glTF/Flower_4_Group.bin"
+    ],
+    "3ac4823d41e22374216c81a68eb145777d874ab68500f83854cb26bff334e7d3": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/20_Element_Fire.mtl"
     ],
     "3ac6867e32cba7793d9393d4844cc21f38c53e833d468d7d5adebfb42bba7d0e": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Head_Hood.gltf"
@@ -1810,6 +1963,9 @@
     "3c9d5624bc3c7ae488501cd16837e7c53b28e6251e71ce2a11d6814622502245": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Wall_Plaster_Window_Wide_Flat.fbx"
     ],
+    "3cc16cd7f72aab51100d17e21d7b68f10da67e1e781cb6527fd4f1eb06071b1d": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/0_Card_Back.obj"
+    ],
     "3cc8ccefb15492c88570e0d88d3bbe0b95e1a201fc3d42fcd2b400448149ec50": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/WindowShutters_Thin_Flat_Open.bin"
     ],
@@ -1827,6 +1983,9 @@
     ],
     "3cfbfa82500b28176ef11d3c51a9bdbb77897800331c5411c3ffa65b91f04985": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Wooden_2x1_Middle.bin"
+    ],
+    "3d178d15ac68786a69c87eda405c80464a959e85758413045d0abc6e1a4cb6b9": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/26_BloodRing.gltf"
     ],
     "3d66f940503776289f3d6435ffe975da6a1043f6955f210257910fd1b451414f": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Stairs_Rails_Metal_Straight_1.fbx"
@@ -1858,6 +2017,9 @@
     "3e50147bd935675187019398ea590466fbecf81b35fa3db3bae870faf2cdda43": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Wall_UnevenBrick_Window_Wide_Flat.gltf"
     ],
+    "3eadc49614f90e1085a1b2f6adcc484ee963710ea1e802033f13fa636418aa27": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/20_Element_Fire.bin"
+    ],
     "3eaf3bdac7e5078eef0ae6fe20dcaa91cad10e69996f7516eadb8d90a7df630f": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_HalfColumn_Top.gltf"
     ],
@@ -1866,6 +2028,9 @@
     ],
     "3f30e5a7b0fc6d04d2980a4e937cc5e4b03ca923c9247869168ef13e1b40b747": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_BuzzedFemale.gltf"
+    ],
+    "3f8fd5c2a00d075a4217bd7946bc69e8ede30b9ed0fa3f15789a1fb8aaf68412": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/16_Belltowers.bin"
     ],
     "3f9ab46d945748bd8a067c56bdb9abc30ad4493187349b56da13a49556f96056": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/bow_withString.fbx"
@@ -1878,6 +2043,9 @@
     ],
     "3fcea70b16923151924ea94ddbeaf2ac08905f78a501113b3795b6a71a704727": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Cornice_Metal_R.fbx"
+    ],
+    "3fdab25e0795491373002733d14df46b37c42c342fe0d44d5f2dad5f34733386": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/5_Steal.gltf"
     ],
     "4038e91fdd2ddbe2bcd098e34ccf401d5a40e9912fb75239a7a5acb202e476ce": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Wall_Arch.gltf"
@@ -1942,8 +2110,14 @@
     "41ebc84cbcccd4d051fe2ccf699c9e083f4d3581aac006c521bfcd1586b14dbe": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Male_Peasant_Arms.fbx"
     ],
+    "41f8a6899627e069901222c8117aa9da15620315673defc1aa1924c45e4592e4": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/5_Steal.fbx"
+    ],
     "41fe0bc5b1df3679734560d2d25015763b696196b8fd1bfd6c5517a1245fa4a9": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_Only.fbx"
+    ],
+    "420986ed0a1ed6e7ac3189b82c3960bd8aea71ae23f2c3619b75b249d431d1ec": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/10_Beehive.fbx"
     ],
     "42117190ccbaec33586b9107078753127cd927cb77a736b917d783da51f007f9": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_Sides.bin"
@@ -1956,6 +2130,9 @@
     ],
     "423f4b3e709ef5633eac4a94a8a1ce25750aa42fe34e3b983d7aac39846f9a1c": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Building_Medium_2_001.gltf"
+    ],
+    "425426a76b0b6259a26756d5476d8da5d600b9907012e4d8a960db35a22d16d0": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/14_Coin.png"
     ],
     "428d46fcd894115070ba323212e443249bb98d6a21fa3be933891124d0480787": [
       "Stylized_Nature_MegaKit_Standard/FBX/Rock_Medium_1.fbx"
@@ -1990,6 +2167,9 @@
     "434c62e704037b5d2a12a0c7237513617806fc6cf53d67608f120b0908dd3396": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Eyebrows_Regular.bin"
     ],
+    "436458bfb84e46f3cdec68c666916e3f06f32dec8de5178cca1ee2c7320597ea": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/24_Element_Dark.png"
+    ],
     "43679701cfeaf2d06d0be191c296e01421a099194158b448d186b7662e469c26": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_Planter.bin"
     ],
@@ -2023,6 +2203,9 @@
     "442fed6554c02423eb788e0e0b58bbb5b812978cf47d4424e6a107938f01ceab": [
       "Stylized_Nature_MegaKit_Standard/glTF/RockPath_Square_Small_1.bin"
     ],
+    "446e20d7ef087149dbdd03680df40f2547d302dd2a9c9bcdc5db53b88cf7e719": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/0_Card_Back.fbx"
+    ],
     "4493c62d3c7e4c8ffcba448a56bdca55e8b7e235a681480a1440497f457d26c3": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Window_Thin_Flat1.fbx"
     ],
@@ -2035,8 +2218,14 @@
     "44d4456141abee573ceca4a91cb1954470823d85173991f1c7cd3cbeb1685b48": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Street_4Lane_noSidewalk.fbx"
     ],
+    "44e8e0c62d88289056f33f78d4f047916e51ef8201d9b17aad1fa73bc036f008": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/14_Coin.mtl"
+    ],
     "450c18482630dbd2590144dc52a605a9c91da8ac2d41370713f97e6145c68904": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Column_TrimBricks.gltf"
+    ],
+    "456d0270455d43066da9adb32f62630b87d3e6b779d4be86c8d04452ed6d862a": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/20_Element_Fire.obj"
     ],
     "45871f72e5bb8593f45664a593da01c92b451d7d52378568c62099bab944cd26": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_WoodenFence_Extension1.obj"
@@ -2074,6 +2263,9 @@
     "464f101cf82623698695dcc2462661cc38ea15ab82f2dc4e6ddcdd00518ef1ed": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Trim_Column_Top.fbx"
     ],
+    "465a27f5536cfadcd9f3427167fc323597be80a54128e50b4e026c40e2275305": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/27_Book.png"
+    ],
     "4682a91ca7b936ac40210c2e88ef516e11e3be60860ac462c5a0feb242b04006": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_Curve_2Lane_Stripe.fbx"
     ],
@@ -2089,8 +2281,17 @@
     "472582b2314b0dc9a4ab0aeda4e1cbb5f5185dae6a077ef1fa0b97d70554f6c7": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Inset.bin"
     ],
+    "47568832cb8e7e1d8590d3a14c6b0f8cb67db1fc298daab30f91afa1e2782b24": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/14_Coin.fbx"
+    ],
     "4765fc677f8e8e3feb6fdbb9134ea274e6120c5122db6bec19d7586b81504fb3": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/WindowShutters_Thin_Flat_Open.fbx"
+    ],
+    "47a76ed0e3c7f869f93a044761bcebf31ca2fd34f145e5d3e9523eda4aee8c34": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/12_Mimic.fbx"
+    ],
+    "47ac84c985bef78c53d8871402f74f8761ab70af2f9d32e068299a67b8f77be6": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/3_Monk.fbx"
     ],
     "47d486cef5fb490e5e72280289aa562d029b2a7818487b33283329c4bb749901": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_Straight_L.gltf"
@@ -2110,8 +2311,14 @@
     "481e1f00245eaaa02f164faaac484a6075c4ae6a3a550a2485c65320e4e6a2db": [
       "Stylized_Nature_MegaKit_Standard/glTF/RockPath_Round_Small_2.bin"
     ],
+    "4827f158d132242941d256b19b727f7586abf02cab2bccb985f929aecad9e679": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/30_Wizard.obj"
+    ],
     "485c7e6d664a2de6ae451680fd58a947eeea278ddec82d9e9e192bf68163dcf6": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_Front_Brick6_Half_L.obj"
+    ],
+    "488585fb486a756bef90771b86cb05ff8a8c1bddcea3cd55f7b789b90b59cd74": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/27_Book.fbx"
     ],
     "48a131db37ea957f3fd4323140cbaf8a7bad3918cacf7835f21caa46d358143e": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/shield_spikes_color.fbx"
@@ -2133,6 +2340,9 @@
     ],
     "494e41138191781ff96a4cc47687b3bb57ae81007d62a13a6303dd9e4cef9c75": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/DoorFrame_Flat_Brick.gltf"
+    ],
+    "494e856f9511447b19b73cb6b23398daf986a72c9fbe7a6a6869eff10f14800d": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/18_WaterDragon.obj"
     ],
     "4966df93f83778cd8e0d65228fa4bf8dc35cb221b9bace2c7c6bece4ac5036ff": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_SlateCornice_Center.bin"
@@ -2157,6 +2367,9 @@
     ],
     "4a301bf5d4a5f8b47eb3b75621b702f5f9ac33324dc188a85254b480b1be2133": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_CornerColumn_CapShort.bin"
+    ],
+    "4a3e751cd9f0623f83c7aefc0a4b01583976492772978d5e80c8064a14bd86ba": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/13_SeaMonster.gltf"
     ],
     "4a7f10317c672de0309fea51d1911e5df6d61b6c5ab08093389b8588cf8826c9": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Balcony_Cross_Straight.gltf"
@@ -2187,6 +2400,12 @@
     ],
     "4bbb83c8ac7799e142dec6783a030d59cc67812751ef9eb36febe15a586caef1": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Wall_UnevenBrick_Door_Round.gltf"
+    ],
+    "4be4a1e02f29c34626ebaf2aeab7148a1a7644ac2269cca4c4632dad8b319af7": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/6_King.bin"
+    ],
+    "4bf018d39122c508be9896dc837ad0f5b2b8e5fc97cccb161466f2ca130a7bf2": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/25_Element_Earth.gltf"
     ],
     "4bfa763a0a1988276fd5604e8e9e1d401c31cf5438401d42a15cf3a7ec3a60fe": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_2Lane.gltf"
@@ -2224,6 +2443,9 @@
     "4d3b14acd4c5e6fe450e13d930f6c9240f719ed22b959bb2e7674e731225f103": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Wall_UnevenBrick_Straight.bin"
     ],
+    "4d3dce464a4f8ab3f05ee150dfdfaf44213a9c583b19b353c791c5f24f6a3b46": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/29_Block.bin"
+    ],
     "4d630ef8180073e8fc782c0de8a4b75adfb54a232fa2fa3b4ed427d201b8a396": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_Door_Flat.obj"
     ],
@@ -2250,6 +2472,9 @@
     ],
     "4e00eb2d8196cebacd027e3360b9da6431d8915e27e1b5262c14f20eaaa6dced": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Female_Roughness.png"
+    ],
+    "4e3285bd1c10218c51846387a29a99a2a76241244055655354a2c7fad707030c": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/13_SeaMonster.obj"
     ],
     "4e37fd9b3279bbb3c358e576f0b3805bc23d510699432170ffcb5ec6c7a07f36": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_TopTrim_90Angle_L.fbx"
@@ -2332,6 +2557,9 @@
     "5082047ad47292d62d0333bff9cffe883998fd64f62f0ae331882c36e7e6cfc3": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_ArrowForwardRight.fbx"
     ],
+    "50a0376fd8fa5b0626812244fb4d2f919ed9feb026afd39279479867264dc6d8": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/15_Cult.bin"
+    ],
     "50a3db50db0d258a50262b5631b26b02e554179dc616b1758e76f9cdcc3be09d": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Floor_WoodLight_OverhangCorner.gltf"
     ],
@@ -2352,6 +2580,9 @@
     ],
     "50f3d951cfdf6cfb53f272a0584a6d5c7c05e719b18ddc13947094617acecbab": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Metal_90Angle_R.bin"
+    ],
+    "51123670d5c217c25736a6b79f54327cdd76d2b613ea540975c382a968b25b14": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/4_Market.gltf"
     ],
     "516af4807c1cf2d85559a6c9815e36c30ce49b4b823151cfacfabc85c1f5d79a": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/DoorFrame_Metal_Single.bin"
@@ -2416,6 +2647,9 @@
     "529ce203b906cdf83b4eb912617bedd12dfc421805b5d89615230605c87c0997": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_Window_Trim_Single.fbx"
     ],
+    "52a9997c31f02bb860a0dea2b7a378616bb0b320b5a40f45e32e2f3486cdcc0e": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/22_Element_Air.bin"
+    ],
     "52aebdb1226754570ae94b70f1c32840b6ec958fe6ee8ded674498fa49e10375": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_Crosswalk.fbx"
     ],
@@ -2439,6 +2673,9 @@
     ],
     "5356455e6163971a87d829332eb18a24805d6fb05de4f34a575c59e2dda0e539": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_Corner.gltf"
+    ],
+    "536e45846f656d80de2d2c33d4b2208a1d778fde91db58af7fd4fde1441bb89e": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/12_Mimic.obj"
     ],
     "53958c479ae09944b83b5049a435f657aced8d89e47d14b39d0da99623b2139e": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_spikes.fbx"
@@ -2538,6 +2775,9 @@
     ],
     "55bf5b2b916999a08e8f995bdc1c3c51a54dff4b7e1b1d9c3fbe7d5dfc70fbe3": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_Planter.gltf"
+    ],
+    "55cf981c6025bb0128f9c57e2e3d630f564bb2d0ebe2fd8a49ac06c925177197": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/2_TrenchcoatMushrooms.png"
     ],
     "5600fb2cd2fc8f6bdd76d48519289c946a14c968008b3712b54c53d04edb80fc": [
       "Aetheria_LowPoly_World_Props_GLB/quest_beacon.glb"
@@ -2645,6 +2885,9 @@
     "599d282a477702d56902243871f16982cf61076453299ce169e0c332680de921": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Floor_WoodDark_OverhangCorner.fbx"
     ],
+    "59aa896ba532894e269a00df905a57e01a81884cfc07b772b3efbe738f368437": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/7_StinkTrap.gltf"
+    ],
     "59d896203eb653a1a5f4c7a6f025e637dd6676627c092230cd3982d34169af6a": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_FirstFloor_Wall_1.gltf"
     ],
@@ -2692,6 +2935,12 @@
     ],
     "5ab85bd7fc994161612b08260c43aa2c2d912b03baa3bd337936b941c4fb0921": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Petal_5.mtl"
+    ],
+    "5ab93c5e4bced0bbaa54decba0263a88cd6fc0182374420bd37ad01b9f648dd3": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/21_Element_Lightning.gltf"
+    ],
+    "5ac5060eb25d284b7c4294a7f2fcd5fee8bf425b02c0f7e1eca34df74bbb4ae4": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/16_Belltowers.obj"
     ],
     "5aca0bb65884ab575b57821c7ef5a4b6ce69c55ce2610b9fed495b65189b4e42": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Floor_2x2.gltf"
@@ -2747,6 +2996,9 @@
     "5c531f2329c241c625aafd6cb769de29f33b480ef2a16491c2489f3c68e62a6a": [
       "Stylized_Nature_MegaKit_Standard/Textures/Flowers.png"
     ],
+    "5c7faa0b10231255b48a68ffef39f6359b390f619d43040579ca49307fe2b7a6": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/22_Element_Air.gltf"
+    ],
     "5c8339d88bb94f966a56596ea2b43b43a791660522de41d808300d8bfa71c89a": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_SingleSide.gltf"
     ],
@@ -2798,11 +3050,17 @@
     "5ec747dcc38e36b5b55f9d2c4dc629507bf404741b2dfbc2b238d504266e5ffd": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_round_color.obj"
     ],
+    "5ee0bec1217c3a4021ddb0445534b2b3902a0c45cf1a214f38d62c7907184e53": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/12_Mimic.gltf"
+    ],
     "5ef84f632e74ab0b6703853f137443c289d3a2792600b9bc90945da95b76c373": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Wall_Plaster_Straight.fbx"
     ],
     "5f02a7ecdf80de88f2e35d0001523eb3cc3671d548a01a8aae689a34a952e753": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/quiver.fbx"
+    ],
+    "5f2489f68b2afa549648b12385856fff31d0a113f1301c01051b3ba9a37a9b59": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/24_Element_Dark.bin"
     ],
     "5f2742e7c0e5a1b921a363919c54a56d8cc677bd0fb9f818ccbee8338f8c1c59": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Roof_Wooden_2x1_Middle.fbx"
@@ -2867,6 +3125,9 @@
     "611e12ea8ad399455d53bfab110cc24f1e150bf944ec2b1e24cb2a903179f9e1": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Pebble_Round_5.obj"
     ],
+    "613bb3e657f35474bfb528666044b6545afd8a3bc28dc7d337f5aaaa45c9aae9": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/18_WaterDragon.gltf"
+    ],
     "6195e8027400bf7d20297f78224b5e7cfaf1e558864446691a9b2a9aa992c6ab": [
       "Stylized_Nature_MegaKit_Standard/glTF/DeadTree_4.bin"
     ],
@@ -2896,6 +3157,9 @@
     ],
     "630238dffe8b151f98be6f3a1b7269e2d7ba7e4ecdddfb10e8a81a6aedcf5d65": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_2Lane_noSidewalk.bin"
+    ],
+    "6311394738df19712009b1c14b4c377f99425bf780d8a97956c16fc0a434702f": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/0_Card_Mask.obj"
     ],
     "6318f94da7fb5529f9485b06cd7569fb2615870363fc2ab846634fe9ea37ffeb": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Crosswalk_Wide.bin"
@@ -2957,6 +3221,9 @@
     "6472a1a16519a63b758d6b7d65d2246e03a620af96d218a508fab01dad2d8fd6": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Stair_Interior_Simple.obj"
     ],
+    "648fb72b151ec984a2a88e330dbc6dd16254a08d7cb18f9fe7f14f677a33f61b": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/12_Mimic.bin"
+    ],
     "64b21d1bbe6a320095c69bd521d2e2c0f7f7586fe86c73765ff89607664625b4": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Window_Square_Single.gltf"
     ],
@@ -2987,6 +3254,9 @@
     "65b6bf73008420174881300027c7fbdc92906e1aaa9a34ce64a8fb1c57d7dbbf": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_Door_Flat.mtl"
     ],
+    "65be56770b548e6dd85c006531553d019aae3f8912980b12f81612744bdc32c4": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/30_Wizard.png"
+    ],
     "65bebbd312352c97ab11b2c53fd4d1dd85816f44befd1508399b14a8a427b8cb": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Flower_4_Single.obj"
     ],
@@ -3008,6 +3278,9 @@
     "66538ffa99e49d0641cd49cb0f7b8018bda61898fcb41539baa2e67400cd68e6": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Exports/FBX (Unity)/Elf_Male.fbx"
     ],
+    "66a257a29ad2c38782305b05575620470c6138a92a6693dca552f7cacdf823d4": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/15_Cult.gltf"
+    ],
     "66aba5b3d2a9e3e02ced346cc3882b017a2d6d22e9b9de91d9fdbe3ed93a2f89": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/spellbook_open.obj"
     ],
@@ -3022,6 +3295,9 @@
     ],
     "67160975f0ac991b4a2ffb2add4ab4037b5e9c1bef9f66dac5235fcf0ba9bd52": [
       "Stylized_Nature_MegaKit_Standard/glTF/CommonTree_2.gltf"
+    ],
+    "672001b7514068228c8d404dcba1324db9d24acc5228bdd324eeef2f620c1e72": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/5_Steal.png"
     ],
     "672379d6f6730152ba7d6fca68e3c8d53a6ded321ce531e845987dd5681d5a75": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_TopTrim_Corner.fbx"
@@ -3059,6 +3335,9 @@
     "6801f77751b8def76043d0598cafc66d8293852bcbca36a31e0498ca7d0e3026": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Prop_Brick4.gltf"
     ],
+    "680d2ad25198977c1354ee623cc853dcf1857fdc2b35e4bc2fca759b6090896a": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/1_Fireball.bin"
+    ],
     "6818b62d5ddea1089245e222f572519e5dc52ded52efd688c20b0b723472a418": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Trim_Window.fbx"
     ],
@@ -3085,6 +3364,9 @@
     ],
     "68fe7e781e53937eb59fde40c86265c6241514bf02f587a12c8a1cf65fc65f61": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_Slate_Window_1.bin"
+    ],
+    "6904d83f748425f10caa04c6465723b2d896bfe320aec0d34bf2636ee7ac1226": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/How-to.txt"
     ],
     "691b2a36dd39e60e1f81376077892744eab447cb1c3127e34c8c61532f598358": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/HoleCover_90Stairs.fbx"
@@ -3134,6 +3416,9 @@
     "6a69bce3df0af6d4cb1c122ab995e143ae174685cef6a105e76d8d6ed9363f2e": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Wall_Arch.obj"
     ],
+    "6aa10ebfe154fd1362b3f6ea8111406b692e4dcf106e8c35d292308ed067214a": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/17_Rebirth.png"
+    ],
     "6aff6c02fc9670f7623849ccc9a1f55f13f624ac8a9521aa2054a2a23520ec6f": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/WindowShutters_Thin_Round_Open.gltf"
     ],
@@ -3160,6 +3445,9 @@
     ],
     "6b6ae76b4f83f7c80b59361dc1929754c1f2e7682b4d7c92dbf739069883ac32": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_SingleSideThick.bin"
+    ],
+    "6b73950c927e03fd36a4c9919f474f843856d1eb258c9d0f06303ca02bbd7311": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/26_BloodRing.obj"
     ],
     "6b95e1522aeca4ee595adaf03042a81cd301f100353d1d101cd759a41a1c7310": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_2x4_RoundTile.obj"
@@ -3272,6 +3560,9 @@
     "6e709c691d4feccda9788df917bf9604e751f02da21cee2bc81bcc3d26b3b580": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buzzed.gltf"
     ],
+    "6e774a49ffe8cb23e33824096eac56f85be0b3710c00aa6b95f3591d997b1d44": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/0_Card_Mask.gltf"
+    ],
     "6e8939afb036aa36d36870d21a92d497b65735f949518efcd356d5dfb13809ea": [
       "Downtown_City_MegaKit_Standard/Textures/CM_Lit_Interior_1.HDR"
     ],
@@ -3344,6 +3635,9 @@
     "7045f92be87410a86f5d8bce96b2bd5b69b0d87c2c00c813d2cd4a8aa0d37120": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick8_Half_R.gltf"
     ],
+    "704e11ae108e1e3b7771a7c40aed526802040b9f1629003d759a89718faf3d10": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/0_Card_Mask.fbx"
+    ],
     "7074ebfdd6965680cbf4f2f1a6727935970b238aad0bf8785c60083e853b32c5": [
       "Aetheria_LowPoly_World_Props_GLB/terrain_world.glb"
     ],
@@ -3352,6 +3646,9 @@
     ],
     "70cd28d4bd5d7f73880abb0912a33a7ecf73ad5de97f0a5eb329d86a47c19e35": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/Petal_5.fbx"
+    ],
+    "71068615da1870ef401b4319866a77756c210c7fad95a48cbcc5c3b75fe30db3": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/0_Card_Front.obj"
     ],
     "7106917cc6497900ba6bb01ba3fe827c3a3c02bf0e62c825f646827c76c11721": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Metal_Window.fbx"
@@ -3367,6 +3664,9 @@
     ],
     "71830b2330248e317ddaae8aea9b0d840d95ec4af64cdf44c434f8db80266ed4": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_HalfColumn_Top.fbx"
+    ],
+    "719d44047a7d8c9081b40ebe994591ffcb58e4ede51451c4305d12215562be0d": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/24_Element_Dark.mtl"
     ],
     "71b1f5a3707be38e729b0e2c5c09c6841ccb8836cab4f62043c455cfdb5a8c56": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/Normals Godot-Unity/T_UnevenBrick_Normal.png"
@@ -3434,6 +3734,9 @@
     "737147fb2cf691dc7847b794d8f53331f7f53892c2252cf2be7892fe4a19ed12": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Asphalt_9x9.bin"
     ],
+    "73c640f8a7f360b133c08e6af72ca89ca08b1afed02130c9d1df2125daf215f2": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/13_SeaMonster.png"
+    ],
     "73d958c9d00371da8539958672f233314f6aa26ca5a219e5f27e17c516fca135": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Male_Ranger_Acc_Pauldron.bin"
     ],
@@ -3500,6 +3803,9 @@
     "75f85ee0fbd65e2fb1bd1c233a0be5a37a02c9721baf6757598c09550e895a70": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Roof_RoundTiles_4x6.fbx"
     ],
+    "761044d4cecf90a4d5db6e16951e02c99ce9512d712ba528b6eb856cb0b65199": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/3_Monk.bin"
+    ],
     "7612975d40a7520f5a3ca4df19685a88da37ecd3e5c7d10b198a2265baf98047": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_SimpleParted.fbx"
     ],
@@ -3526,6 +3832,9 @@
     ],
     "76b60bf8349f71abdb0ed462b3223d93c2dcabdfb5754bc132e18b021cc6c805": [
       "Stylized_Nature_MegaKit_Standard/glTF/Rock_Medium_2.bin"
+    ],
+    "76b6984d74c6ddb6b0963582bccd679948c1d88d2bbc97cb540c35e52317c2f2": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/25_Element_Earth.fbx"
     ],
     "770daa08f225c262511f25b76555c2356e1feab568b617d47f180de638b24f35": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/DoorFrame_Flat_WoodDark.fbx"
@@ -3608,6 +3917,9 @@
     "79344418d754a59730b79d1874752e9592143db34abe8adf138fa9a92a4768e9": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Unity/Superhero_Male_FullBody.fbx"
     ],
+    "7946ca3c264474ebdfa157fb87a7c8d86abde8671ee99ef4792c406b9b29e06c": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/9_Hypnosis.obj"
+    ],
     "794b82d18f219aa6d7a0bf8f75c5578ba178f149a03d79ffc1fd8edb22f51ebc": [
       "Stylized_Nature_MegaKit_Standard/FBX/Pebble_Square_5.fbx"
     ],
@@ -3686,6 +3998,9 @@
     "7b32d83006209fb62d8bc7868a767ff8eabb5369bb77ccde7b303a313b6262be": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Support2.bin"
     ],
+    "7b3b87a2b0845e582be40dfb7fb2ade5479e77fac1f8e0b78fcbcf83a68c649d": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/8_LightningWizard.mtl"
+    ],
     "7b3ef03544c3db808e00c2adea7ecd7237f9faeb33b03e1a24133a9cf0206ab9": [
       "Stylized_Nature_MegaKit_Standard/glTF/Pebble_Round_4.bin"
     ],
@@ -3719,8 +4034,14 @@
     "7c2611eb48e885863cf9256bd7350351efac3714e5224c6964d26482c805bf8d": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/shield_round.fbx"
     ],
+    "7c545313ebfd376ad270c0d41656bdac4371cd87449dc67bedafb68e579054d0": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/16_Belltowers.png"
+    ],
     "7c5a96d5fb7ab3ff10d5284f39a89d0584a70171c788696f661f0555a2f84712": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Stairs_Rails_Metal.fbx"
+    ],
+    "7c813701efad87964f4c1a546c9753d3d14acc18790bdf84f41f90e51186a5a1": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/12_Mimic.mtl"
     ],
     "7cf52f049139dbef65db1f94cccbb3d9f45d75bce6a56ea512122bea45f9ea06": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Door_2_Round.fbx"
@@ -3739,6 +4060,9 @@
     ],
     "7d70e034e5af0cde3a6e8b2cc53da46af01f6981c79917ad0c6501a7f5c87d16": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_square.gltf"
+    ],
+    "7d74c981ff65c0cf62fcbce4a79bb5a84001fe6835f821ecee4fcdb80bc6b05d": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/0_Card_Container.gltf"
     ],
     "7d7899bc3dc01144ecc19aa301c5605d9bdba7e3b94bd0688783369f72ae3ca0": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Door_4_Flat.bin"
@@ -3875,6 +4199,9 @@
     "81c112b82bdb01a4783be0518e107f5a9e5e5388eded4e93014308f930b7db50": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Pebble_Square_1.obj"
     ],
+    "82096c59f0e1ec4144673ed257c921fc15985bade34804926a170f1790999d93": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/21_Element_Lightning.fbx"
+    ],
     "8236c54b808387a155ead9dce10f379a95b8d8c7d0c7808f19ea515515745a02": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Feet_Kneepads.bin"
     ],
@@ -3886,6 +4213,9 @@
     ],
     "824a3393d73140fde87d37671b24c90a3f098380ef99b3fe77a518715670e51b": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Window_Thin_Flat1.bin"
+    ],
+    "824af076946c8d33f5ca6f2978e7c9f262078f34b92c8a17fc27151ad0e41ff7": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/24_Element_Dark.fbx"
     ],
     "825fa484dfb7802755310b98ee74c666411cf6b58a7646aba6c73e341e9c6b49": [
       "Stylized_Nature_MegaKit_Standard/FBX/TwistedTree_1.fbx"
@@ -3905,6 +4235,9 @@
     "82c9a04e6e4f1c43b330cda65633af3908a3bcc2b76a2f560431270cf136d99e": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_BottomTrim.gltf"
     ],
+    "82e09d191ebbf1d33991a3ccf2ba173572fcc46a72ab2469fb8959ea62bac68e": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/22_Element_Air.mtl"
+    ],
     "82fa924a0d756012f416513ba3e94c3adde2c72808ff080e81e8af45c90002f5": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_Modular_RoundTiles.mtl"
     ],
@@ -3913,6 +4246,9 @@
     ],
     "833f44b4d5c60805e081604cebb5f763cd88712fb9aeab321af2c5a2cf5cafcc": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Window_Wide_Round.bin"
+    ],
+    "835e29611a13c130cb6a77c2165849fc09ce0015a1fd8b3fdccc2518802df753": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/22_Element_Air.png"
     ],
     "83806df826ed159d9f627ca58225b4f33e15d1663dacfd46e5d5137ef9f01947": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_Corner_Round_3m_Stripe.bin"
@@ -3946,6 +4282,9 @@
     ],
     "8422ef9ee1f1c5766165d4b9106e26e333d65caa1a5d8666f7f1660948ab700d": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/DoorFrame_Flat_Brick.fbx"
+    ],
+    "84280e8795885a802956804a87f861762b2eef4d1a5f6054ca5123385dfc2189": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/14_Coin.bin"
     ],
     "844ca0cf2e8dece29a07fdbf1037e4bcff5a90c23c0e2ff7529ce6ffe9f301ae": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/bow.obj"
@@ -3995,6 +4334,9 @@
     "857fa4e7122af4a143c734322af2e5a01bc068dbba9d4c1887b8c01195dc5f1a": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Plain_4.bin"
     ],
+    "8592c509fbf8c71c09de0715de82de30f794279feda8214776f193709fbe53c4": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/13_SeaMonster.fbx"
+    ],
     "85a04abb2c136fee53b376daf3b7d7f96fdf3966de0258dff6fe2b24da792b23": [
       "Stylized_Nature_MegaKit_Standard/Textures/PathRocks_Diffuse.png"
     ],
@@ -4004,6 +4346,9 @@
     "85eeabce68b3be061962e403c4da30b0979b2c050964144c8aeb90fc6797eabf": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Pebble_Round_1.obj"
     ],
+    "8631e469ee1170ba71698aad7daa201853643916e1988e51a7b1844969e46a04": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/11_Polinization.obj"
+    ],
     "8645a6e3a0cfd3018d0b53655720dbe5a23ecbd24b98037593b5892caf2748aa": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Stairs_Entrance_Concrete.gltf"
     ],
@@ -4012,6 +4357,9 @@
     ],
     "868a392618912f239f77ba21cc1cbb303dfbb5e9756e1884a2695863493d47d6": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_Straight_Center.bin"
+    ],
+    "86916afd7b100c4a945eb664acd4cef45fa1024f4fe5b64cac0b947fcc84a564": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/11_Polinization.gltf"
     ],
     "8698b59caab1efe9ab924bd82c555e9582ad5c7d0d23c9c40efa4047d2a9e2fe": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_square.bin"
@@ -4069,6 +4417,9 @@
     ],
     "88416b839c0d208040a1bd5b52984f7e927232356dfe9e8faec48838defac654": [
       "Stylized_Nature_MegaKit_Standard/glTF/Flower_3_Single.bin"
+    ],
+    "885ca5c4fb69e011a80de9484aaa2b2127611d11206c4c9e49560c7b5d1524a2": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/20_Element_Fire.gltf"
     ],
     "887103acbb99c4c520665abea63d535de1b719bcbd6808878d46c2771d29d74e": [
       "Stylized_Nature_MegaKit_Standard/glTF/Pebble_Square_6.bin"
@@ -4168,6 +4519,12 @@
     ],
     "8b5f986d0a0af83827a8a84cd9ef189a6d70a20a6256801daecca8ab963f37b5": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_Slate_Corner.bin"
+    ],
+    "8b7f980e6023565b2504166ad8ff4b4b2c47b5dabb23e2abc24d81319e7601d4": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/17_Rebirth.mtl"
+    ],
+    "8b927f083bba1bc9eeeac79243e8ada5c6a238825ccd580701c60beac2271b17": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/11_Polinization.bin"
     ],
     "8b93dcb9bfa468842f45738f3d900c05ebf96db276a8dbdd78788420372b60c0": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Wooden_2x1.gltf"
@@ -4406,6 +4763,9 @@
     "9328772f010bf15ac1dd5beb7d55cd1228a0012eda51850c498baebcfa0395cd": [
       "Downtown_City_MegaKit_Standard/Textures/Unreal-Normals/T_MetalConcrete_Normal.png"
     ],
+    "9328f128d9ecae833d7b669e22e007f80a6680094306e0a165ad745402c072d5": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/4_Market.fbx"
+    ],
     "932c916c68889d18a261f271cbde03db4d7b04c9cce529c0a28ae0bd13f6d92a": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_Curve_4LaneShort_Stripe.fbx"
     ],
@@ -4484,6 +4844,9 @@
     "950ef0e5e9cab4770fafbe264b0fe83b0fa514c0ccd4a093da98c889b1efcf70": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.obj"
     ],
+    "953180df01b4a7ee723aed125598bad1a74347013e419e0867951dd223a80660": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/29_Block.png"
+    ],
     "9550d99d6eafdcf1cc7468c58573d9556d7eec71fc111bd8e3a3b8a7ee79afaf": [
       "Aetheria_LowPoly_World_Props_GLB/obelisk_shrine.glb"
     ],
@@ -4508,11 +4871,17 @@
     "9663df957d76e68a0f2d8636e18d029a78148090ff4cf8bba2b46fff58f3af66": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_Slate_Window_1.gltf"
     ],
+    "967246c7796698b7208385f7886c04676f532b7ad9a76daf4b171fd650252cf7": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/1_Fireball.fbx"
+    ],
     "967bd4e8d85821fbc7116269440b9a90904f6c7eeb0fc17b86349ee1fa3a7aa9": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/glTF (Godot-Unreal)/Modular Parts/Male_Ranger_Acc_Pauldron.gltf"
     ],
     "968895bfe950e40a2a0ba82c5a7f67571a5959629ec03ad23076990280386d69": [
       "Stylized_Nature_MegaKit_Standard/glTF/TwistedTree_2.bin"
+    ],
+    "968c280f11b8943e440a2dd0c183a0777fd708ad8ad1801d30911014ddf85b35": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/29_Block.obj"
     ],
     "96b0f11af3d622236bb2beefc458295e70a77de8048e706b11fdcd7b8df0c0dd": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Floor_4x4.fbx"
@@ -4592,6 +4961,9 @@
     "992b49cb6aa6ffa32bcd211ee601e92d106b37f7d0d20d6bc8ddecdd1f6d3c7b": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/FBX (Unity)/Modular Parts/Female_Ranger_Acc_Pauldrons.fbx"
     ],
+    "9932eb1696a9da1340bcaab98615a9d53a1c9d4ef8012ee8e2828588fce189ba": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/23_Element_Water.obj"
+    ],
     "99400c34093727a7fb82345c1afc9ae151797c1d4452ebf32fdb314ce85ea0aa": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Window_Wide_Round.gltf"
     ],
@@ -4616,6 +4988,9 @@
     "99ab3bb041a54547dae1426797ef060bbcb3441e88c587c4bf845d7365d7edf9": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_CornerColumn_Top.gltf"
     ],
+    "99b5c9bd92679023be2bf6eab106c09603d6dc0749028076ef3f3b1a7977c86a": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/6_King.png"
+    ],
     "99b927a3175d6a9612803298f61d9e9ce9f463430cad9b0ae1c4af1ee3404729": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Plain_1.bin"
     ],
@@ -4631,6 +5006,9 @@
     "99f83c3d10f097fac4f3485f661012e99b575c4fcfb56d59f1f4a5a3f2219a8a": [
       "Stylized_Nature_MegaKit_Standard/FBX/Plant_7.fbx"
     ],
+    "9a124893c015dea52477bc1162f3dc8b8c539b2ce45c6e88ad9cf02a18869202": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/19_OceanTreasure.fbx"
+    ],
     "9a52e0435a50a18677fdacbbd560f46bd9141d09c04b0b8fd1ea6d7af3217018": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Window_CurvedDouble.gltf"
     ],
@@ -4642,6 +5020,9 @@
     ],
     "9a951691794709ab8987b2b9c6c35017266507f0ab49577c51ba21d1db649c8c": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/Petal_4.fbx"
+    ],
+    "9ab0e44f99c7d28f640dec9ce244ab5ee7ce43dd9c7e5f1bef8fff55dd7a12b8": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/28_RollDice.obj"
     ],
     "9abeed32a6b7648f99e640edf08053bddd2e973d56f765423c74ca17ab93d5e3": [
       "Stylized_Nature_MegaKit_Standard/OBJ/RockPath_Square_Small_3.mtl"
@@ -4686,6 +5067,9 @@
     "9bdb821b226ec62e485e648f35ea227c21d0245f3aefe1633d560e457476cd09": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/Grass_Common_Short.fbx"
     ],
+    "9beaeab67d24ea04468b2d062fa1b3244b075f75dbf4ee5ac88f4af09a63d7e2": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/11_Polinization.fbx"
+    ],
     "9bf54a1a568d6c2f2c6965eda5c1830e7376e84c62aff6a4e0e3df4dc0c6572a": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_FirstFloor_Window.bin"
     ],
@@ -4724,6 +5108,9 @@
     ],
     "9cd829fc58b232b0c1e713518ff9afb0b47efd16422f1b78e898ddf7c0c3f948": [
       "Aetheria_LowPoly_World_Props_GLB/rock_boulder.glb"
+    ],
+    "9cd87ac9aa5aa5e04c927a73e571ebadc9183dcd1be225215ad8f9a9cd5ed653": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/10_Beehive.obj"
     ],
     "9ced2eacc2ad07dd1e0df707390475d03efab4cc69ec2941cd2ad6fedafc33e3": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Male_Ranger_Arms_Bracer.gltf"
@@ -4780,6 +5167,9 @@
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/Normals Unity - Godot/T_Eye_Normal.png"
     ],
+    "9edcec03b57b0cfbcb8f7b1aa5c77bd94f22d59f9f3eb1109936e74f847d07cb": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/28_RollDice.mtl"
+    ],
     "9ef9672e93b231fc4e0e19238edfae3be22513aaf634df1898f45842ce6e4b5f": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/mage_texture.png"
     ],
@@ -4798,14 +5188,23 @@
     "9f670e6faa4789861c931f873a6c190504a0948d2e6f52bad3f1f390b3063ff9": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Prop_Brick4.fbx"
     ],
+    "9f6af693cf65d05b94fe3112d591608a240d3680aee080ec122deb901ceae3b1": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/17_Rebirth.bin"
+    ],
     "9f842c2ff1d53db7dcfe3f95b704955e27bff877d3a78791e855d77f0484b81b": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Wooden_2x1_Middle.gltf"
+    ],
+    "9fbca3ea02f89571ba5146a0d56e6ab4a40335d5b093c64ef2711b9cec00e4c3": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/9_Hypnosis.fbx"
     ],
     "a001fb360f9ebf71beac524ef4a462dbade3d728a7475eb0362dcb6dbf686662": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Cornice_Metal_90Angle_L.fbx"
     ],
     "a01f57e2976d3af21a59f1ae18e12be84d2acae7ba3e93d184d2874224f737c0": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_MarbleFloor_BaseColor.png"
+    ],
+    "a02c689cbdf5cc25760c50bcddf0fb25d6e20a0621b327a2b78fedc601ef8e9e": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/28_RollDice.gltf"
     ],
     "a03432dc29d99ea378b6111f233b34d447041340dcfe5478a954e5a60b4d2a7c": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Building_Large_2.fbx"
@@ -4837,6 +5236,9 @@
     "a1d5028ba98e5b8eb6998de04ada26935a464d842f00b748bda20bb0896cdc3e": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/RockPath_Round_Small_3.fbx"
     ],
+    "a1f9c7b9b852dc56d26b9c51225320052d2325bd327a7bc520b2b82b340a3fc1": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/25_Element_Earth.png"
+    ],
     "a2016fa4b1dd49415d8b3af12e0edf5db29dbe4fef24efd474e1c7f95fd0f27c": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_Plaster_Short.gltf"
     ],
@@ -4854,6 +5256,9 @@
     ],
     "a231d35e4929f087526a6126a25a2732efa3799be6119d55107c241ca124564f": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick4.gltf"
+    ],
+    "a23c599b03da84df467c6c71d2e075e1b57a3ac6867716e584dddff5085aa320": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/7_StinkTrap.bin"
     ],
     "a273d69de31a675a9d7e3eb3c43f804aef2d1b031692111b9e76eb3b0b686d0c": [
       "Stylized_Nature_MegaKit_Standard/glTF/CommonTree_2.bin"
@@ -4909,6 +5314,9 @@
     "a3827f56264e48e096996e27a95b00b7ad4abdd1763ab2cfe846cca74ff2d370": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Wooden_2x1_Center_Mirror.gltf"
     ],
+    "a3d8e8430b7d301e0f76dee5e3ab2498821eca283a1b95cdfe434839217d75e3": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/13_SeaMonster.bin"
+    ],
     "a3dd4b04968f1bfdb1ae209c515595d0180eb3d7578fbaa2e1d50a2c6a80ce1f": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Street_TIntersection.fbx"
     ],
@@ -4933,6 +5341,9 @@
     "a4992a7e8e3d4452ad565573762aefd8a60eb41affd521e7cc52aa1cab418399": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/WindowShutters_Thin_Flat_Open.obj"
     ],
+    "a49aefa0536a12332b9001723ac9b0dd25a9620a096b14b15ea67c49deb6dc6b": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/6_King.gltf"
+    ],
     "a4a6514e043eee868b48fa592ec50cdeca18008e63ddf961aad95bf4b21032b6": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Floor_4x4.gltf"
     ],
@@ -4941,6 +5352,9 @@
     ],
     "a545bdde72151134f3f6d94bf55c5cfd73b0c865d52908bfefb454bb2a178925": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/wand.fbx"
+    ],
+    "a56ed97021110eb1df77f9b748b9d91831fab2b7c4dbe26b1f24b058341282ee": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/5_Steal.mtl"
     ],
     "a57c38b606178da9eecba24d4bf3041d79993d20ab14206e8012026a1bd7eb88": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/shield_spikes.fbx"
@@ -4957,6 +5371,9 @@
     "a5b392f56c41e51b36c8ba9a01ec40f70b5093009733b97992c9efda480f0a83": [
       "Stylized_Nature_MegaKit_Standard/glTF/RockPath_Square_Small_2.gltf"
     ],
+    "a5b8efb99d6fc01f5c95ee852af4f0a49f9406b970cd7ef736d2fc274747d9a6": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/0_Card_Front.gltf"
+    ],
     "a5ba2a9331e2ac60f1083d05d9707373f49052362509720943d2dd978b0845bb": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Prop_Drain.bin"
     ],
@@ -4965,6 +5382,9 @@
     ],
     "a5c29ba321cb9fcf0bd6826724dacd0a55ae9376019675f63fa8c11f0a6bd19c": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/quiver.fbx"
+    ],
+    "a5d191a391ff120b2329d686cd1604cc8239d6a4df82cd4782baf4b988f10ac6": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/0_Card_Container.obj"
     ],
     "a5e1a773c8ba78fd9c05a8b342131eba4879302a8fddd2c5186cab9ee1ef4966": [
       "Stylized_Nature_MegaKit_Standard/glTF/Bush_Common.bin"
@@ -5014,11 +5434,17 @@
     "a753b10a12b2730de3a52a8c87814389d2da9dee494d0de08eb102626a591f00": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Wall_Arch.fbx"
     ],
+    "a7b529cbab0c57986a8aaa9fb24b78187af70624c4ef81c8665e60c95fe7b154": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/8_LightningWizard.bin"
+    ],
     "a7f3809e74e498b0a4c62a27194f3e5bfce3ea2f406d8dd4e46ede0814aae867": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Arms_Bracer.bin"
     ],
     "a803382671d55fd5e01c262395fa0739d06ace51139405110a152d1f465d1831": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Sidewalk_Straight_3m.fbx"
+    ],
+    "a826527c9ab5f01b5f9482df970fcfa1f3a567e0c326468839883406dbc5c238": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/22_Element_Air.obj"
     ],
     "a88bd316a38553b4a9dec15a423d54e878ca0ab611ff9454ccb4ff3f7e496f3a": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Corner_Exterior_Brick.fbx"
@@ -5104,6 +5530,9 @@
     "aac37141af8f33e762b330486fd1cbd1c12a96b2978f491be4a58e24f1fe9ec1": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Prop_WoodenFence_Single.bin"
     ],
+    "aac657b1cd0d151f327073c0e75bef7214c090c6d9fc4f2b235bde19aedf30fe": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/17_Rebirth.obj"
+    ],
     "ab0411b77f79e22ab181ff478f505bc911fc87c40fc2d8fe0c93e88b0771b574": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_SidePlatform.obj"
     ],
@@ -5172,6 +5601,9 @@
     ],
     "aca4e28fe4691516a8319b167662fdf42c3e09adb74b4ad9e2f56946b7719629": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Metal_Plain_3.fbx"
+    ],
+    "aca81834117e5b935fefd0138751ca16c49baae43c66e1ad67187b80ebc32e6b": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/10_Beehive.bin"
     ],
     "acb5c7849f554e169fff48c65054ef29bc2ebd9db6516cb6e2b29fe22a5c5467": [
       "Stylized_Nature_MegaKit_Standard/FBX/RockPath_Round_Thin.fbx"
@@ -5269,6 +5701,12 @@
     "af26a4877af7681b504907fcd5920139c2e1baa61f5b5025900459342585bee9": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Inset_Window.gltf"
     ],
+    "af276f27a5045a000a5c472d53d72dbf1c5b442e9bba9f489f71798a2b6c7eb9": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/0_Card_Mask.mtl"
+    ],
+    "af4a2aa180774bc73278b8f06824eea0264acb4ec347271abfeff4e3e090fe43": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/4_Market.obj"
+    ],
     "af4e2ae2fd66e1ed2a519dd54b1b18fbbc188b1e57c2039d3d812228a2bed103": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_Front_Brick8.obj"
     ],
@@ -5308,6 +5746,9 @@
     "afd7cf79e97b2e4b3414d2863608ba09f1d4248339bcccd775e9f29d4df66a88": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Inset_Window_Curved_Small.fbx"
     ],
+    "b00fea0e49db4b4e4ade8c8212df1bf6e197682e8779f8179770a7600c7085b6": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/19_OceanTreasure.png"
+    ],
     "b035e434152a2e78200cf5d50886e63b6f1c1da0be566d7ed174d19ea079d64d": [
       "Stylized_Nature_MegaKit_Standard/glTF/Pebble_Round_5.gltf"
     ],
@@ -5328,6 +5769,9 @@
     ],
     "b0d28af472710870e654286682059c0aaa89bda7af316cccc520ea45dfd8cb68": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/FBX (Unity)/Modular Parts/Male_Ranger_Acc_Pauldron.fbx"
+    ],
+    "b0ef1c07a49274ad3ae8fae7059a9672015559a8b9bce7f6e425dfffdc818c19": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/24_Element_Dark.gltf"
     ],
     "b10b1e7a8dfc8253b93a37d757feb708a7c046f9f7b940e7cf83338011af5165": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/mug_empty.obj"
@@ -5410,6 +5854,9 @@
     "b38e18d68168bab1f9b7da76ea1884613ce959aa09ae220d2b23eccdaf570979": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_ArrowForwardRight.bin"
     ],
+    "b3b8b3e45ec2e08ee362fd2c63f4bfcfb638073976e33fd65c21b1a36fc8462c": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/16_Belltowers.gltf"
+    ],
     "b3b982835089afe307758daaecbaa2dba4036318e04e4f3724f7d333869f7679": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Pebble_Square_4.obj"
     ],
@@ -5418,6 +5865,9 @@
     ],
     "b3ce4e567ae5e8dd517436953f81710aef9f4f688d924ff85f7b7781950e8c65": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_BrokenLine_Straight.fbx"
+    ],
+    "b3e3a8fb30519fc60d6cbf2e83b2c0b82e0371f9f97226dc6f74c90010b6e626": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/23_Element_Water.fbx"
     ],
     "b44e2ef775e8d7a8b8c93a9e98f8f2ff1eaad5f889ca6b207211832d5469d0cb": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Trim_FirstFloor_Wall.fbx"
@@ -5443,6 +5893,9 @@
     "b4e26318d92059aababf69ea7d6c17836cd243061d8c6b185f3141b56a730c3a": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_Side_Plaster_Short_L.bin"
     ],
+    "b4f4e07575a07793ded34bc07ff3e142498496079602a22f689f684ecf91dbca": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/27_Book.obj"
+    ],
     "b51682ed8ecbca1ec7dd5ad2242e50307f8d8b0d9ff69b5f00ff3c310011a72a": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Cornice_Brick_Center.fbx"
     ],
@@ -5451,6 +5904,12 @@
     ],
     "b52fb0f380f2bfbf3743952e1fddba7c7ccd1fcd6f28f88540d0ccd43bb7c19c": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Window_Thin_Round.bin"
+    ],
+    "b542ed3109c383ec079ac4b8e72555ab5c593ec691cf96af4520b5dff24857f6": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/20_Element_Fire.fbx"
+    ],
+    "b56c5a6b14535a168b8a7c71671d636937aaf758b73387e5a22de4bd710bab47": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/11_Polinization.png"
     ],
     "b5775a5efc9397caf2a97f6c73d64810ce671fa84f74fe3eb31ea072aa9e37e3": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Metal_FirstFloor_Wall.fbx"
@@ -5466,6 +5925,9 @@
     ],
     "b5dba7f969c592c8c3d19b213736be188d2fbb47184546e29e0fe420a176b868": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/Pebble_Square_2.fbx"
+    ],
+    "b5ef459c6e8d02a4a85eb1a879c4c840d85e0b180097b8e5bc951a4c9cabf623": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/0_Card_Back.bin"
     ],
     "b618577d3566575e6fe6f877203e3f9efce8ccfde8c82aca7e92061cfeafd008": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Orc_Female_Roughness.png"
@@ -5532,6 +5994,9 @@
     ],
     "b8ecb3ec2514027af88d61b93e844ce004d21e759b730b27d73d880d9a270943": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_TIntersection.gltf"
+    ],
+    "b90a7cbf514ae4d84d9abc1548efca71136a4d73778b8be727e19d5b403bb4d4": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/29_Block.mtl"
     ],
     "b91ca6a5a9d6060f5b5243f3c7814cf4d320b0543f7dcf4ec1cf89d9e4fad095": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Peasant_Body.bin"
@@ -5634,6 +6099,9 @@
     "bc86dfb9e5bb4d6fa4e7c38fd541a5b82ce8d9eb99557ce6228b480c68552bba": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Plain_3.gltf"
     ],
+    "bcb4cdcf4472817a6b1a0ca1ab05007310445b3b551a73166b0dfed78970debd": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/25_Element_Earth.obj"
+    ],
     "bcb7b1d7bb9801aae25720f495af76306d11cce7654f52763e3cb6b273845302": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Dirt_BaseColor.png"
     ],
@@ -5648,6 +6116,9 @@
     ],
     "bcfb02d59e66c5b67631c03d57a6c2d01fc7fded6c96a39b385787525fb03d05": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Sidewalk_Straight_3m.fbx"
+    ],
+    "bd16d9a242fd49be840405d8c4f9679fed9abf6c1b59949979fdc2265eb576d6": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/2_TrenchcoatMushrooms.mtl"
     ],
     "bd1e5d281572a3ca269ee52242243911be7dddcc726877f50dc5c6ff6525ecf8": [
       "Downtown_City_MegaKit_Standard/Textures/Unreal-Normals/T_RedBrick_Normal.png"
@@ -5724,6 +6195,9 @@
     "bfee5e0929ff82c45295be41924945ad3b4471a6c84f6604a9d3e3b1b33f3fca": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Petal_1.obj"
     ],
+    "c0250a9855ab6670ac658ef6e6736fff0bc80b4e1698c7bd56200eb0eff1e624": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/0_Card_Back.gltf"
+    ],
     "c037bcaee905333108985d006958393e7e19580f29a1da334692303145ef6ed6": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/T_UnevenBrick_Roughness.png"
     ],
@@ -5763,6 +6237,9 @@
     "c2161af30c65a3001c309497fd0e1ccb83bcdf6f8e2695a771126ab639c92796": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Street_2Lane.fbx"
     ],
+    "c21f23b63b2ba79aa34c2d0eacb80b20ab936c7aa047ff8d99bf13d7c8d53b08": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/23_Element_Water.mtl"
+    ],
     "c2324731bc3ef3b9981436539379c746b3c7ce84609c8a8c88eb866acbdbd36b": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Street_Curve_4LaneShort.fbx"
     ],
@@ -5771,6 +6248,9 @@
     ],
     "c240a24310811fa9df1d5142f0452eb2e9dfa4bc938cdafff17f7ada5c7dca67": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner_Front.obj"
+    ],
+    "c245204341defe6229797cbfb9537477bbfc086a0e59d66c2e1255d29d037697": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/4_Market.png"
     ],
     "c2489976937747aae13bcc925c05c64b0cc008162f1f43eaa09dac4e7494fb04": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Wooden_2x1_L.bin"
@@ -5789,6 +6269,9 @@
     ],
     "c30cbb493a15191ea6432f246b601d741694015b9e6826ee80759bc66587a39e": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/DoorFrame_Metal_Single.gltf"
+    ],
+    "c30e4c1935c57d1ae8a16ad0a7a8a2d1022b9f05be558b9d84ea39bca237bc15": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/2_TrenchcoatMushrooms.gltf"
     ],
     "c32ac81ec8485b1b0b03186ac8e43573266dfcfd8c39dde1b97e8522ef61546b": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_NoCurb_3m.gltf"
@@ -5852,6 +6335,12 @@
     ],
     "c56921f3f092a186dc2e8069c187bd66310f7470fc6aefb91e660f084f46b62d": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_Emissive.png"
+    ],
+    "c56ca8ad65da97541f6e4cf6e6e2b4a8cf73f4146bda489a8a3c1c7cf4164391": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/8_LightningWizard.obj"
+    ],
+    "c585c826691132fe8a63537184b2def3cbacbcbea859fb02c3eedfa752c39224": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/0_Card_Container.bin"
     ],
     "c58cecb52c781bed48ca5392a0ea1f94d805ef793c603031775a9b6e1ccae2dd": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Overhang_Side_Plaster_Long_L.fbx"
@@ -5940,6 +6429,9 @@
     "c7d3f07f9bc4a494b5159a547b474e664169ef38d49813503e8d944e9a9a85d8": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_UnevenBrick_Short_R.obj"
     ],
+    "c7ed8400121b4a5129038e2c48bdf1a2c0c383ee8a8d2f2d32e543ad8fbdbdf6": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/24_Element_Dark.obj"
+    ],
     "c7fed79137acfc0c7e21b6f7ab58cd9756173d1a5f06a451fea5cdca15f471fa": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Door_2_Flat.mtl"
     ],
@@ -5969,6 +6461,9 @@
     ],
     "c8a4226bfc4f026a06774afbdefc860633eab2b3fe750f637cab89db9a6cfdef": [
       "Stylized_Nature_MegaKit_Standard/glTF/Pebble_Square_1.gltf"
+    ],
+    "c8a7fbae19c014034209bccb70ee588ce863e9ff65a63fb81d0173f2f2e18076": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/15_Cult.obj"
     ],
     "c8a8b6fff86908c332600edb91596a3e1135975ef61fb07e861f6be3aff0560a": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Door_1.bin"
@@ -6006,6 +6501,9 @@
     "c93320b20bfd5ff1a23374ee18ee07e98e323686b956e46249aec7a2e652f174": [
       "Stylized_Nature_MegaKit_Standard/FBX/TwistedTree_2.fbx"
     ],
+    "c95f4987c117f279862ee55177648e64bc06640b95447888d0107c1c9dbf8662": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/3_Monk.mtl"
+    ],
     "c9712444e0e0d760680b795265127021ce78480e24c457c6a9c2fc1ab9f6dd5d": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_DoubleYellow_Straight.bin"
     ],
@@ -6023,6 +6521,9 @@
     ],
     "c9f787c03c62dd94268da84bf3e4dacf554b2a5a9beee38314e37ff5d929c407": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Prop_WoodenFence_Single.gltf"
+    ],
+    "ca2010bb7164108a7f326e3ee4af479966b015a5f34184739bed4df8904d5614": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/1_Fireball.png"
     ],
     "ca277d643a9fecdaa4c7268243d160739547727ee9a3bbbb20578a5eceff03df": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_6x8.gltf"
@@ -6147,6 +6648,9 @@
     "cdf51bc6d02c595264af2532e2cd64607c65bf6e302728bb9f2032f63e672c8d": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Crosswalk_Wide.gltf"
     ],
+    "cdf70236e0defb33092241233b225d98904fd82cae680c3743cdc367b936d757": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/15_Cult.mtl"
+    ],
     "cdf74abeb8f856d5c99397cc53930384dea1b494e07ec823b4f5893189dbbfd5": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Door_8_Flat.obj"
     ],
@@ -6162,6 +6666,9 @@
     "ce56ae6fdf5c52be3cb3e8de32ed092fe6fc9583e7de9a4511f1669bdae53781": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_UnevenBrick_Corner_Front.bin"
     ],
+    "ce5dcb6a43364c2e8f4e558e3d185657ce827ead3783fe88f027d79cb6bb77bf": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/3_Monk.obj"
+    ],
     "ce638f9f66e9a5a5b4755068b81f6d40e4beaa50719d9bd1c459467a51f78a7b": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Metal_Column_Bottom.fbx"
     ],
@@ -6170,6 +6677,9 @@
     ],
     "ce6c666d00bcca2baa0c58d0442505f90f8feff952592effc4697a2341e9e56d": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_SimpleParted.gltf"
+    ],
+    "ce6ea43e64adc10c84af23902b16ede30f35170ea7a9bf11ee75b0ec35af3a67": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/9_Hypnosis.bin"
     ],
     "ce6eedf8abfa656477ccf16eeb0f45ece50d3f52d9d43916dcce747a80d17e71": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Plain_1.gltf"
@@ -6263,6 +6773,9 @@
     "d1715df53df496fd4dc26ba5ddeeaab796f7d9847571970a446e0aef319eae69": [
       "Stylized_Nature_MegaKit_Standard/glTF/RockPath_Round_Small_3.gltf"
     ],
+    "d1800ebd0c1d220c9d11e2c71eafb35f165780b8c61865e9ee773e5b278edb22": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/11_Polinization.mtl"
+    ],
     "d1906b8e7e7673444c727bb046eafbcdd2d93bc9ba54bc6d094416a1e1c0e9ff": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_RoofIncline_UnevenBricks.gltf"
     ],
@@ -6277,6 +6790,9 @@
     ],
     "d1e701149bc6cc975ce03cdebf0ad66b4b184209660e4e6e90cc71810ee17a3a": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Stair_Interior_Simple.fbx"
+    ],
+    "d1e79eb821a99c46c44c12a0b7ce36ffc7e9efb5306ffc9911ac48b8b482f9f1": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/18_WaterDragon.png"
     ],
     "d1eab43f29760f911d6f4e817b2fe54fea34705c1bf4c7c0ed5a6ce8bb99fc6a": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Door_1_Round.fbx"
@@ -6307,6 +6823,9 @@
     ],
     "d2830f63d0487f0d67db64ee0b1c94e718bf4bdbb89285d336b3d57ae3e12a1d": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Crosswalk.bin"
+    ],
+    "d2ac58b68c947e660c2277c81489532129a377249c1f43b632b5abbc110f6e74": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/10_Beehive.png"
     ],
     "d2beabf2bd0313e32c68dcdbb80dca371a6e994fabf96efa97128bf9f14fa57b": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Roughness.png"
@@ -6366,6 +6885,9 @@
     "d4adc31660d1db22eb60eba648e01db41577548f6fa1a3576cb4a6283dae0a58": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/License.txt"
     ],
+    "d4bca923b125d7a848aba17655a17e0b69524fc2267fb4a90068d41633131d28": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/16_Belltowers.fbx"
+    ],
     "d4c10e7867680b51cf401a952834eacab08174b45d5f00e5290f450795469fc8": [
       "Vuena_CC0_Monsters_Owl_GLB/monsters/monster_03_ghost.glb"
     ],
@@ -6396,6 +6918,9 @@
     "d5e6d6ee99ff8eeffbd21fb146a82f28815eb25752119566c2422a08cc62ffb3": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Exports/FBX (Unity)/Orc_Male.fbx"
     ],
+    "d5fe3a3a5d204225d85f3e52fefbff6a5178c7a5d491ec40db88113205e090d6": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/14_Coin.gltf"
+    ],
     "d623cfc5199a732cc988175fad149e8afcb84516df01a8dc1e378844019f408c": [
       "Stylized_Nature_MegaKit_Standard/glTF/DeadTree_1.bin"
     ],
@@ -6422,6 +6947,9 @@
     ],
     "d73391a812afae83241489d690a74c1903785386f7e13d116a9b14772b5fe17b": [
       "Stylized_Nature_MegaKit_Standard/glTF/RockPath_Square_Small_2.bin"
+    ],
+    "d7353a7bf3abbb9060cbc51b9898d681d24b9d3c85496bdf4b8bb993e1cb025a": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/7_StinkTrap.fbx"
     ],
     "d7422b9360dd644f4095ac77a00dfa5d1f1078af71ebf18865a28ef031651379": [
       "Stylized_Nature_MegaKit_Standard/glTF/Grass_Common_Tall.bin"
@@ -6450,8 +6978,14 @@
     "d802dcfaf6eb5c267157baec1e724371c092aebe160e216be9466d2074518384": [
       "Quaternius_Nature_Village_GLB/nature/Rock_2.glb"
     ],
+    "d81eaeac163b2a0d2a01cd3fd293e2639593ef88fb939a9685fb027c4e8a544b": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/18_WaterDragon.bin"
+    ],
     "d840c072326701dd5b6c884871948b67cb38e7d10d28773c89ee2ae89da810eb": [
       "Stylized_Nature_MegaKit_Standard/glTF/Pebble_Round_2.gltf"
+    ],
+    "d86488bdd8fa0b135de7a353d1df140d49081483d7db98f8a00145ab5d751a64": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/28_RollDice.png"
     ],
     "d86c00f8e64605089bde480bbbcc0887dc0af0a2fa4a42597ba275674046675e": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_Curve_4LaneShort_DoubleYellow.fbx"
@@ -6506,6 +7040,9 @@
     ],
     "d9e9146700dc18ab3d2d232ef873492175b922a961c054860f010c1a7e18859b": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Roof_RoundTiles_8x12.fbx"
+    ],
+    "da0d40739e337703d9953ed153aab6cd44040623a13e1735992c21679cc765be": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/9_Hypnosis.gltf"
     ],
     "da129ede879d0ebe7cc21d092242667ca82514959709cfd1565569898b358bda": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/Normals Godot-Unity/T_Plaster_Normal.png"
@@ -6615,6 +7152,9 @@
     "dcb3711eff865af8317c9f05ff7280c3187e813350b0f438bd013d70ba08ac59": [
       "Stylized_Nature_MegaKit_Standard/glTF/Pebble_Square_1.bin"
     ],
+    "dcc2de5d2215892d4fcb7bcf7e57d0eaad0a7a574ba02924d5ee6183d7d40b14": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/2_TrenchcoatMushrooms.obj"
+    ],
     "dcc53d999ad89bb94f25ee8fa9f53c7f1081c2f01b47cfddfdc328a533eb4860": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Street_2Lane_noSidewalk.fbx"
     ],
@@ -6697,6 +7237,9 @@
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Male_Dark.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Dark.png"
     ],
+    "df8286106e355c9e97dfdc19bad30b14adcae802d7d760583cd3f5f85269bdae": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/23_Element_Water.bin"
+    ],
     "dfb41d83741b5675e1e1251084c74ff9b3b735b99eca3bae5bcad075fe896998": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_Crosswalk_Wide.fbx"
     ],
@@ -6754,6 +7297,9 @@
     "e169b64543f0ef818daac1a5f0a154bcbb665888e8b283979bfde5f758fb5e37": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Door_Flat.bin"
     ],
+    "e170c7f7147c6db6924224913b505000c4290ee7163a1084a3ad3fa5db809dfe": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/6_King.mtl"
+    ],
     "e175afbcc25cfb54df3d06281ab9ea273c3d649888fd7dcce88963c14659a7d1": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Building_Large_2.fbx"
     ],
@@ -6793,6 +7339,9 @@
     "e25636464da7b96a346f89314e498099ce33d3b0e9b1f8d9cba3eee94b63fac3": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Building_Large_2.bin"
     ],
+    "e263874c4d8d37f0ce1462eaa4e1b40a3a1bf5c03c12aac0b0c1c87adb20cd10": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/21_Element_Lightning.mtl"
+    ],
     "e26837e42f583941cbc2f357fb81d7eb261cde1346fbd33e2bda248e60720a2c": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/wand.fbx"
     ],
@@ -6828,6 +7377,9 @@
     ],
     "e36ebc1f869dfe4226b98b8b55c930aec5a69404961f1e00c7ffab862535e0f8": [
       "PolyHaven_Terrain_PBR_Textures/earth_path_diff.jpg"
+    ],
+    "e38697fc893b8fa7ed729e601a62ac4927e2fc4eb6ab4764e216fbea67da46a1": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/0_CardBack.png"
     ],
     "e3e27fed8797b828b3bc74640c0e02bb544b314670e0ff06c87c5de714fdbcdf": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/HoleCover_90Half.bin"
@@ -6892,8 +7444,14 @@
     "e559d8f874c8b91de88480238a46e7fa0224d115ff3538a8d7a213d7e308b433": [
       "kenney_animated-characters-protagonists/Preview.png"
     ],
+    "e564ddf4ff08069a0d9d48f2ac54fe2156da7df4933adf2e11c89aec75b32b85": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/30_Wizard.mtl"
+    ],
     "e56c89d11bc481116e3f1e896b405519f57e37cc978224dadce839093b6f06dc": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Plain_4.fbx"
+    ],
+    "e56da864d19500d0ece1c6bbd07cb19f87ce3abb7c281efb5eb12e6f38e84ed5": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/8_LightningWizard.png"
     ],
     "e58091565ae792c4a6a0bae61a05bc08e51d7054bbc520341473cc8a7777197d": [
       "Stylized_Nature_MegaKit_Standard/OBJ/TwistedTree_3.mtl"
@@ -6928,6 +7486,9 @@
     "e6eb69e0da150e3f39f2f49209d74b0d47d8c4381b8e09352e6af904dca281f7": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Roof_RoundTiles_6x6.fbx"
     ],
+    "e6f45c9f58b4fd17c7e646a4f29654b5f702835dbf56c1303fd2f621b79126dd": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/2_TrenchcoatMushrooms.fbx"
+    ],
     "e701d824c588d4d4f3a3552f27332807f3d8c6b56633f7665a6ab53bff495467": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Sidewalk_Straight_3m_Stripe.fbx"
     ],
@@ -6942,6 +7503,9 @@
     ],
     "e71cd92792aeabca0dd1621556c54945dd97d154147790a5cb1afd75415a4e02": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/glTF (Godot-Unreal)/Modular Parts/Male_Ranger_Feet_Boots.gltf"
+    ],
+    "e74221a7763eb082838a6ce055dc41ecbaf7f953cf61969da212ebf8cb3e658b": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/1_Fireball.obj"
     ],
     "e75986c05c1071ca99b8810005aa6d69d575a529e38c7e77c519c592e16f264e": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/Rock_Medium_1.fbx"
@@ -7075,6 +7639,9 @@
     "ebcc2a51a754ce9db0ee5f16b663ebae44a202b51dd4b71e0c4643006607de5f": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Vine2.obj"
     ],
+    "ebddb91d433fb29d47e795c03e868e7f5b08e2d3e68cfe84cbfeb4b667e84a85": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/28_RollDice.bin"
+    ],
     "ebfe5caef6fb8498f84b8672e549327349541f69de6324b6e75fe484def4cf91": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Arms.bin"
     ],
@@ -7092,6 +7659,9 @@
     ],
     "ec478dab1c6421a4aefec4e8e1a684f7bd38bc1c031ef7ccc90d8c7faa2b6b20": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_Plaster_Long_L.obj"
+    ],
+    "ec67abe10791071f6272bf7bdd55c110a8f2196d9f609ae9e4b0198c391667fe": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/8_LightningWizard.fbx"
     ],
     "ec6fd5004514cb0515a7dc1065f474644d31698861597b32e1745945ffec71de": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/License_Standard.txt"
@@ -7134,6 +7704,9 @@
     ],
     "ed09822475829b7f70313157e83aabb333f0fdaae8e6420bb280f08ca46829dc": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Floor_Brick.obj"
+    ],
+    "ed0bdb13470004dd88b1ff0947dfc72f219d7babed04e893ad39196255daf430": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/1_Fireball.gltf"
     ],
     "ed6ca1d71cf97686eadf3631cab2e9f6bb54d80e42b0a0fbd7f0a12419837775": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/Unreal Normals/T_Imp_Normal_Unreal.png"
@@ -7192,6 +7765,9 @@
     "ef7be35c9cff259ce6aacee8dde65298e3564b2826bee6f7a4393d731556fa6a": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Roof_RoundTiles_8x8.fbx"
     ],
+    "ef93d3973ac11e540ddd42b9c49be7bff1b7f14fd018632f0d6816d6bc9aa1d8": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/30_Wizard.fbx"
+    ],
     "efb16bfa598c440a0aab217bae978b2c5928f4883e42d6a2b91767fe31dfe2a1": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Female_Ranger_Head_Hood.fbx"
     ],
@@ -7212,6 +7788,9 @@
     ],
     "f0676d282e7f5a927701699b48a6f561185628aa1227fe7161b5e3854da1cbd0": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/crossbow_1handed.fbx"
+    ],
+    "f0c10ad28ce81314742a2fa31b75e130e57b161305b81ebe33246096cf3298dc": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Preview.png"
     ],
     "f0c529811ed6d2fc5054e28d9499f0153280df47a223508157af8cddd2cb86c8": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Ornament_Horizontal.gltf"
@@ -7264,6 +7843,9 @@
     "f2641b72019ce496409a28772f9032b068c0b852d0117cdc64c0a0719fd8b145": [
       "Stylized_Nature_MegaKit_Standard/OBJ/DeadTree_1.obj"
     ],
+    "f264e6f4aeeb222643da259e1395e30531da3aa4295352a7f7241c5c7cace0ed": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/26_BloodRing.mtl"
+    ],
     "f270d908581df06e40add9ae094caab02193a24f29d477fd4912c384e72d9763": [
       "Vuena_CC0_Monsters_Owl_GLB/animals/animal_owl.glb"
     ],
@@ -7273,8 +7855,14 @@
     "f279bc0543d0344c2e28edbbd4e01df9095d1ed668d2bbc95f4f54b23ace91ad": [
       "Downtown_City_MegaKit_Standard/Textures/Unreal-Normals/T_Trim_Normal.png"
     ],
+    "f288432b52297de056f4d648417116a6c7f585155e635d4452ad2a083abe2bff": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/0_Card_Container.fbx"
+    ],
     "f2896dbea0bfba2b9ec34ea68a60cf322bb8a791232bc4ee6453a9ba90c20098": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/mug_full.obj"
+    ],
+    "f2ad540bdcb2e7f254ff20d1a9488681601918fec12a41490c396b0cffbf5957": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/5_Steal.bin"
     ],
     "f2b5605dad29ac88ba465dbde05b18475f91da34937250d897fb03d25c1a0e62": [
       "Stylized_Nature_MegaKit_Standard/OBJ/RockPath_Square_Wide.obj"
@@ -7308,6 +7896,9 @@
     ],
     "f3ab0c835b516c08ef6e42d7fc435fa08efb8fd14a03245ce97e900020ad5c8f": [
       "Stylized_Nature_MegaKit_Standard/glTF/RockPath_Square_Wide.gltf"
+    ],
+    "f3d28be24af4f515b1258a2921379b01380446b33ed0faa67d70e8aca014387c": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/9_Hypnosis.mtl"
     ],
     "f3dacef3243ccaaad7df2beb5c72574a38fb3eae45357e1b5e2b40200d51c375": [
       "Stylized_Nature_MegaKit_Standard/glTF/Pebble_Round_1.bin"
@@ -7503,6 +8094,9 @@
     "fa5e0b078b0af1953d053e09ba7aa194e702e6782598cd592f1f04999024a16e": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/FBX (Unity)/Modular Parts/Female_Ranger_Head_Hood.fbx"
     ],
+    "fa5f97b062d29e3c7b849cdbd0bd20d53c435fec869ff83525e0929f2ebe9e2a": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/29_Block.gltf"
+    ],
     "fa912f72d8ae847d6b93d06062d991c3b1f683ea7f98e18a423d57ba203d78f6": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Roof_2x2.fbx"
     ],
@@ -7535,6 +8129,9 @@
     ],
     "fb1d2ae668cc2761f9177110424e0c5c80a6698ef44f9cac642cb4a766d37883": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Prop_Crate.gltf"
+    ],
+    "fb4b280726d2ca067d93fe60051792bb0257fe22427500f08784132e29b47e39": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/0_Card_Back.mtl"
     ],
     "fb7061f2bf9fe850870b056431f8f66cd8fdeb443c90695c5efbcf1fe6876d53": [
       "Stylized_Nature_MegaKit_Standard/glTF/CommonTree_5.gltf"
@@ -7581,11 +8178,17 @@
     "fca8b33b1be66284d80b6098fa7af6d440359dd403a45dde268e926385c9e4ac": [
       "Stylized_Nature_MegaKit_Standard/glTF/RockPath_Square_Small_3.gltf"
     ],
+    "fcabe4416af80d7a34633f8f96273ad516ae536530082044fcb432eb528bcde3": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/10_Beehive.gltf"
+    ],
     "fccb1043cfa5fd3c00c228496702a2b2d6fe8848364b5292dd1f1d52045c35da": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Eyebrows_Female.fbx"
     ],
     "fce1c6ec64dacc5887c98dd6ced4b08737381c14927717ce7a49403d0d23a86e": [
       "Stylized_Nature_MegaKit_Standard/FBX/CommonTree_3.fbx"
+    ],
+    "fd018343a93b8d625a5882245454957427463cc514434163bb655bdf2d7b4bd3": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/6_King.fbx"
     ],
     "fd0ba8c323a56da8caf8347b2c1901f48189da4f9fd7b2e4c5dcb50d2bd47f85": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/Pebble_Square_3.fbx"
@@ -7624,6 +8227,9 @@
     "fe3544923b45cfb3fb99c8ef3c285d922fda8f08dc64aeb1dd6f5c9ef3a4c180": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Preview.jpg"
     ],
+    "fe443a725cfac51481d9896b91191dea9c477168da36f056e6a5829b08a50123": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/0_Card_Container.mtl"
+    ],
     "fe4c40e61284b264da4b366ae738d8e573afc2a536658bb4dedf2f1bdcc3d9b7": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Trim_Center.gltf"
     ],
@@ -7635,6 +8241,9 @@
     ],
     "fe60ec103e17295503ed9848876ea96fe297d7104e4266702f36816ec18a73e1": [
       "kenney_animated-characters-protagonists/Models/GLB format/character-feminine.glb"
+    ],
+    "feba951e7cf5cdb1a46cd546724958717667d94e2891ef7368cf87acde84bd6c": [
+      "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/17_Rebirth.gltf"
     ],
     "ff3f269d16ec6ff98f3740a99e6ee2479d7ba449a55fe8ad5513c2ae11368a45": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_Only.fbx"
