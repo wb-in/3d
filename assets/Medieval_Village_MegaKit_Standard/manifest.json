@@ -249,7 +249,7 @@
   ],
   "totalOriginalFiles": 936,
   "totalOriginalBytes": 174347235,
-  "totalChunkFiles": 239,
+  "totalChunkFiles": 762,
   "files": [
     {
       "originalPath": "Medieval Village MegaKit[Standard]/FBX/Balcony_Cross_Corner.fbx",
@@ -2227,9 +2227,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 7549964
+      "bundleOffset": 7549964,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Straight.obj",
@@ -2249,9 +2250,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 7558311
+      "bundleOffset": 7558311,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Balcony_Simple_Corner.obj",
@@ -2271,9 +2273,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 7647715
+      "bundleOffset": 7647715,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Balcony_Simple_Straight.obj",
@@ -2315,9 +2318,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 7864210
+      "bundleOffset": 7864210,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Corner_ExteriorWide_Wood.obj",
@@ -2337,9 +2341,10 @@
       "sha256": "d99605c254a614384efe607f21854d6ed2d9810b6feb8dc5f3b2cb7138ecd0f6",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 7867322
+      "bundleOffset": 7867322,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Corner_ExteriorWide_Brick.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Corner_Exterior_Brick.obj",
@@ -2359,9 +2364,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 8050794
+      "bundleOffset": 8050794,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Corner_Exterior_TopDown.obj",
@@ -2381,9 +2387,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 8052833
+      "bundleOffset": 8052833,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Corner_Exterior_TopOnly.obj",
@@ -2403,9 +2410,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 8054257
+      "bundleOffset": 8054257,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Corner_Exterior_Wood.obj",
@@ -2425,9 +2433,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 8055784
+      "bundleOffset": 8055784,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Corner_Interior_Big.obj",
@@ -2447,9 +2456,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 8057977
+      "bundleOffset": 8057977,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Corner_Interior_Small.obj",
@@ -2469,9 +2479,10 @@
       "sha256": "d99605c254a614384efe607f21854d6ed2d9810b6feb8dc5f3b2cb7138ecd0f6",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 8059506
+      "bundleOffset": 8059506,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Corner_ExteriorWide_Brick.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/DoorFrame_Flat_Brick.obj",
@@ -2491,9 +2502,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 8169963
+      "bundleOffset": 8169963,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/DoorFrame_Flat_WoodDark.obj",
@@ -2513,9 +2525,10 @@
       "sha256": "d99605c254a614384efe607f21854d6ed2d9810b6feb8dc5f3b2cb7138ecd0f6",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 8174186
+      "bundleOffset": 8174186,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Corner_ExteriorWide_Brick.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/DoorFrame_Round_Brick.obj",
@@ -2535,9 +2548,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 8291434
+      "bundleOffset": 8291434,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/DoorFrame_Round_WoodDark.obj",
@@ -2579,9 +2593,10 @@
       "sha256": "74b13678a8ebf3843ea7ea9ca7aaf99be3299a91f1861f63ee6aa35a7b17ba4c",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 8331882
+      "bundleOffset": 8331882,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Door_1_Flat.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Door_1_Round.obj",
@@ -2623,9 +2638,10 @@
       "sha256": "c7fed79137acfc0c7e21b6f7ab58cd9756173d1a5f06a451fea5cdca15f471fa",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 8629576
+      "bundleOffset": 8629576,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Door_2_Flat.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Door_2_Round.obj",
@@ -2645,9 +2661,10 @@
       "sha256": "c7fed79137acfc0c7e21b6f7ab58cd9756173d1a5f06a451fea5cdca15f471fa",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 8906365
+      "bundleOffset": 8906365,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Door_2_Flat.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Door_4_Flat.obj",
@@ -2667,9 +2684,10 @@
       "sha256": "c7fed79137acfc0c7e21b6f7ab58cd9756173d1a5f06a451fea5cdca15f471fa",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 8978255
+      "bundleOffset": 8978255,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Door_2_Flat.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Door_4_Round.obj",
@@ -2689,9 +2707,10 @@
       "sha256": "c7fed79137acfc0c7e21b6f7ab58cd9756173d1a5f06a451fea5cdca15f471fa",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9060803
+      "bundleOffset": 9060803,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Door_2_Flat.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Door_8_Flat.obj",
@@ -2711,9 +2730,10 @@
       "sha256": "c7fed79137acfc0c7e21b6f7ab58cd9756173d1a5f06a451fea5cdca15f471fa",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9120723
+      "bundleOffset": 9120723,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Door_2_Flat.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Door_8_Round.obj",
@@ -2799,9 +2819,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9195696
+      "bundleOffset": 9195696,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Floor_WoodDark.obj",
@@ -2821,9 +2842,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9198562
+      "bundleOffset": 9198562,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Floor_WoodDark_Half1.obj",
@@ -2843,9 +2865,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9201724
+      "bundleOffset": 9201724,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Floor_WoodDark_Half2.obj",
@@ -2865,9 +2888,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9204869
+      "bundleOffset": 9204869,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Floor_WoodDark_Half3.obj",
@@ -2887,9 +2911,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9206829
+      "bundleOffset": 9206829,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Floor_WoodDark_OverhangCorner.obj",
@@ -2909,9 +2934,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9209159
+      "bundleOffset": 9209159,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Floor_WoodDark_OverhangCorner2.obj",
@@ -2931,9 +2957,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9212281
+      "bundleOffset": 9212281,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Floor_WoodLight.obj",
@@ -2953,9 +2980,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9215149
+      "bundleOffset": 9215149,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Floor_WoodLight_OverhangCorner.obj",
@@ -2975,9 +3003,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9217481
+      "bundleOffset": 9217481,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Floor_WoodLight_OverhangCorner2.obj",
@@ -2997,9 +3026,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9220605
+      "bundleOffset": 9220605,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/HoleCover_90Angle.obj",
@@ -3019,9 +3049,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9222370
+      "bundleOffset": 9222370,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/HoleCover_90Half.obj",
@@ -3041,9 +3072,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9224158
+      "bundleOffset": 9224158,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/HoleCover_90Stairs.obj",
@@ -3063,9 +3095,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9226060
+      "bundleOffset": 9226060,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/HoleCover_Straight.obj",
@@ -3085,9 +3118,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9227587
+      "bundleOffset": 9227587,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/HoleCover_StraightHalf.obj",
@@ -3129,9 +3163,10 @@
       "sha256": "84e63ae6c6b95823cd1efc04e44bc7b56596c7a1b820a64a8f5dcc3ad43a468d",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9256236
+      "bundleOffset": 9256236,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner_Front.obj",
@@ -3151,9 +3186,10 @@
       "sha256": "84e63ae6c6b95823cd1efc04e44bc7b56596c7a1b820a64a8f5dcc3ad43a468d",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9265591
+      "bundleOffset": 9265591,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Long.obj",
@@ -3173,9 +3209,10 @@
       "sha256": "84e63ae6c6b95823cd1efc04e44bc7b56596c7a1b820a64a8f5dcc3ad43a468d",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9280447
+      "bundleOffset": 9280447,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Short.obj",
@@ -3195,9 +3232,10 @@
       "sha256": "84e63ae6c6b95823cd1efc04e44bc7b56596c7a1b820a64a8f5dcc3ad43a468d",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9296189
+      "bundleOffset": 9296189,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Overhang_RoofIncline_Plaster.obj",
@@ -3239,9 +3277,10 @@
       "sha256": "84e63ae6c6b95823cd1efc04e44bc7b56596c7a1b820a64a8f5dcc3ad43a468d",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9303146
+      "bundleOffset": 9303146,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Overhang_Roof_Plaster.obj",
@@ -3261,9 +3300,10 @@
       "sha256": "e26b9a66e0a8c70bfbfa4defba28350b1e8c297c754c30e9b20d82cf8000c46b",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9306506
+      "bundleOffset": 9306506,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_RoofIncline_UnevenBricks.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Overhang_Roof_UnevenBricks.obj",
@@ -3283,9 +3323,10 @@
       "sha256": "84e63ae6c6b95823cd1efc04e44bc7b56596c7a1b820a64a8f5dcc3ad43a468d",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9310001
+      "bundleOffset": 9310001,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_Plaster_Long_L.obj",
@@ -3305,9 +3346,10 @@
       "sha256": "84e63ae6c6b95823cd1efc04e44bc7b56596c7a1b820a64a8f5dcc3ad43a468d",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9331010
+      "bundleOffset": 9331010,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_Plaster_Long_R.obj",
@@ -3327,9 +3369,10 @@
       "sha256": "84e63ae6c6b95823cd1efc04e44bc7b56596c7a1b820a64a8f5dcc3ad43a468d",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9351770
+      "bundleOffset": 9351770,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_Plaster_Short_L.obj",
@@ -3349,9 +3392,10 @@
       "sha256": "84e63ae6c6b95823cd1efc04e44bc7b56596c7a1b820a64a8f5dcc3ad43a468d",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9371006
+      "bundleOffset": 9371006,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_Plaster_Short_R.obj",
@@ -3393,9 +3437,10 @@
       "sha256": "2632a4b078b360a8e39a45a80783eb3bbc225e2a92b9ed00d4e43d0f218f9fe0",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9409856
+      "bundleOffset": 9409856,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_UnevenBrick_Long_L.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_UnevenBrick_Long_R.obj",
@@ -3415,9 +3460,10 @@
       "sha256": "2632a4b078b360a8e39a45a80783eb3bbc225e2a92b9ed00d4e43d0f218f9fe0",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9429470
+      "bundleOffset": 9429470,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_UnevenBrick_Long_L.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_UnevenBrick_Short_L.obj",
@@ -3437,9 +3483,10 @@
       "sha256": "2632a4b078b360a8e39a45a80783eb3bbc225e2a92b9ed00d4e43d0f218f9fe0",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9448872
+      "bundleOffset": 9448872,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_UnevenBrick_Long_L.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_UnevenBrick_Short_R.obj",
@@ -3459,9 +3506,10 @@
       "sha256": "2632a4b078b360a8e39a45a80783eb3bbc225e2a92b9ed00d4e43d0f218f9fe0",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9468057
+      "bundleOffset": 9468057,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_UnevenBrick_Long_L.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Overhang_UnevenBrick_Corner.obj",
@@ -3481,9 +3529,10 @@
       "sha256": "2632a4b078b360a8e39a45a80783eb3bbc225e2a92b9ed00d4e43d0f218f9fe0",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9495018
+      "bundleOffset": 9495018,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_UnevenBrick_Long_L.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Overhang_UnevenBrick_Corner_Front.obj",
@@ -3503,9 +3552,10 @@
       "sha256": "2632a4b078b360a8e39a45a80783eb3bbc225e2a92b9ed00d4e43d0f218f9fe0",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9500065
+      "bundleOffset": 9500065,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_UnevenBrick_Long_L.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Overhang_UnevenBrick_Long.obj",
@@ -3525,9 +3575,10 @@
       "sha256": "2632a4b078b360a8e39a45a80783eb3bbc225e2a92b9ed00d4e43d0f218f9fe0",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9515048
+      "bundleOffset": 9515048,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_UnevenBrick_Long_L.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Overhang_UnevenBrick_Short.obj",
@@ -3547,9 +3598,10 @@
       "sha256": "d99605c254a614384efe607f21854d6ed2d9810b6feb8dc5f3b2cb7138ecd0f6",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9530938
+      "bundleOffset": 9530938,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Corner_ExteriorWide_Brick.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Prop_Brick1.obj",
@@ -3569,9 +3621,10 @@
       "sha256": "d99605c254a614384efe607f21854d6ed2d9810b6feb8dc5f3b2cb7138ecd0f6",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9538444
+      "bundleOffset": 9538444,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Corner_ExteriorWide_Brick.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Prop_Brick2.obj",
@@ -3591,9 +3644,10 @@
       "sha256": "d99605c254a614384efe607f21854d6ed2d9810b6feb8dc5f3b2cb7138ecd0f6",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9545172
+      "bundleOffset": 9545172,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Corner_ExteriorWide_Brick.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Prop_Brick3.obj",
@@ -3613,9 +3667,10 @@
       "sha256": "d99605c254a614384efe607f21854d6ed2d9810b6feb8dc5f3b2cb7138ecd0f6",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9553981
+      "bundleOffset": 9553981,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Corner_ExteriorWide_Brick.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Prop_Brick4.obj",
@@ -3657,9 +3712,10 @@
       "sha256": "9c27ab893b0106e54ea517dbe36799d192cce6052112e4bee4bac4e727191d4d",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9603836
+      "bundleOffset": 9603836,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Floor_UnevenBrick.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Prop_Chimney2.obj",
@@ -3679,9 +3735,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9613473
+      "bundleOffset": 9613473,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Prop_Crate.obj",
@@ -3701,9 +3758,10 @@
       "sha256": "d99605c254a614384efe607f21854d6ed2d9810b6feb8dc5f3b2cb7138ecd0f6",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9626554
+      "bundleOffset": 9626554,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Corner_ExteriorWide_Brick.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Prop_ExteriorBorder_Corner.obj",
@@ -3723,9 +3781,10 @@
       "sha256": "d99605c254a614384efe607f21854d6ed2d9810b6feb8dc5f3b2cb7138ecd0f6",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9628651
+      "bundleOffset": 9628651,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Corner_ExteriorWide_Brick.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Prop_ExteriorBorder_Straight1.obj",
@@ -3745,9 +3804,10 @@
       "sha256": "d99605c254a614384efe607f21854d6ed2d9810b6feb8dc5f3b2cb7138ecd0f6",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9630495
+      "bundleOffset": 9630495,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Corner_ExteriorWide_Brick.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Prop_ExteriorBorder_Straight2.obj",
@@ -3789,9 +3849,10 @@
       "sha256": "15b5a3392c06c044e47e03e0ede1d75c7a53a05b011ac72c4638a8fed8543263",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9844502
+      "bundleOffset": 9844502,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_MetalFence_Ornament.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Prop_MetalFence_Simple.obj",
@@ -3811,9 +3872,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9961430
+      "bundleOffset": 9961430,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Prop_Support.obj",
@@ -3855,9 +3917,10 @@
       "sha256": "c23e77147615dfbae7b2cb178e885ec9106ff0df71dc6da5052b4d9d123fca13",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9973835
+      "bundleOffset": 9973835,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Vine1.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Prop_Vine2.obj",
@@ -3877,9 +3940,10 @@
       "sha256": "c23e77147615dfbae7b2cb178e885ec9106ff0df71dc6da5052b4d9d123fca13",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9979772
+      "bundleOffset": 9979772,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Vine1.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Prop_Vine4.obj",
@@ -3899,9 +3963,10 @@
       "sha256": "c23e77147615dfbae7b2cb178e885ec9106ff0df71dc6da5052b4d9d123fca13",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9984081
+      "bundleOffset": 9984081,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Vine1.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Prop_Vine5.obj",
@@ -3921,9 +3986,10 @@
       "sha256": "c23e77147615dfbae7b2cb178e885ec9106ff0df71dc6da5052b4d9d123fca13",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 9997952
+      "bundleOffset": 9997952,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Vine1.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Prop_Vine6.obj",
@@ -3943,9 +4009,10 @@
       "sha256": "c23e77147615dfbae7b2cb178e885ec9106ff0df71dc6da5052b4d9d123fca13",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 10010628
+      "bundleOffset": 10010628,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Vine1.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Prop_Vine9.obj",
@@ -3987,9 +4054,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 10109161
+      "bundleOffset": 10109161,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Prop_WoodenFence_Extension1.obj",
@@ -4009,9 +4077,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 10112202
+      "bundleOffset": 10112202,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Prop_WoodenFence_Extension2.obj",
@@ -4031,9 +4100,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 10115032
+      "bundleOffset": 10115032,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Prop_WoodenFence_Single.obj",
@@ -4097,9 +4167,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 10242136
+      "bundleOffset": 10242136,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_FrontSupports.obj",
@@ -4119,9 +4190,10 @@
       "sha256": "84e63ae6c6b95823cd1efc04e44bc7b56596c7a1b820a64a8f5dcc3ad43a468d",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 10246601
+      "bundleOffset": 10246601,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_Front_Brick2.obj",
@@ -4141,9 +4213,10 @@
       "sha256": "84e63ae6c6b95823cd1efc04e44bc7b56596c7a1b820a64a8f5dcc3ad43a468d",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 10252969
+      "bundleOffset": 10252969,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_Front_Brick4.obj",
@@ -4163,9 +4236,10 @@
       "sha256": "84e63ae6c6b95823cd1efc04e44bc7b56596c7a1b820a64a8f5dcc3ad43a468d",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 10269808
+      "bundleOffset": 10269808,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_Front_Brick4_Half_L.obj",
@@ -4185,9 +4259,10 @@
       "sha256": "84e63ae6c6b95823cd1efc04e44bc7b56596c7a1b820a64a8f5dcc3ad43a468d",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 10280997
+      "bundleOffset": 10280997,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_Front_Brick4_Half_R.obj",
@@ -4207,9 +4282,10 @@
       "sha256": "84e63ae6c6b95823cd1efc04e44bc7b56596c7a1b820a64a8f5dcc3ad43a468d",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 10292502
+      "bundleOffset": 10292502,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_Front_Brick6.obj",
@@ -4229,9 +4305,10 @@
       "sha256": "84e63ae6c6b95823cd1efc04e44bc7b56596c7a1b820a64a8f5dcc3ad43a468d",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 10313435
+      "bundleOffset": 10313435,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_Front_Brick6_Half_L.obj",
@@ -4251,9 +4328,10 @@
       "sha256": "84e63ae6c6b95823cd1efc04e44bc7b56596c7a1b820a64a8f5dcc3ad43a468d",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 10327101
+      "bundleOffset": 10327101,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_Front_Brick6_Half_R.obj",
@@ -4273,9 +4351,10 @@
       "sha256": "84e63ae6c6b95823cd1efc04e44bc7b56596c7a1b820a64a8f5dcc3ad43a468d",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 10340638
+      "bundleOffset": 10340638,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_Front_Brick8.obj",
@@ -4295,9 +4374,10 @@
       "sha256": "84e63ae6c6b95823cd1efc04e44bc7b56596c7a1b820a64a8f5dcc3ad43a468d",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 10362871
+      "bundleOffset": 10362871,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_Front_Brick8_Half_L.obj",
@@ -4317,9 +4397,10 @@
       "sha256": "84e63ae6c6b95823cd1efc04e44bc7b56596c7a1b820a64a8f5dcc3ad43a468d",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 10377299
+      "bundleOffset": 10377299,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_Front_Brick8_Half_R.obj",
@@ -4339,9 +4420,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 10391581
+      "bundleOffset": 10391581,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_Log.obj",
@@ -4383,9 +4465,10 @@
       "sha256": "22829fc04111958f6b5618f16ee5f83db8c4566ee31b1b09389319857a6d3099",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 10410427
+      "bundleOffset": 10410427,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_2x4_RoundTile.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_RoundTile_2x1.obj",
@@ -4405,9 +4488,10 @@
       "sha256": "22829fc04111958f6b5618f16ee5f83db8c4566ee31b1b09389319857a6d3099",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 10449416
+      "bundleOffset": 10449416,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_2x4_RoundTile.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_RoundTile_2x1_Long.obj",
@@ -4427,9 +4511,10 @@
       "sha256": "22829fc04111958f6b5618f16ee5f83db8c4566ee31b1b09389319857a6d3099",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 10489773
+      "bundleOffset": 10489773,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_2x4_RoundTile.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_RoundTiles_4x4.obj",
@@ -4449,9 +4534,10 @@
       "sha256": "22829fc04111958f6b5618f16ee5f83db8c4566ee31b1b09389319857a6d3099",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 10594873
+      "bundleOffset": 10594873,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_2x4_RoundTile.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_RoundTiles_4x6.obj",
@@ -4471,9 +4557,10 @@
       "sha256": "22829fc04111958f6b5618f16ee5f83db8c4566ee31b1b09389319857a6d3099",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 10728193
+      "bundleOffset": 10728193,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_2x4_RoundTile.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_RoundTiles_4x8.obj",
@@ -4493,9 +4580,10 @@
       "sha256": "22829fc04111958f6b5618f16ee5f83db8c4566ee31b1b09389319857a6d3099",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 10891209
+      "bundleOffset": 10891209,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_2x4_RoundTile.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_RoundTiles_6x10.obj",
@@ -4515,9 +4603,10 @@
       "sha256": "22829fc04111958f6b5618f16ee5f83db8c4566ee31b1b09389319857a6d3099",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 11117991
+      "bundleOffset": 11117991,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_2x4_RoundTile.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_RoundTiles_6x12.obj",
@@ -4537,9 +4626,10 @@
       "sha256": "22829fc04111958f6b5618f16ee5f83db8c4566ee31b1b09389319857a6d3099",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 11377699
+      "bundleOffset": 11377699,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_2x4_RoundTile.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_RoundTiles_6x14.obj",
@@ -4559,9 +4649,10 @@
       "sha256": "22829fc04111958f6b5618f16ee5f83db8c4566ee31b1b09389319857a6d3099",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 11661399
+      "bundleOffset": 11661399,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_2x4_RoundTile.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_RoundTiles_6x4.obj",
@@ -4581,9 +4672,10 @@
       "sha256": "22829fc04111958f6b5618f16ee5f83db8c4566ee31b1b09389319857a6d3099",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 11775660
+      "bundleOffset": 11775660,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_2x4_RoundTile.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_RoundTiles_6x6.obj",
@@ -4603,9 +4695,10 @@
       "sha256": "22829fc04111958f6b5618f16ee5f83db8c4566ee31b1b09389319857a6d3099",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 11946708
+      "bundleOffset": 11946708,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_2x4_RoundTile.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_RoundTiles_6x8.obj",
@@ -4625,9 +4718,10 @@
       "sha256": "22829fc04111958f6b5618f16ee5f83db8c4566ee31b1b09389319857a6d3099",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 12143527
+      "bundleOffset": 12143527,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_2x4_RoundTile.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_RoundTiles_8x10.obj",
@@ -4647,9 +4741,10 @@
       "sha256": "22829fc04111958f6b5618f16ee5f83db8c4566ee31b1b09389319857a6d3099",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 12386137
+      "bundleOffset": 12386137,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_2x4_RoundTile.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_RoundTiles_8x12.obj",
@@ -4669,9 +4764,10 @@
       "sha256": "22829fc04111958f6b5618f16ee5f83db8c4566ee31b1b09389319857a6d3099",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 12718312
+      "bundleOffset": 12718312,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_2x4_RoundTile.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_RoundTiles_8x14.obj",
@@ -4691,9 +4787,10 @@
       "sha256": "22829fc04111958f6b5618f16ee5f83db8c4566ee31b1b09389319857a6d3099",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13003191
+      "bundleOffset": 13003191,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_2x4_RoundTile.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_RoundTiles_8x8.obj",
@@ -4713,9 +4810,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13210097
+      "bundleOffset": 13210097,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_Support2.obj",
@@ -4779,9 +4877,10 @@
       "sha256": "679a273fcdd1a2b07e21e9f48414a72bc6082f903e662d70dc9120c5d112c96c",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13482063
+      "bundleOffset": 13482063,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_Wooden_2x1.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_Wooden_2x1_Center.obj",
@@ -4801,9 +4900,10 @@
       "sha256": "679a273fcdd1a2b07e21e9f48414a72bc6082f903e662d70dc9120c5d112c96c",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13486804
+      "bundleOffset": 13486804,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_Wooden_2x1.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_Wooden_2x1_Center_Mirror.obj",
@@ -4823,9 +4923,10 @@
       "sha256": "679a273fcdd1a2b07e21e9f48414a72bc6082f903e662d70dc9120c5d112c96c",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13491576
+      "bundleOffset": 13491576,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_Wooden_2x1.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_Wooden_2x1_Corner.obj",
@@ -4845,9 +4946,10 @@
       "sha256": "679a273fcdd1a2b07e21e9f48414a72bc6082f903e662d70dc9120c5d112c96c",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13500117
+      "bundleOffset": 13500117,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_Wooden_2x1.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_Wooden_2x1_L.obj",
@@ -4867,9 +4969,10 @@
       "sha256": "679a273fcdd1a2b07e21e9f48414a72bc6082f903e662d70dc9120c5d112c96c",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13512856
+      "bundleOffset": 13512856,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_Wooden_2x1.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_Wooden_2x1_Middle.obj",
@@ -4889,9 +4992,10 @@
       "sha256": "679a273fcdd1a2b07e21e9f48414a72bc6082f903e662d70dc9120c5d112c96c",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13515852
+      "bundleOffset": 13515852,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_Wooden_2x1.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Roof_Wooden_2x1_R.obj",
@@ -4911,9 +5015,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13528530
+      "bundleOffset": 13528530,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Stair_Interior_Rails.obj",
@@ -4933,9 +5038,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13654862
+      "bundleOffset": 13654862,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Stair_Interior_Simple.obj",
@@ -4955,9 +5061,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13666396
+      "bundleOffset": 13666396,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Stair_Interior_Solid.obj",
@@ -4977,9 +5084,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13689951
+      "bundleOffset": 13689951,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Stair_Interior_SolidExtended.obj",
@@ -4999,9 +5107,10 @@
       "sha256": "036f29d96f5e0c1dedf58e5a5c957d786e0a9a7a53356a9b903c7f53d51b85f1",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13717312
+      "bundleOffset": 13717312,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Chimney.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_NoFirstStep.obj",
@@ -5021,9 +5130,10 @@
       "sha256": "036f29d96f5e0c1dedf58e5a5c957d786e0a9a7a53356a9b903c7f53d51b85f1",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13722810
+      "bundleOffset": 13722810,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Chimney.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_Platform.obj",
@@ -5043,9 +5153,10 @@
       "sha256": "036f29d96f5e0c1dedf58e5a5c957d786e0a9a7a53356a9b903c7f53d51b85f1",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13726593
+      "bundleOffset": 13726593,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Chimney.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_Platform45.obj",
@@ -5065,9 +5176,10 @@
       "sha256": "036f29d96f5e0c1dedf58e5a5c957d786e0a9a7a53356a9b903c7f53d51b85f1",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13731436
+      "bundleOffset": 13731436,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Chimney.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_Platform45Clean.obj",
@@ -5087,9 +5199,10 @@
       "sha256": "036f29d96f5e0c1dedf58e5a5c957d786e0a9a7a53356a9b903c7f53d51b85f1",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13735631
+      "bundleOffset": 13735631,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Chimney.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_PlatformU.obj",
@@ -5109,9 +5222,10 @@
       "sha256": "036f29d96f5e0c1dedf58e5a5c957d786e0a9a7a53356a9b903c7f53d51b85f1",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13740834
+      "bundleOffset": 13740834,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Chimney.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_SidePlatform.obj",
@@ -5131,9 +5245,10 @@
       "sha256": "c7458fe450f3845bc8c19519724dcb979c2a717043ab4cdd46e367852dca5490",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13744448
+      "bundleOffset": 13744448,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Floor_Brick.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_Sides.obj",
@@ -5153,9 +5268,10 @@
       "sha256": "c7458fe450f3845bc8c19519724dcb979c2a717043ab4cdd46e367852dca5490",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13746352
+      "bundleOffset": 13746352,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Floor_Brick.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_Sides45.obj",
@@ -5175,9 +5291,10 @@
       "sha256": "c7458fe450f3845bc8c19519724dcb979c2a717043ab4cdd46e367852dca5490",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13748937
+      "bundleOffset": 13748937,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Floor_Brick.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_SidesU.obj",
@@ -5197,9 +5314,10 @@
       "sha256": "c7458fe450f3845bc8c19519724dcb979c2a717043ab4cdd46e367852dca5490",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13752640
+      "bundleOffset": 13752640,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Floor_Brick.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_SingleSide.obj",
@@ -5219,9 +5337,10 @@
       "sha256": "c7458fe450f3845bc8c19519724dcb979c2a717043ab4cdd46e367852dca5490",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13754340
+      "bundleOffset": 13754340,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Floor_Brick.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_SingleSideThick.obj",
@@ -5241,9 +5360,10 @@
       "sha256": "036f29d96f5e0c1dedf58e5a5c957d786e0a9a7a53356a9b903c7f53d51b85f1",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13756046
+      "bundleOffset": 13756046,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Chimney.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_Straight.obj",
@@ -5263,9 +5383,10 @@
       "sha256": "036f29d96f5e0c1dedf58e5a5c957d786e0a9a7a53356a9b903c7f53d51b85f1",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13762106
+      "bundleOffset": 13762106,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Chimney.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_Straight_Center.obj",
@@ -5285,9 +5406,10 @@
       "sha256": "036f29d96f5e0c1dedf58e5a5c957d786e0a9a7a53356a9b903c7f53d51b85f1",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13767223
+      "bundleOffset": 13767223,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Chimney.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_Straight_L.obj",
@@ -5307,9 +5429,10 @@
       "sha256": "036f29d96f5e0c1dedf58e5a5c957d786e0a9a7a53356a9b903c7f53d51b85f1",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13772974
+      "bundleOffset": 13772974,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Chimney.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_Straight_R.obj",
@@ -5329,9 +5452,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13778719
+      "bundleOffset": 13778719,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Wall_Arch.obj",
@@ -5351,9 +5475,10 @@
       "sha256": "1caff2a3f932e7de2e4d4f4d9c06d5fb5b849610e665c2cb8ce7162de9034c66",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13790084
+      "bundleOffset": 13790084,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Cross_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Wall_BottomCover.obj",
@@ -5395,9 +5520,10 @@
       "sha256": "65b6bf73008420174881300027c7fbdc92906e1aaa9a34ce64a8fb1c57d7dbbf",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13801209
+      "bundleOffset": 13801209,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_Door_Flat.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_Door_Round.obj",
@@ -5417,9 +5543,10 @@
       "sha256": "65b6bf73008420174881300027c7fbdc92906e1aaa9a34ce64a8fb1c57d7dbbf",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13812124
+      "bundleOffset": 13812124,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_Door_Flat.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_Door_RoundInset.obj",
@@ -5439,9 +5566,10 @@
       "sha256": "84e63ae6c6b95823cd1efc04e44bc7b56596c7a1b820a64a8f5dcc3ad43a468d",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13826843
+      "bundleOffset": 13826843,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_Straight.obj",
@@ -5483,9 +5611,10 @@
       "sha256": "a96d1cb0b9b9e5873212837381e711a5040fa6d8472cc59f5539721bdc79fd35",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13840177
+      "bundleOffset": 13840177,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_Straight_Base.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_Straight_L.obj",
@@ -5505,9 +5634,10 @@
       "sha256": "a96d1cb0b9b9e5873212837381e711a5040fa6d8472cc59f5539721bdc79fd35",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13846867
+      "bundleOffset": 13846867,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_Straight_Base.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_Straight_R.obj",
@@ -5527,9 +5657,10 @@
       "sha256": "a96d1cb0b9b9e5873212837381e711a5040fa6d8472cc59f5539721bdc79fd35",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13853557
+      "bundleOffset": 13853557,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_Straight_Base.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_Window_Thin_Round.obj",
@@ -5549,9 +5680,10 @@
       "sha256": "a96d1cb0b9b9e5873212837381e711a5040fa6d8472cc59f5539721bdc79fd35",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13866126
+      "bundleOffset": 13866126,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_Straight_Base.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_Window_Wide_Flat.obj",
@@ -5571,9 +5703,10 @@
       "sha256": "84e63ae6c6b95823cd1efc04e44bc7b56596c7a1b820a64a8f5dcc3ad43a468d",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13873997
+      "bundleOffset": 13873997,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_Window_Wide_Flat2.obj",
@@ -5593,9 +5726,10 @@
       "sha256": "a96d1cb0b9b9e5873212837381e711a5040fa6d8472cc59f5539721bdc79fd35",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13883659
+      "bundleOffset": 13883659,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_Straight_Base.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_Window_Wide_Round.obj",
@@ -5615,9 +5749,10 @@
       "sha256": "84e63ae6c6b95823cd1efc04e44bc7b56596c7a1b820a64a8f5dcc3ad43a468d",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13893540
+      "bundleOffset": 13893540,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_WoodGrid.obj",
@@ -5637,9 +5772,10 @@
       "sha256": "2632a4b078b360a8e39a45a80783eb3bbc225e2a92b9ed00d4e43d0f218f9fe0",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13909332
+      "bundleOffset": 13909332,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_UnevenBrick_Long_L.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Wall_UnevenBrick_Door_Flat.obj",
@@ -5659,9 +5795,10 @@
       "sha256": "2632a4b078b360a8e39a45a80783eb3bbc225e2a92b9ed00d4e43d0f218f9fe0",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13916211
+      "bundleOffset": 13916211,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_UnevenBrick_Long_L.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Wall_UnevenBrick_Door_Round.obj",
@@ -5681,9 +5818,10 @@
       "sha256": "2632a4b078b360a8e39a45a80783eb3bbc225e2a92b9ed00d4e43d0f218f9fe0",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13926599
+      "bundleOffset": 13926599,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_UnevenBrick_Long_L.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Wall_UnevenBrick_Straight.obj",
@@ -5703,9 +5841,10 @@
       "sha256": "2632a4b078b360a8e39a45a80783eb3bbc225e2a92b9ed00d4e43d0f218f9fe0",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13932206
+      "bundleOffset": 13932206,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_UnevenBrick_Long_L.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Wall_UnevenBrick_Window_Thin_Round.obj",
@@ -5725,9 +5864,10 @@
       "sha256": "2632a4b078b360a8e39a45a80783eb3bbc225e2a92b9ed00d4e43d0f218f9fe0",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13944299
+      "bundleOffset": 13944299,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_UnevenBrick_Long_L.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Wall_UnevenBrick_Window_Wide_Flat.obj",
@@ -5747,9 +5887,10 @@
       "sha256": "2632a4b078b360a8e39a45a80783eb3bbc225e2a92b9ed00d4e43d0f218f9fe0",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13951828
+      "bundleOffset": 13951828,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_UnevenBrick_Long_L.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Wall_UnevenBrick_Window_Wide_Round.obj",
@@ -5769,9 +5910,10 @@
       "sha256": "ea59c29633f4f1757e44ce167b79188d96d0893aba01d14bf5cc0c948ed7a8d9",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13961313
+      "bundleOffset": 13961313,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Wagon.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/WindowShutters_Thin_Flat_Closed.obj",
@@ -5791,9 +5933,10 @@
       "sha256": "ea59c29633f4f1757e44ce167b79188d96d0893aba01d14bf5cc0c948ed7a8d9",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13968384
+      "bundleOffset": 13968384,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Wagon.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/WindowShutters_Thin_Flat_Open.obj",
@@ -5813,9 +5956,10 @@
       "sha256": "ea59c29633f4f1757e44ce167b79188d96d0893aba01d14bf5cc0c948ed7a8d9",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13975570
+      "bundleOffset": 13975570,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Wagon.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/WindowShutters_Thin_Round_Closed.obj",
@@ -5835,9 +5979,10 @@
       "sha256": "ea59c29633f4f1757e44ce167b79188d96d0893aba01d14bf5cc0c948ed7a8d9",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13983740
+      "bundleOffset": 13983740,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Wagon.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/WindowShutters_Thin_Round_Open.obj",
@@ -5857,9 +6002,10 @@
       "sha256": "ea59c29633f4f1757e44ce167b79188d96d0893aba01d14bf5cc0c948ed7a8d9",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13991990
+      "bundleOffset": 13991990,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Wagon.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/WindowShutters_Wide_Flat_Closed.obj",
@@ -5879,9 +6025,10 @@
       "sha256": "ea59c29633f4f1757e44ce167b79188d96d0893aba01d14bf5cc0c948ed7a8d9",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 13999370
+      "bundleOffset": 13999370,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Wagon.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/WindowShutters_Wide_Flat_Open.obj",
@@ -5901,9 +6048,10 @@
       "sha256": "ea59c29633f4f1757e44ce167b79188d96d0893aba01d14bf5cc0c948ed7a8d9",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 14006873
+      "bundleOffset": 14006873,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Wagon.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/WindowShutters_Wide_Round_Closed.obj",
@@ -5923,9 +6071,10 @@
       "sha256": "ea59c29633f4f1757e44ce167b79188d96d0893aba01d14bf5cc0c948ed7a8d9",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 14015528
+      "bundleOffset": 14015528,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Wagon.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/WindowShutters_Wide_Round_Open.obj",
@@ -5945,9 +6094,10 @@
       "sha256": "679a273fcdd1a2b07e21e9f48414a72bc6082f903e662d70dc9120c5d112c96c",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 14024303
+      "bundleOffset": 14024303,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_Wooden_2x1.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Window_Roof_Thin.obj",
@@ -5967,9 +6117,10 @@
       "sha256": "679a273fcdd1a2b07e21e9f48414a72bc6082f903e662d70dc9120c5d112c96c",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 14029145
+      "bundleOffset": 14029145,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_Wooden_2x1.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Window_Roof_Wide.obj",
@@ -5989,9 +6140,10 @@
       "sha256": "74b13678a8ebf3843ea7ea9ca7aaf99be3299a91f1861f63ee6aa35a7b17ba4c",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 14035273
+      "bundleOffset": 14035273,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Door_1_Flat.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Window_Thin_Flat1.obj",
@@ -6033,9 +6185,10 @@
       "sha256": "74b13678a8ebf3843ea7ea9ca7aaf99be3299a91f1861f63ee6aa35a7b17ba4c",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 14069999
+      "bundleOffset": 14069999,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Door_1_Flat.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Window_Wide_Flat1.obj",
@@ -6055,9 +6208,10 @@
       "sha256": "faf9fdb614a540e261c2079a3eeaf5b7457d11b7b63df0488d046d0c25a6de2f",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 14079479
+      "bundleOffset": 14079479,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Window_Thin_Round1.mtl"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/OBJ/Window_Wide_Round1.obj",
@@ -6990,9 +7144,10 @@
       "sha256": "2205075c87d65d157c735206450b45183dfc24f8185e2e5db706974ac2b5567e",
       "mimeType": "application/octet-stream",
       "category": "other",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 115300739
+      "bundleOffset": 115300739,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Floor_Brick.bin"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/glTF/Floor_RedBrick.gltf",
@@ -7012,9 +7167,10 @@
       "sha256": "2205075c87d65d157c735206450b45183dfc24f8185e2e5db706974ac2b5567e",
       "mimeType": "application/octet-stream",
       "category": "other",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 115303139
+      "bundleOffset": 115303139,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Floor_Brick.bin"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/glTF/Floor_UnevenBrick.gltf",
@@ -7452,9 +7608,10 @@
       "sha256": "0c961d2554f79dae9901c81e7e4cad923b2b0af1f825db5d90368a2652e04676",
       "mimeType": "application/octet-stream",
       "category": "other",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 115432001
+      "bundleOffset": 115432001,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_RoofIncline_Plaster.bin"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/glTF/Overhang_RoofIncline_UnevenBricks.gltf",
@@ -7496,9 +7653,10 @@
       "sha256": "d3c77148239e78749351db7bf866d28aabbaa7732acdd9cb84bf78c20391d89b",
       "mimeType": "application/octet-stream",
       "category": "other",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 115444777
+      "bundleOffset": 115444777,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_Roof_Plaster.bin"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/glTF/Overhang_Roof_UnevenBricks.gltf",
@@ -9564,9 +9722,10 @@
       "sha256": "5515f57e61767838f53f4b9e25aa83b1382ad345ff6b446482718b5140c33813",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 119830134
+      "bundleOffset": 119830134,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/T_Brick_BaseColor.png"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/glTF/T_Brick_Normal.png",
@@ -9575,9 +9734,10 @@
       "sha256": "6349f1fb3eed9985e6f969c1de04b9e92490020a12ba19a44b96ea808fb27c1a",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 122277303
+      "bundleOffset": 122277303,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/T_Brick_Normal.png"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/glTF/T_Brick_Roughness.png",
@@ -9619,9 +9779,10 @@
       "sha256": "98547ca83888307e3ffa96384ce058b7622affe0a42add3b36d0b48618c5eda4",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 128255437
+      "bundleOffset": 128255437,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/T_Plaster_BaseColor.png"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/glTF/T_Plaster_Normal.png",
@@ -9630,9 +9791,10 @@
       "sha256": "8b9617b561466cce00d5a0628eae7bef208dcf63445d72570e7f8e5057fed0d4",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 131571847
+      "bundleOffset": 131571847,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/T_Plaster_Normal.png"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/glTF/T_Plaster_ORM.png",
@@ -9641,9 +9803,10 @@
       "sha256": "7be9d64a6154ba12bb7086e1d6774a7d5bbbc95775efb614f6ff40a4787fe0c7",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 136179453
+      "bundleOffset": 136179453,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/T_Plaster_ORM.png"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/glTF/T_RedBrick_BaseColor.png",
@@ -9652,9 +9815,10 @@
       "sha256": "44c6303a8b9cef8988f02d92d7309482082412ebf0a2e2f99a50a642dcb3b8f9",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 138561032
+      "bundleOffset": 138561032,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/T_RedBrick_BaseColor.png"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/glTF/T_RockTrim_BaseColor.png",
@@ -9663,9 +9827,10 @@
       "sha256": "aa571cd612091a8f4c95393f8f938bd6e5d47a8cdfd9c896b60a4b37903e2c7c",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 141086897
+      "bundleOffset": 141086897,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/T_RockTrim_BaseColor.png"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/glTF/T_RockTrim_Normal.png",
@@ -9674,9 +9839,10 @@
       "sha256": "f93f82f7e69aa0bf1900f8ab3f252390f091b771f0b84a345c5fefb0f0155cd3",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 142995732
+      "bundleOffset": 142995732,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/T_RockTrim_Normal.png"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/glTF/T_RockTrim_ORM.png",
@@ -9685,9 +9851,10 @@
       "sha256": "5287dd9a4e9fb7423af8d8440a8de8bdb8910f9f37ba148f619a6eddf58d5bc8",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 146921670
+      "bundleOffset": 146921670,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/T_RockTrim_ORM.png"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/glTF/T_RoundTiles_BaseColor.png",
@@ -9696,9 +9863,10 @@
       "sha256": "acf388ebd1a97346e1e5b59091cfc609ed15b4f70b83a626089f12a82a2d9997",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 148547477
+      "bundleOffset": 148547477,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/T_RoundTiles_BaseColor.png"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/glTF/T_RoundTiles_Normal.png",
@@ -9707,9 +9875,10 @@
       "sha256": "e8cf202fbc1ec36c3f5389a25ab9c99f015d49ae0ca963d0404614c3e1e8f687",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 152899511
+      "bundleOffset": 152899511,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/T_RoundTiles_Normal.png"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/glTF/T_RoundTiles_Roughness.png",
@@ -9729,9 +9898,10 @@
       "sha256": "ee0f096df6110e943cd9739680b61bc0ffd6fe00db752c5c3797941057a95ebc",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 158316540
+      "bundleOffset": 158316540,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/T_UnevenBrick_BaseColor.png"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/glTF/T_UnevenBrick_Normal.png",
@@ -9740,9 +9910,10 @@
       "sha256": "bbf623cc35720d67a02079b20b9a6d9641c3686952b288cda97dec41e4b8acad",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 161261882
+      "bundleOffset": 161261882,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/T_UnevenBrick_Normal.png"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/glTF/T_UnevenBrick_Roughness.png",
@@ -9762,9 +9933,10 @@
       "sha256": "8c80a9835d29cf7b1360ca46c2a96cedc0bfffee59f09db892f64db6825e3188",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 166374670
+      "bundleOffset": 166374670,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/T_VineLeaf.png"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/glTF/T_WoodTrim_BaseColor.png",
@@ -9773,9 +9945,10 @@
       "sha256": "a59f410b07a9bc5f0664df3ba7a2c1e37acffc7979795911f3fc8730ab60e33e",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 166537102
+      "bundleOffset": 166537102,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/T_WoodTrim_BaseColor.png"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/glTF/T_WoodTrim_Normal.png",
@@ -9784,9 +9957,10 @@
       "sha256": "5847623e4ed6c206e59f32d1718ee75dcb2b49a1d55ede7ef70a254739caf4a8",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 168619412
+      "bundleOffset": 168619412,
+      "dupeOf": "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/T_WoodTrim_Normal.png"
     },
     {
       "originalPath": "Medieval Village MegaKit[Standard]/glTF/T_WoodTrim_Roughness.png",

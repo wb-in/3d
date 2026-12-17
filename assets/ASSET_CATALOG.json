@@ -1,135 +1,46 @@
 {
-  "schemaVersion": 1,
-  "updatedAtIso": "2026-12-17T04:23:31Z",
-  "reassembleScript": "assets/reassemble.py",
+  "schemaVersion": 2,
+  "updatedAtIso": "2026-12-17T03:56:32Z",
+  "tool": "tools/assetkit.py",
   "packs": [
     {
-      "packName": "Downtown_City_MegaKit_Standard_2",
-      "manifestPath": "assets/Downtown_City_MegaKit_Standard_2/manifest.json",
-      "readmePath": "assets/Downtown_City_MegaKit_Standard_2/README_AI.md",
-      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/4595681/17615373?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=3edfcce40115d057d0b5606758e7e9ee%2F20261217%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261217T034416Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=9f4ee3a28e8daddd6780aac9b9e451d152ab1e40803eaac4069136ce901567db",
-      "updatedAtIso": "2026-12-17T03:58:45Z",
-      "totalOriginalFiles": 691,
-      "totalOriginalBytes": 254214161,
-      "totalChunkFiles": 349,
-      "categories": [
-        "data",
-        "model_3d",
-        "other",
-        "sprite"
+      "packName": "Aetheria_LowPoly_World_Props_GLB",
+      "manifestPath": "assets/Aetheria_LowPoly_World_Props_GLB/manifest.json",
+      "readmePath": "assets/Aetheria_LowPoly_World_Props_GLB/README_AI.md",
+      "sourceUrl": "generated://aetheria-lowpoly-pbr-world-pack",
+      "license": "Project-owned (generated for Aetheria RPG)",
+      "tags": [
+        "lowpoly",
+        "stylized",
+        "environment",
+        "props",
+        "terrain",
+        "trees",
+        "rocks",
+        "campfire",
+        "chest",
+        "crate",
+        "cottage",
+        "shrine",
+        "survival",
+        "rpg",
+        "glb"
       ],
-      "samplePaths": [
-        "Exports/FBX (Unity)/Brick_90Angle_L.fbx",
-        "Exports/FBX (Unity)/Brick_90Angle_R.fbx",
-        "Exports/FBX (Unity)/Brick_BottomTrim.fbx",
-        "Exports/FBX (Unity)/Brick_Column_RedBricks.fbx",
-        "Exports/FBX (Unity)/Brick_Column_Small.fbx",
-        "Exports/FBX (Unity)/Brick_Column_TrimBricks.fbx",
-        "Exports/FBX (Unity)/Brick_CornerColumn_Bottom.fbx",
-        "Exports/FBX (Unity)/Brick_CornerColumn_Cap.fbx",
-        "Exports/FBX (Unity)/Brick_CornerColumn_CapShort.fbx",
-        "Exports/FBX (Unity)/Brick_CornerColumn_Center.fbx",
-        "Exports/FBX (Unity)/Brick_CornerColumn_Center_Half.fbx",
-        "Exports/FBX (Unity)/Brick_CornerColumn_Top.fbx"
-      ]
-    },
-    {
-      "packName": "Medieval_Village_MegaKit_Standard",
-      "manifestPath": "assets/Medieval_Village_MegaKit_Standard/manifest.json",
-      "readmePath": "assets/Medieval_Village_MegaKit_Standard/README_AI.md",
-      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/3261545/12563480?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=3edfcce40115d057d0b5606758e7e9ee%2F20261217%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261217T034252Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=d5f4dd4e8634b1f5174f9f9c5f535b435cf359860f86b4eef1c6f4c4d0ead0a1",
-      "updatedAtIso": "2026-12-17T03:56:32Z",
-      "totalOriginalFiles": 936,
-      "totalOriginalBytes": 174347235,
-      "totalChunkFiles": 239,
+      "description": "Low-poly PBR GLB world kit: terrain, lake, trees, rocks, cottage, campfire, chest, crate, shrine, ore, logs, quest beacon.",
+      "totalOriginalFiles": 15,
+      "totalOriginalBytes": 597344,
+      "totalChunkFiles": 15,
       "categories": [
-        "data",
-        "model_3d",
-        "other",
-        "sprite"
+        "model_3d"
       ],
+      "createdAtIso": "2026-12-15T07:19:00Z",
+      "updatedAtIso": "2026-12-15T07:19:00Z",
       "samplePaths": [
-        "Medieval Village MegaKit[Standard]/FBX/Balcony_Cross_Corner.fbx",
-        "Medieval Village MegaKit[Standard]/FBX/Balcony_Cross_Straight.fbx",
-        "Medieval Village MegaKit[Standard]/FBX/Balcony_Simple_Corner.fbx",
-        "Medieval Village MegaKit[Standard]/FBX/Balcony_Simple_Straight.fbx",
-        "Medieval Village MegaKit[Standard]/FBX/Corner_ExteriorWide_Brick.fbx",
-        "Medieval Village MegaKit[Standard]/FBX/Corner_ExteriorWide_Wood.fbx",
-        "Medieval Village MegaKit[Standard]/FBX/Corner_Exterior_Brick.fbx",
-        "Medieval Village MegaKit[Standard]/FBX/Corner_Exterior_TopDown.fbx",
-        "Medieval Village MegaKit[Standard]/FBX/Corner_Exterior_TopOnly.fbx",
-        "Medieval Village MegaKit[Standard]/FBX/Corner_Exterior_Wood.fbx",
-        "Medieval Village MegaKit[Standard]/FBX/Corner_Interior_Big.fbx",
-        "Medieval Village MegaKit[Standard]/FBX/Corner_Interior_Small.fbx"
-      ]
-    },
-    {
-      "packName": "Stylized_Nature_MegaKit_Standard",
-      "manifestPath": "assets/Stylized_Nature_MegaKit_Standard/manifest.json",
-      "readmePath": "assets/Stylized_Nature_MegaKit_Standard/README_AI.md",
-      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/2862214/11055123",
-      "updatedAtIso": "2026-12-17T03:44:39Z",
-      "totalOriginalFiles": 454,
-      "totalOriginalBytes": 122116746,
-      "totalChunkFiles": 433,
-      "categories": [
-        "data",
-        "model_3d",
-        "other",
-        "sprite"
-      ],
-      "samplePaths": [
-        "FBX (Unity)/Bush_Common.fbx",
-        "FBX (Unity)/Bush_Common_Flowers.fbx",
-        "FBX (Unity)/Clover_1.fbx",
-        "FBX (Unity)/Clover_2.fbx",
-        "FBX (Unity)/CommonTree_1.fbx"
-      ]
-    },
-    {
-      "packName": "Modular_Character_Outfits_-_Fantasy_Standard",
-      "manifestPath": "assets/Modular_Character_Outfits_-_Fantasy_Standard/manifest.json",
-      "readmePath": "assets/Modular_Character_Outfits_-_Fantasy_Standard/README_AI.md",
-      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/4040378/21360543",
-      "updatedAtIso": "2026-12-17T03:09:43Z",
-      "totalOriginalFiles": 195,
-      "totalOriginalBytes": 293538259,
-      "totalChunkFiles": 183,
-      "categories": [
-        "data",
-        "model_3d",
-        "other",
-        "sprite"
-      ],
-      "samplePaths": [
-        "Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Female_Peasant_Arms.fbx",
-        "Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Female_Peasant_Body.fbx",
-        "Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Female_Peasant_Feet.fbx",
-        "Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Female_Peasant_Legs.fbx",
-        "Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Female_Ranger_Acc_Pauldrons.fbx"
-      ]
-    },
-    {
-      "packName": "Downtown_City_MegaKit_Standard",
-      "manifestPath": "assets/Downtown_City_MegaKit_Standard/manifest.json",
-      "readmePath": "assets/Downtown_City_MegaKit_Standard/README_AI.md",
-      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/4595681/17615373",
-      "updatedAtIso": "2026-12-17T02:49:23Z",
-      "totalOriginalFiles": 691,
-      "totalOriginalBytes": 254214161,
-      "totalChunkFiles": 662,
-      "categories": [
-        "data",
-        "model_3d",
-        "other",
-        "sprite"
-      ],
-      "samplePaths": [
-        "Exports/FBX (Unity)/Brick_90Angle_L.fbx",
-        "Exports/FBX (Unity)/Brick_90Angle_R.fbx",
-        "Exports/FBX (Unity)/Brick_BottomTrim.fbx",
-        "Exports/FBX (Unity)/Brick_Column_RedBricks.fbx",
-        "Exports/FBX (Unity)/Brick_Column_Small.fbx"
+        "bush_berry.glb",
+        "campfire.glb",
+        "chest_loot.glb",
+        "cottage_medieval.glb",
+        "crate_supply.glb"
       ]
     },
     {
@@ -137,7 +48,18 @@
       "manifestPath": "assets/Bestiary_-_Dungeon_Monsters_Kit_Standard/manifest.json",
       "readmePath": "assets/Bestiary_-_Dungeon_Monsters_Kit_Standard/README_AI.md",
       "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/4947391/18998851",
-      "updatedAtIso": "2026-12-17T02:44:13Z",
+      "license": "CC-BY (auto-detected, verify)",
+      "tags": [
+        "bestiary",
+        "data",
+        "dungeon",
+        "kit",
+        "model_3d",
+        "monsters",
+        "sprite",
+        "standard"
+      ],
+      "description": "22 files (data, model_3d, sprite)",
       "totalOriginalFiles": 22,
       "totalOriginalBytes": 48790292,
       "totalChunkFiles": 76,
@@ -146,6 +68,8 @@
         "model_3d",
         "sprite"
       ],
+      "createdAtIso": "2026-12-17T02:44:13Z",
+      "updatedAtIso": "2026-12-17T02:44:13Z",
       "samplePaths": [
         "Bestiary - Dungeon Monsters Kit[Standard]/Exports/FBX (Unity)/Imp.fbx",
         "Bestiary - Dungeon Monsters Kit[Standard]/Exports/FBX (Unity)/Puglin.fbx",
@@ -158,7 +82,18 @@
       "manifestPath": "assets/Characters_-_Fantasy_Races_Kit_Standard/manifest.json",
       "readmePath": "assets/Characters_-_Fantasy_Races_Kit_Standard/README_AI.md",
       "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/5342553/20448852",
-      "updatedAtIso": "2026-12-17T02:43:55Z",
+      "license": "",
+      "tags": [
+        "characters",
+        "data",
+        "fantasy",
+        "kit",
+        "model_3d",
+        "races",
+        "sprite",
+        "standard"
+      ],
+      "description": "47 files (data, model_3d, sprite)",
       "totalOriginalFiles": 47,
       "totalOriginalBytes": 101139670,
       "totalChunkFiles": 44,
@@ -167,6 +102,8 @@
         "model_3d",
         "sprite"
       ],
+      "createdAtIso": "2026-12-17T02:43:55Z",
+      "updatedAtIso": "2026-12-17T02:43:55Z",
       "samplePaths": [
         "Characters - Fantasy Races Kit[Standard]/Exports/FBX (Unity)/Elf_Female.fbx",
         "Characters - Fantasy Races Kit[Standard]/Exports/FBX (Unity)/Elf_Male.fbx",
@@ -176,96 +113,39 @@
       ]
     },
     {
-      "packName": "PolyHaven_Terrain_PBR_Textures",
-      "manifestPath": "assets/PolyHaven_Terrain_PBR_Textures/manifest.json",
-      "readmePath": "assets/PolyHaven_Terrain_PBR_Textures/README_AI.md",
-      "sourceUrl": "https://polyhaven.com/textures",
-      "updatedAtIso": "2026-12-15T18:36:28Z",
-      "totalOriginalFiles": 8,
-      "totalOriginalBytes": 734446,
-      "totalChunkFiles": 8,
+      "packName": "Downtown_City_MegaKit_Standard",
+      "manifestPath": "assets/Downtown_City_MegaKit_Standard/manifest.json",
+      "readmePath": "assets/Downtown_City_MegaKit_Standard/README_AI.md",
+      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/4595681/17615373",
+      "license": "",
+      "tags": [
+        "city",
+        "data",
+        "downtown",
+        "megakit",
+        "model_3d",
+        "other",
+        "sprite",
+        "standard"
+      ],
+      "description": "691 files (data, model_3d, other, sprite)",
+      "totalOriginalFiles": 691,
+      "totalOriginalBytes": 254214161,
+      "totalChunkFiles": 662,
       "categories": [
+        "data",
+        "model_3d",
+        "other",
         "sprite"
       ],
-      "samplePaths": []
-    },
-    {
-      "packName": "Quaternius_Nature_Village_GLB",
-      "manifestPath": "assets/Quaternius_Nature_Village_GLB/manifest.json",
-      "readmePath": "assets/Quaternius_Nature_Village_GLB/README_AI.md",
-      "sourceUrl": "https://quaternius.com/packs/ultimatenature.html",
-      "updatedAtIso": "2026-12-15T18:36:28Z",
-      "totalOriginalFiles": 36,
-      "totalOriginalBytes": 3257540,
-      "totalChunkFiles": 36,
-      "categories": [
-        "model_3d"
-      ],
+      "createdAtIso": "2026-12-17T02:49:23Z",
+      "updatedAtIso": "2026-12-17T02:49:23Z",
       "samplePaths": [
-        "nature/BirchTree_1.glb",
-        "nature/BushBerries_1.glb",
-        "nature/Bush_1.glb",
-        "nature/CommonTree_1.glb",
-        "nature/CommonTree_3.glb"
-      ]
-    },
-    {
-      "packName": "Quaternius_Animated_Animals_GLB",
-      "manifestPath": "assets/Quaternius_Animated_Animals_GLB/manifest.json",
-      "readmePath": "assets/Quaternius_Animated_Animals_GLB/README_AI.md",
-      "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
-      "updatedAtIso": "2026-12-15T18:36:27Z",
-      "totalOriginalFiles": 6,
-      "totalOriginalBytes": 3298584,
-      "totalChunkFiles": 6,
-      "categories": [
-        "model_3d"
-      ],
-      "samplePaths": [
-        "Deer.glb",
-        "Fish1.glb",
-        "Fox.glb",
-        "Horse_White.glb",
-        "Stag.glb"
-      ]
-    },
-    {
-      "packName": "Quaternius_Monsters_Bestiary_GLB",
-      "manifestPath": "assets/Quaternius_Monsters_Bestiary_GLB/manifest.json",
-      "readmePath": "assets/Quaternius_Monsters_Bestiary_GLB/README_AI.md",
-      "sourceUrl": "https://quaternius.com/packs/easyenemy.html",
-      "updatedAtIso": "2026-12-15T18:36:27Z",
-      "totalOriginalFiles": 5,
-      "totalOriginalBytes": 1739168,
-      "totalChunkFiles": 5,
-      "categories": [
-        "model_3d"
-      ],
-      "samplePaths": [
-        "Snake_angry.glb",
-        "Spider.glb",
-        "Trex.glb",
-        "Velociraptor.glb",
-        "Wasp.glb"
-      ]
-    },
-    {
-      "packName": "Vuena_CC0_Monsters_Owl_GLB",
-      "manifestPath": "assets/Vuena_CC0_Monsters_Owl_GLB/manifest.json",
-      "readmePath": "assets/Vuena_CC0_Monsters_Owl_GLB/README_AI.md",
-      "sourceUrl": "https://github.com/Vuena/free-game-assets-mega-starter-cc0",
-      "updatedAtIso": "2026-12-15T18:36:27Z",
-      "totalOriginalFiles": 4,
-      "totalOriginalBytes": 2198492,
-      "totalChunkFiles": 5,
-      "categories": [
-        "model_3d"
-      ],
-      "samplePaths": [
-        "animals/animal_owl.glb",
-        "monsters/monster_01_pumpkinhead.glb",
-        "monsters/monster_03_ghost.glb",
-        "monsters/monster_10_skeleton.glb"
+        "Exports/FBX (Unity)/Brick_90Angle_L.fbx",
+        "Exports/FBX (Unity)/Brick_90Angle_R.fbx",
+        "Exports/FBX (Unity)/Brick_BottomTrim.fbx",
+        "Exports/FBX (Unity)/Brick_Column_RedBricks.fbx",
+        "Exports/FBX (Unity)/Brick_Column_Small.fbx"
       ]
     },
     {
@@ -273,7 +153,20 @@
       "manifestPath": "assets/Freesound_World_Audio_OGG/manifest.json",
       "readmePath": "assets/Freesound_World_Audio_OGG/README_AI.md",
       "sourceUrl": "https://api.openverse.org/v1/audio/",
-      "updatedAtIso": "2026-12-15T17:11:14Z",
+      "license": "CC0 1.0",
+      "tags": [
+        "audio",
+        "sfx",
+        "ambient",
+        "forest",
+        "night",
+        "combat",
+        "gathering",
+        "ui",
+        "cc0",
+        "ogg"
+      ],
+      "description": "Normalized CC0 1.0 OGG sound effects and forest/night ambient loops for open-world RPG/sandbox games.",
       "totalOriginalFiles": 13,
       "totalOriginalBytes": 500577,
       "totalChunkFiles": 13,
@@ -281,6 +174,8 @@
         "audio",
         "data"
       ],
+      "createdAtIso": "2026-12-15T17:11:14Z",
+      "updatedAtIso": "2026-12-15T17:11:14Z",
       "samplePaths": [
         "ambient_forest.ogg",
         "ambient_night.ogg",
@@ -294,7 +189,17 @@
       "manifestPath": "assets/KayKit_Adventurers_2.0_FREE/manifest.json",
       "readmePath": "assets/KayKit_Adventurers_2.0_FREE/README_AI.md",
       "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/2169440/15363167",
-      "updatedAtIso": "2026-12-15T11:30:35Z",
+      "license": "CC0 (auto-detected, verify)",
+      "tags": [
+        "adventurers",
+        "data",
+        "free",
+        "kaykit",
+        "model_3d",
+        "other",
+        "sprite"
+      ],
+      "description": "250 files (data, model_3d, other, sprite)",
       "totalOriginalFiles": 250,
       "totalOriginalBytes": 23027118,
       "totalChunkFiles": 207,
@@ -304,6 +209,8 @@
         "other",
         "sprite"
       ],
+      "createdAtIso": "2026-12-15T11:30:35Z",
+      "updatedAtIso": "2026-12-15T11:30:35Z",
       "samplePaths": [
         "KayKit_Adventurers_2.0_FREE/Animations/fbx/Rig_Medium/Rig_Medium_General.fbx",
         "KayKit_Adventurers_2.0_FREE/Animations/fbx/Rig_Medium/Rig_Medium_MovementBasic.fbx",
@@ -313,89 +220,251 @@
       ]
     },
     {
-      "packName": "Universal_Animation_Library_2_Standard",
-      "manifestPath": "assets/Universal_Animation_Library_2_Standard/manifest.json",
-      "readmePath": "assets/Universal_Animation_Library_2_Standard/README_AI.md",
-      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/4221776/17958478",
-      "updatedAtIso": "2026-12-15T11:25:55Z",
-      "totalOriginalFiles": 13,
-      "totalOriginalBytes": 72807306,
-      "totalChunkFiles": 102,
-      "categories": [
+      "packName": "Medieval_Village_MegaKit_Standard",
+      "manifestPath": "assets/Medieval_Village_MegaKit_Standard/manifest.json",
+      "readmePath": "assets/Medieval_Village_MegaKit_Standard/README_AI.md",
+      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/3261545/12563480",
+      "license": "",
+      "tags": [
         "data",
+        "medieval",
+        "megakit",
         "model_3d",
-        "sprite"
+        "other",
+        "sprite",
+        "standard",
+        "village"
       ],
-      "samplePaths": [
-        "Universal Animation Library 2[Standard]/Female Mannequin/Mannequin_F.blend",
-        "Universal Animation Library 2[Standard]/Female Mannequin/Unity/Mannequin_F.fbx",
-        "Universal Animation Library 2[Standard]/Female Mannequin/Unreal-Godot/Mannequin_F.glb",
-        "Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx",
-        "Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx"
-      ]
-    },
-    {
-      "packName": "Aetheria_LowPoly_World_Props_GLB",
-      "manifestPath": "assets/Aetheria_LowPoly_World_Props_GLB/manifest.json",
-      "readmePath": "assets/Aetheria_LowPoly_World_Props_GLB/README_AI.md",
-      "sourceUrl": "generated://aetheria-lowpoly-pbr-world-pack",
-      "updatedAtIso": "2026-12-15T07:19:00Z",
-      "totalOriginalFiles": 15,
-      "totalOriginalBytes": 597344,
-      "totalChunkFiles": 15,
-      "categories": [
-        "model_3d"
-      ],
-      "samplePaths": [
-        "bush_berry.glb",
-        "campfire.glb",
-        "chest_loot.glb",
-        "cottage_medieval.glb",
-        "crate_supply.glb"
-      ]
-    },
-    {
-      "packName": "Universal_Base_Characters_Standard",
-      "manifestPath": "assets/Universal_Base_Characters_Standard/manifest.json",
-      "readmePath": "assets/Universal_Base_Characters_Standard/README_AI.md",
-      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/3822259/15861669",
-      "updatedAtIso": "2026-12-14T21:46:41Z",
-      "totalOriginalFiles": 112,
-      "totalOriginalBytes": 132571039,
-      "totalChunkFiles": 263,
+      "description": "936 files (data, model_3d, other, sprite)",
+      "totalOriginalFiles": 936,
+      "totalOriginalBytes": 174347235,
+      "totalChunkFiles": 762,
       "categories": [
         "data",
         "model_3d",
         "other",
         "sprite"
       ],
+      "createdAtIso": "2026-12-17T03:56:32Z",
+      "updatedAtIso": "2026-12-17T03:56:32Z",
       "samplePaths": [
-        "Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.gltf",
-        "Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Male_FullBody.gltf",
-        "Universal Base Characters[Standard]/Base Characters/Unity/Superhero_Female_FullBody.fbx",
-        "Universal Base Characters[Standard]/Base Characters/Unity/Superhero_Male_FullBody.fbx",
-        "Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Eyebrows_Female.fbx"
+        "Medieval Village MegaKit[Standard]/FBX/Balcony_Cross_Corner.fbx",
+        "Medieval Village MegaKit[Standard]/FBX/Balcony_Cross_Straight.fbx",
+        "Medieval Village MegaKit[Standard]/FBX/Balcony_Simple_Corner.fbx",
+        "Medieval Village MegaKit[Standard]/FBX/Balcony_Simple_Straight.fbx",
+        "Medieval Village MegaKit[Standard]/FBX/Corner_ExteriorWide_Brick.fbx"
       ]
     },
     {
-      "packName": "Universal_Animation_Library_Standard",
-      "manifestPath": "assets/Universal_Animation_Library_Standard/manifest.json",
-      "readmePath": "assets/Universal_Animation_Library_Standard/README_AI.md",
-      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/3408034/17958403",
-      "updatedAtIso": "2026-12-14T21:43:11Z",
-      "totalOriginalFiles": 9,
-      "totalOriginalBytes": 63648179,
-      "totalChunkFiles": 93,
+      "packName": "Modular_Character_Outfits_-_Fantasy_Standard",
+      "manifestPath": "assets/Modular_Character_Outfits_-_Fantasy_Standard/manifest.json",
+      "readmePath": "assets/Modular_Character_Outfits_-_Fantasy_Standard/README_AI.md",
+      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/4040378/21360543",
+      "license": "",
+      "tags": [
+        "character",
+        "data",
+        "fantasy",
+        "model_3d",
+        "modular",
+        "other",
+        "outfits",
+        "sprite",
+        "standard"
+      ],
+      "description": "195 files (data, model_3d, other, sprite)",
+      "totalOriginalFiles": 195,
+      "totalOriginalBytes": 293538259,
+      "totalChunkFiles": 183,
       "categories": [
         "data",
         "model_3d",
+        "other",
         "sprite"
       ],
+      "createdAtIso": "2026-12-17T03:09:43Z",
+      "updatedAtIso": "2026-12-17T03:09:43Z",
       "samplePaths": [
-        "Universal Animation Library[Standard]/Unity/UAL1_Standard.fbx",
-        "Universal Animation Library[Standard]/Unity/UAL1_Standard_RM.fbx",
-        "Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard.glb",
-        "Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard_RM.glb"
+        "Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Female_Peasant_Arms.fbx",
+        "Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Female_Peasant_Body.fbx",
+        "Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Female_Peasant_Feet.fbx",
+        "Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Female_Peasant_Legs.fbx",
+        "Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Female_Ranger_Acc_Pauldrons.fbx"
+      ]
+    },
+    {
+      "packName": "PolyHaven_Terrain_PBR_Textures",
+      "manifestPath": "assets/PolyHaven_Terrain_PBR_Textures/manifest.json",
+      "readmePath": "assets/PolyHaven_Terrain_PBR_Textures/README_AI.md",
+      "sourceUrl": "https://polyhaven.com/textures",
+      "license": "CC0 (Poly Haven)",
+      "tags": [
+        "terrain",
+        "pbr",
+        "textures",
+        "grass",
+        "rock",
+        "cliff",
+        "mud",
+        "sky",
+        "hdri",
+        "cc0",
+        "jpg"
+      ],
+      "description": "Poly Haven CC0 512px PBR terrain maps (aerial_grass_rock, aerial_rocks_02, brown_mud_02) and 1K equirectangular sky dome.",
+      "totalOriginalFiles": 8,
+      "totalOriginalBytes": 734446,
+      "totalChunkFiles": 8,
+      "categories": [
+        "sprite"
+      ],
+      "createdAtIso": "2026-12-15T18:36:28Z",
+      "updatedAtIso": "2026-12-15T18:36:28Z",
+      "samplePaths": []
+    },
+    {
+      "packName": "Quaternius_Animated_Animals_GLB",
+      "manifestPath": "assets/Quaternius_Animated_Animals_GLB/manifest.json",
+      "readmePath": "assets/Quaternius_Animated_Animals_GLB/README_AI.md",
+      "sourceUrl": "https://quaternius.com/packs/ultimateanimatedanimals.html",
+      "license": "CC0 (Quaternius)",
+      "tags": [
+        "animals",
+        "deer",
+        "stag",
+        "fox",
+        "wolf",
+        "horse",
+        "fish",
+        "animated",
+        "glb",
+        "cc0"
+      ],
+      "description": "Quaternius animated CC0 3D animals (Deer, Stag, Fox, Wolf, Horse_White, Fish1) in GLB format.",
+      "totalOriginalFiles": 6,
+      "totalOriginalBytes": 3298584,
+      "totalChunkFiles": 6,
+      "categories": [
+        "model_3d"
+      ],
+      "createdAtIso": "2026-12-15T18:36:27Z",
+      "updatedAtIso": "2026-12-15T18:36:27Z",
+      "samplePaths": [
+        "Deer.glb",
+        "Fish1.glb",
+        "Fox.glb",
+        "Horse_White.glb",
+        "Stag.glb"
+      ]
+    },
+    {
+      "packName": "Quaternius_Monsters_Bestiary_GLB",
+      "manifestPath": "assets/Quaternius_Monsters_Bestiary_GLB/manifest.json",
+      "readmePath": "assets/Quaternius_Monsters_Bestiary_GLB/README_AI.md",
+      "sourceUrl": "https://quaternius.com/packs/easyenemy.html",
+      "license": "CC0 (Quaternius)",
+      "tags": [
+        "monsters",
+        "enemies",
+        "spider",
+        "snake",
+        "wasp",
+        "velociraptor",
+        "trex",
+        "boss",
+        "animated",
+        "glb",
+        "cc0"
+      ],
+      "description": "Quaternius animated CC0 3D monsters and apex beasts (Spider, Snake_angry, Wasp, Velociraptor, Trex) in GLB format.",
+      "totalOriginalFiles": 5,
+      "totalOriginalBytes": 1739168,
+      "totalChunkFiles": 5,
+      "categories": [
+        "model_3d"
+      ],
+      "createdAtIso": "2026-12-15T18:36:27Z",
+      "updatedAtIso": "2026-12-15T18:36:27Z",
+      "samplePaths": [
+        "Snake_angry.glb",
+        "Spider.glb",
+        "Trex.glb",
+        "Velociraptor.glb",
+        "Wasp.glb"
+      ]
+    },
+    {
+      "packName": "Quaternius_Nature_Village_GLB",
+      "manifestPath": "assets/Quaternius_Nature_Village_GLB/manifest.json",
+      "readmePath": "assets/Quaternius_Nature_Village_GLB/README_AI.md",
+      "sourceUrl": "https://quaternius.com/packs/ultimatenature.html",
+      "license": "CC0 (Quaternius)",
+      "tags": [
+        "nature",
+        "trees",
+        "rocks",
+        "village",
+        "houses",
+        "blacksmith",
+        "inn",
+        "well",
+        "bonfire",
+        "weapons",
+        "props",
+        "glb",
+        "cc0"
+      ],
+      "description": "Quaternius CC0 stylized nature trees/rocks/flowers/lilypads and medieval village buildings/props/weapons in GLB format.",
+      "totalOriginalFiles": 36,
+      "totalOriginalBytes": 3257540,
+      "totalChunkFiles": 36,
+      "categories": [
+        "model_3d"
+      ],
+      "createdAtIso": "2026-12-15T18:36:28Z",
+      "updatedAtIso": "2026-12-15T18:36:28Z",
+      "samplePaths": [
+        "nature/BirchTree_1.glb",
+        "nature/BushBerries_1.glb",
+        "nature/Bush_1.glb",
+        "nature/CommonTree_1.glb",
+        "nature/CommonTree_3.glb"
+      ]
+    },
+    {
+      "packName": "Stylized_Nature_MegaKit_Standard",
+      "manifestPath": "assets/Stylized_Nature_MegaKit_Standard/manifest.json",
+      "readmePath": "assets/Stylized_Nature_MegaKit_Standard/README_AI.md",
+      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/2862214/11055123",
+      "license": "",
+      "tags": [
+        "data",
+        "megakit",
+        "model_3d",
+        "nature",
+        "other",
+        "sprite",
+        "standard",
+        "stylized"
+      ],
+      "description": "454 files (data, model_3d, other, sprite)",
+      "totalOriginalFiles": 454,
+      "totalOriginalBytes": 122116746,
+      "totalChunkFiles": 433,
+      "categories": [
+        "data",
+        "model_3d",
+        "other",
+        "sprite"
+      ],
+      "createdAtIso": "2026-12-17T03:44:39Z",
+      "updatedAtIso": "2026-12-17T03:44:39Z",
+      "samplePaths": [
+        "FBX (Unity)/Bush_Common.fbx",
+        "FBX (Unity)/Bush_Common_Flowers.fbx",
+        "FBX (Unity)/Clover_1.fbx",
+        "FBX (Unity)/Clover_2.fbx",
+        "FBX (Unity)/CommonTree_1.fbx"
       ]
     },
     {
@@ -403,13 +472,34 @@
       "manifestPath": "assets/Ultimate_Modular_Women_Pack-glb/manifest.json",
       "readmePath": "assets/Ultimate_Modular_Women_Pack-glb/README_AI.md",
       "sourceUrl": "https://static.poly.pizza/list/aCBDXDdTNN-glb--54521596.zip",
-      "updatedAtIso": "2026-12-14T21:39:48Z",
+      "license": "CC0 (Quaternius, via poly.pizza)",
+      "tags": [
+        "character",
+        "woman",
+        "female",
+        "humanoid",
+        "animated",
+        "rigged",
+        "adventurer",
+        "witch",
+        "soldier",
+        "punk",
+        "scifi",
+        "medieval",
+        "npc",
+        "glb",
+        "quaternius",
+        "cc0"
+      ],
+      "description": "10 stylized animated female characters (adventurer, witch, soldier, punk, sci-fi, medieval, suit, worker) as GLB.",
       "totalOriginalFiles": 10,
       "totalOriginalBytes": 15694268,
       "totalChunkFiles": 30,
       "categories": [
         "model_3d"
       ],
+      "createdAtIso": "2026-12-14T21:39:48Z",
+      "updatedAtIso": "2026-12-14T21:39:48Z",
       "samplePaths": [
         "Adventurer.glb",
         "Animated Woman-nIItLV9nxS.glb",
@@ -419,11 +509,181 @@
       ]
     },
     {
+      "packName": "Universal_Animation_Library_2_Standard",
+      "manifestPath": "assets/Universal_Animation_Library_2_Standard/manifest.json",
+      "readmePath": "assets/Universal_Animation_Library_2_Standard/README_AI.md",
+      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/4221776/17958478",
+      "license": "",
+      "tags": [
+        "animation",
+        "data",
+        "library",
+        "model_3d",
+        "sprite",
+        "standard",
+        "universal"
+      ],
+      "description": "13 files (data, model_3d, sprite)",
+      "totalOriginalFiles": 13,
+      "totalOriginalBytes": 72807306,
+      "totalChunkFiles": 102,
+      "categories": [
+        "data",
+        "model_3d",
+        "sprite"
+      ],
+      "createdAtIso": "2026-12-15T11:25:55Z",
+      "updatedAtIso": "2026-12-15T11:25:55Z",
+      "samplePaths": [
+        "Universal Animation Library 2[Standard]/Female Mannequin/Mannequin_F.blend",
+        "Universal Animation Library 2[Standard]/Female Mannequin/Unity/Mannequin_F.fbx",
+        "Universal Animation Library 2[Standard]/Female Mannequin/Unreal-Godot/Mannequin_F.glb",
+        "Universal Animation Library 2[Standard]/Unity/UAL2_Standard.fbx",
+        "Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx"
+      ]
+    },
+    {
+      "packName": "Universal_Animation_Library_Standard",
+      "manifestPath": "assets/Universal_Animation_Library_Standard/manifest.json",
+      "readmePath": "assets/Universal_Animation_Library_Standard/README_AI.md",
+      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/3408034/17958403",
+      "license": "CC0 (Quaternius)",
+      "tags": [
+        "animation",
+        "humanoid",
+        "locomotion",
+        "idle",
+        "run",
+        "walk",
+        "jump",
+        "combat",
+        "retarget",
+        "mannequin",
+        "godot",
+        "unity",
+        "unreal",
+        "glb",
+        "fbx",
+        "quaternius",
+        "cc0"
+      ],
+      "description": "Humanoid animation clips (UAL1 Standard) for the Universal Base Characters rig; GLB for Godot/Unreal/three.js, FBX for Unity; _RM = root motion.",
+      "totalOriginalFiles": 9,
+      "totalOriginalBytes": 63648179,
+      "totalChunkFiles": 93,
+      "categories": [
+        "data",
+        "model_3d",
+        "sprite"
+      ],
+      "createdAtIso": "2026-12-14T21:43:11Z",
+      "updatedAtIso": "2026-12-14T21:43:11Z",
+      "samplePaths": [
+        "Universal Animation Library[Standard]/Unity/UAL1_Standard.fbx",
+        "Universal Animation Library[Standard]/Unity/UAL1_Standard_RM.fbx",
+        "Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard.glb",
+        "Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard_RM.glb"
+      ]
+    },
+    {
+      "packName": "Universal_Base_Characters_Standard",
+      "manifestPath": "assets/Universal_Base_Characters_Standard/manifest.json",
+      "readmePath": "assets/Universal_Base_Characters_Standard/README_AI.md",
+      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/3822259/15861669",
+      "license": "CC0 (Quaternius, Standard free version)",
+      "tags": [
+        "character",
+        "humanoid",
+        "male",
+        "female",
+        "superhero",
+        "rigged",
+        "hair",
+        "hairstyle",
+        "eyebrows",
+        "beard",
+        "textures",
+        "pbr",
+        "godot",
+        "unity",
+        "unreal",
+        "gltf",
+        "fbx",
+        "quaternius",
+        "cc0"
+      ],
+      "description": "Rigged base humanoid characters (superhero male/female) + 8 hairstyles/eyebrows (origin-at-0 or head-bone rigged) + PBR textures. Pair with Universal_Animation_Library_Standard.",
+      "totalOriginalFiles": 112,
+      "totalOriginalBytes": 132571039,
+      "totalChunkFiles": 263,
+      "categories": [
+        "data",
+        "model_3d",
+        "other",
+        "sprite"
+      ],
+      "createdAtIso": "2026-12-14T21:46:41Z",
+      "updatedAtIso": "2026-12-14T21:46:41Z",
+      "samplePaths": [
+        "Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.gltf",
+        "Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Male_FullBody.gltf",
+        "Universal Base Characters[Standard]/Base Characters/Unity/Superhero_Female_FullBody.fbx",
+        "Universal Base Characters[Standard]/Base Characters/Unity/Superhero_Male_FullBody.fbx",
+        "Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Eyebrows_Female.fbx"
+      ]
+    },
+    {
+      "packName": "Vuena_CC0_Monsters_Owl_GLB",
+      "manifestPath": "assets/Vuena_CC0_Monsters_Owl_GLB/manifest.json",
+      "readmePath": "assets/Vuena_CC0_Monsters_Owl_GLB/README_AI.md",
+      "sourceUrl": "https://github.com/Vuena/free-game-assets-mega-starter-cc0",
+      "license": "CC0 1.0 (Vuena)",
+      "tags": [
+        "monsters",
+        "skeleton",
+        "ghost",
+        "pumpkinhead",
+        "owl",
+        "animated",
+        "glb",
+        "cc0"
+      ],
+      "description": "Vuena CC0 1.0 animated 3D monsters (Skeleton, Ghost, Pumpkinhead) and Owl companion in GLB format.",
+      "totalOriginalFiles": 4,
+      "totalOriginalBytes": 2198492,
+      "totalChunkFiles": 5,
+      "categories": [
+        "model_3d"
+      ],
+      "createdAtIso": "2026-12-15T18:36:27Z",
+      "updatedAtIso": "2026-12-15T18:36:27Z",
+      "samplePaths": [
+        "animals/animal_owl.glb",
+        "monsters/monster_01_pumpkinhead.glb",
+        "monsters/monster_03_ghost.glb",
+        "monsters/monster_10_skeleton.glb"
+      ]
+    },
+    {
       "packName": "kenney_animated-characters-protagonists",
       "manifestPath": "assets/kenney_animated-characters-protagonists/manifest.json",
       "readmePath": "assets/kenney_animated-characters-protagonists/README_AI.md",
       "sourceUrl": "https://kenney.nl/download/6173736574732f616e696d617465642d636861726163746572732d70726f7461676f6e69737473/bb0ba9384f452c643ff5070c9bafc9edb2a5ce44567c9a2df7cd86470563d9c6",
-      "updatedAtIso": "2026-12-14T21:34:54Z",
+      "license": "CC0 (Kenney)",
+      "tags": [
+        "character",
+        "protagonist",
+        "animated",
+        "skins",
+        "animations",
+        "humanoid",
+        "lowpoly",
+        "glb",
+        "fbx",
+        "kenney",
+        "cc0"
+      ],
+      "description": "Kenney animated protagonist characters: 4 models, 10 animations (GLB+FBX), 5 skins.",
       "totalOriginalFiles": 43,
       "totalOriginalBytes": 9097336,
       "totalChunkFiles": 43,
@@ -433,6 +693,8 @@
         "other",
         "sprite"
       ],
+      "createdAtIso": "2026-12-14T21:34:54Z",
+      "updatedAtIso": "2026-12-14T21:34:54Z",
       "samplePaths": [
         "Animations/FBX format/attack.fbx",
         "Animations/FBX format/crouch.fbx",
