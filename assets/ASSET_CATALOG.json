@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAtIso": "2026-12-17T04:19:14Z",
+  "updatedAtIso": "2026-12-17T04:23:31Z",
   "reassembleScript": "assets/reassemble.py",
   "packs": [
     {
@@ -31,6 +31,36 @@
         "Exports/FBX (Unity)/Brick_CornerColumn_Center.fbx",
         "Exports/FBX (Unity)/Brick_CornerColumn_Center_Half.fbx",
         "Exports/FBX (Unity)/Brick_CornerColumn_Top.fbx"
+      ]
+    },
+    {
+      "packName": "Medieval_Village_MegaKit_Standard",
+      "manifestPath": "assets/Medieval_Village_MegaKit_Standard/manifest.json",
+      "readmePath": "assets/Medieval_Village_MegaKit_Standard/README_AI.md",
+      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/3261545/12563480?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=3edfcce40115d057d0b5606758e7e9ee%2F20261217%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261217T034252Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=d5f4dd4e8634b1f5174f9f9c5f535b435cf359860f86b4eef1c6f4c4d0ead0a1",
+      "updatedAtIso": "2026-12-17T03:56:32Z",
+      "totalOriginalFiles": 936,
+      "totalOriginalBytes": 174347235,
+      "totalChunkFiles": 239,
+      "categories": [
+        "data",
+        "model_3d",
+        "other",
+        "sprite"
+      ],
+      "samplePaths": [
+        "Medieval Village MegaKit[Standard]/FBX/Balcony_Cross_Corner.fbx",
+        "Medieval Village MegaKit[Standard]/FBX/Balcony_Cross_Straight.fbx",
+        "Medieval Village MegaKit[Standard]/FBX/Balcony_Simple_Corner.fbx",
+        "Medieval Village MegaKit[Standard]/FBX/Balcony_Simple_Straight.fbx",
+        "Medieval Village MegaKit[Standard]/FBX/Corner_ExteriorWide_Brick.fbx",
+        "Medieval Village MegaKit[Standard]/FBX/Corner_ExteriorWide_Wood.fbx",
+        "Medieval Village MegaKit[Standard]/FBX/Corner_Exterior_Brick.fbx",
+        "Medieval Village MegaKit[Standard]/FBX/Corner_Exterior_TopDown.fbx",
+        "Medieval Village MegaKit[Standard]/FBX/Corner_Exterior_TopOnly.fbx",
+        "Medieval Village MegaKit[Standard]/FBX/Corner_Exterior_Wood.fbx",
+        "Medieval Village MegaKit[Standard]/FBX/Corner_Interior_Big.fbx",
+        "Medieval Village MegaKit[Standard]/FBX/Corner_Interior_Small.fbx"
       ]
     },
     {
