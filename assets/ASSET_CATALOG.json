@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAtIso": "2026-12-17T19:06:59Z",
+  "updatedAtIso": "2026-12-17T19:10:05Z",
   "reassembleScript": "assets/reassemble.py",
   "packs": [
     {
@@ -31,6 +31,36 @@
         "3D Card Kit - Fantasy [Standard]/FBX/14_Coin.fbx",
         "3D Card Kit - Fantasy [Standard]/FBX/15_Cult.fbx",
         "3D Card Kit - Fantasy [Standard]/FBX/16_Belltowers.fbx"
+      ]
+    },
+    {
+      "packName": "Stylized_Nature_MegaKit_Standard_2",
+      "manifestPath": "assets/Stylized_Nature_MegaKit_Standard_2/manifest.json",
+      "readmePath": "assets/Stylized_Nature_MegaKit_Standard_2/README_AI.md",
+      "sourceUrl": "https://itchio-mirror.cb031a832f44726753d6267436f3b414.r2.cloudflarestorage.com/upload2/game/2862214/11055123?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=3edfcce40115d057d0b5606758e7e9ee%2F20261217%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261217T185720Z&X-Amz-Expires=60&X-Amz-SignedHeaders=host&X-Amz-Signature=0c7c3dd0860a2b09e2d851697771394a0a526943672ab10696af5cb6bd35f530",
+      "updatedAtIso": "2026-12-17T18:59:02Z",
+      "totalOriginalFiles": 454,
+      "totalOriginalBytes": 122116746,
+      "totalChunkFiles": 168,
+      "categories": [
+        "data",
+        "model_3d",
+        "other",
+        "sprite"
+      ],
+      "samplePaths": [
+        "FBX (Unity)/Bush_Common.fbx",
+        "FBX (Unity)/Bush_Common_Flowers.fbx",
+        "FBX (Unity)/Clover_1.fbx",
+        "FBX (Unity)/Clover_2.fbx",
+        "FBX (Unity)/CommonTree_1.fbx",
+        "FBX (Unity)/CommonTree_2.fbx",
+        "FBX (Unity)/CommonTree_3.fbx",
+        "FBX (Unity)/CommonTree_4.fbx",
+        "FBX (Unity)/CommonTree_5.fbx",
+        "FBX (Unity)/DeadTree_1.fbx",
+        "FBX (Unity)/DeadTree_2.fbx",
+        "FBX (Unity)/DeadTree_3.fbx"
       ]
     },
     {

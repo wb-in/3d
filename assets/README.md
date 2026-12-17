@@ -10,8 +10,9 @@ This directory contains game development assets uploaded in `< 1 MB` Base64 `.tx
 python3 assets/reassemble.py --root assets --out ./game_assets
 ```
 
-## Synced Asset Packs (20)
+## Synced Asset Packs (21)
 - **3D_Card_Kit_-_Fantasy__Standard** — 204 files (67.08 MB), 97 chunks • [data, model_3d, other, sprite] • [`manifest.json`](3D_Card_Kit_-_Fantasy__Standard/manifest.json)
+- **Stylized_Nature_MegaKit_Standard_2** — 454 files (116.46 MB), 168 chunks • [data, model_3d, other, sprite] • [`manifest.json`](Stylized_Nature_MegaKit_Standard_2/manifest.json)
 - **Medieval_Village_MegaKit_Standard** — 936 files (166.27 MB), 762 chunks • [data, model_3d, other, sprite] • [`manifest.json`](Medieval_Village_MegaKit_Standard/manifest.json)
 - **Stylized_Nature_MegaKit_Standard** — 454 files (116.46 MB), 433 chunks • [data, model_3d, other, sprite] • [`manifest.json`](Stylized_Nature_MegaKit_Standard/manifest.json)
 - **Modular_Character_Outfits_-_Fantasy_Standard** — 195 files (279.94 MB), 183 chunks • [data, model_3d, other, sprite] • [`manifest.json`](Modular_Character_Outfits_-_Fantasy_Standard/manifest.json)
