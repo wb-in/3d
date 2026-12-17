@@ -413,7 +413,7 @@
   ],
   "totalOriginalFiles": 195,
   "totalOriginalBytes": 293538259,
-  "totalChunkFiles": 403,
+  "totalChunkFiles": 183,
   "files": [
     {
       "originalPath": "Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Female_Peasant_Arms.fbx",
@@ -1478,9 +1478,10 @@
       "sha256": "d3dfb6e4d6ed15182438ebed18cfbeb1c42f018f101632996584b75c9bffa079",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 84714062
+      "bundleOffset": 84714062,
+      "dupeOf": "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Peasant_BaseColor.png"
     },
     {
       "originalPath": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Outfits/T_Peasant_Normal.png",
@@ -1489,9 +1490,10 @@
       "sha256": "42271473b0441901c06b11004d1ec3028a0f193939ab18ffdf812312c5aba1ae",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 91538573
+      "bundleOffset": 91538573,
+      "dupeOf": "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Peasant_Normal.png"
     },
     {
       "originalPath": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Outfits/T_Peasant_ORM.png",
@@ -1500,9 +1502,10 @@
       "sha256": "e1932f5f91104afca89c501416a5fec09069b8552734237fc09045fabc4ca9b4",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 105766659
+      "bundleOffset": 105766659,
+      "dupeOf": "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Peasant_ORM.png"
     },
     {
       "originalPath": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Outfits/T_Ranger_BaseColor.png",
@@ -1511,9 +1514,10 @@
       "sha256": "846ef2170b04ee584ad83bb8a1e86dab57a9a43b1193204505912c274d949925",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 115670494
+      "bundleOffset": 115670494,
+      "dupeOf": "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_BaseColor.png"
     },
     {
       "originalPath": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Outfits/T_Ranger_Normal.png",
@@ -1522,9 +1526,10 @@
       "sha256": "dd64da2af3180f0c8f0b721cfc5f0d2720c351b97da8285c6cf49e7717c84147",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 122301421
+      "bundleOffset": 122301421,
+      "dupeOf": "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_Normal.png"
     },
     {
       "originalPath": "Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Outfits/T_Ranger_ORM.png",
@@ -1533,9 +1538,10 @@
       "sha256": "aca03d2fba12508ef07d5968ca22267fb207ea26ae898b6b2def8a296bd44f1c",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 135015074
+      "bundleOffset": 135015074,
+      "dupeOf": "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_ORM.png"
     },
     {
       "originalPath": "Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/FBX (Unity)/Modular Parts/Female_Peasant_Arms.fbx",
@@ -2435,9 +2441,10 @@
       "sha256": "42271473b0441901c06b11004d1ec3028a0f193939ab18ffdf812312c5aba1ae",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 185164802
+      "bundleOffset": 185164802,
+      "dupeOf": "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Peasant_Normal.png"
     },
     {
       "originalPath": "Modular Character Outfits - Fantasy[Standard]/Textures/Peasant/T_Peasant_2_BaseColor.png",
@@ -2468,9 +2475,10 @@
       "sha256": "d3dfb6e4d6ed15182438ebed18cfbeb1c42f018f101632996584b75c9bffa079",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 208391013
+      "bundleOffset": 208391013,
+      "dupeOf": "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Peasant_BaseColor.png"
     },
     {
       "originalPath": "Modular Character Outfits - Fantasy[Standard]/Textures/Peasant/T_Peasant_Normal.png",
@@ -2490,9 +2498,10 @@
       "sha256": "e1932f5f91104afca89c501416a5fec09069b8552734237fc09045fabc4ca9b4",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 229325860
+      "bundleOffset": 229325860,
+      "dupeOf": "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Peasant_ORM.png"
     },
     {
       "originalPath": "Modular Character Outfits - Fantasy[Standard]/Textures/Ranger/Normals-UnrealEngine/T_Ranger_Normal.png",
@@ -2534,9 +2543,10 @@
       "sha256": "846ef2170b04ee584ad83bb8a1e86dab57a9a43b1193204505912c274d949925",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 263401594
+      "bundleOffset": 263401594,
+      "dupeOf": "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_BaseColor.png"
     },
     {
       "originalPath": "Modular Character Outfits - Fantasy[Standard]/Textures/Ranger/T_Ranger_Normal.png",
@@ -2545,9 +2555,10 @@
       "sha256": "dd64da2af3180f0c8f0b721cfc5f0d2720c351b97da8285c6cf49e7717c84147",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 270032521
+      "bundleOffset": 270032521,
+      "dupeOf": "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_Normal.png"
     },
     {
       "originalPath": "Modular Character Outfits - Fantasy[Standard]/Textures/Ranger/T_Ranger_ORM.png",
@@ -2556,9 +2567,10 @@
       "sha256": "aca03d2fba12508ef07d5968ca22267fb207ea26ae898b6b2def8a296bd44f1c",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 282746174
+      "bundleOffset": 282746174,
+      "dupeOf": "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Ranger_ORM.png"
     }
   ]
 }
