@@ -7,7 +7,7 @@
   "encoding": "base64-concat",
   "totalOriginalFiles": 250,
   "totalOriginalBytes": 23027118,
-  "totalChunkFiles": 263,
+  "totalChunkFiles": 207,
   "files": [
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Animations/Click here for more Free Animations.url",
@@ -586,10 +586,9 @@
       "sha256": "f11434d3e5e4df929dacd2c69d15734effb82babf8176a80bb040d2007f5f882",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/fbx/barbarian_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/barbarian_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/fbx/bow.fbx",
@@ -658,10 +657,9 @@
       "sha256": "028db4d1cd8b3471e6ba21686515abd4e36ae582f8b314b71ad2ab1fb5453b12",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/fbx/knight_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/knight_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/fbx/mage_texture.png",
@@ -670,10 +668,9 @@
       "sha256": "9ef9672e93b231fc4e0e19238edfae3be22513aaf634df1898f45842ce6e4b5f",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/fbx/mage_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/mage_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/fbx/mug_empty.fbx",
@@ -718,10 +715,9 @@
       "sha256": "639cd0ba5106fbdf65370b52b9290091d3bd92fe267693abc8dc474471bb800f",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/fbx/ranger_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/ranger_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/fbx/rogue_texture.png",
@@ -730,10 +726,9 @@
       "sha256": "2e2fc741e20e7e2c85b176c8143b49b769bca0d2ed1a1cfc1807a758a0e4d3e1",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/fbx/rogue_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/rogue_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_badge.fbx",
@@ -1090,10 +1085,9 @@
       "sha256": "f11434d3e5e4df929dacd2c69d15734effb82babf8176a80bb040d2007f5f882",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/gltf/barbarian_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/barbarian_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/gltf/bow.bin",
@@ -1222,10 +1216,9 @@
       "sha256": "028db4d1cd8b3471e6ba21686515abd4e36ae582f8b314b71ad2ab1fb5453b12",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/gltf/knight_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/knight_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/gltf/mage_texture.png",
@@ -1234,10 +1227,9 @@
       "sha256": "9ef9672e93b231fc4e0e19238edfae3be22513aaf634df1898f45842ce6e4b5f",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/gltf/mage_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/mage_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/gltf/mug_empty.bin",
@@ -1318,10 +1310,9 @@
       "sha256": "639cd0ba5106fbdf65370b52b9290091d3bd92fe267693abc8dc474471bb800f",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/gltf/ranger_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/ranger_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/gltf/rogue_texture.png",
@@ -1330,10 +1321,9 @@
       "sha256": "2e2fc741e20e7e2c85b176c8143b49b769bca0d2ed1a1cfc1807a758a0e4d3e1",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/gltf/rogue_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/rogue_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_badge.bin",
@@ -1774,10 +1764,9 @@
       "sha256": "9eba3317227410cc1fb0aa3560bf94756b0389777cbd1e09d58a534d60e08547",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_bow_bundle.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_bow.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_bow_bundle.obj",
@@ -1822,10 +1811,9 @@
       "sha256": "d053c8d304810c7d8f5573330b3aa50a17e53eb40637552a86bd8fa4e08fd451",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_crossbow_bundle.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_crossbow.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_crossbow_bundle.obj",
@@ -1870,10 +1858,9 @@
       "sha256": "6e1b2447d12e15c2524dbd3c55cea825164010f2eb9a31ec88aafba59d01773a",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/axe_2handed.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/axe_1handed.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/axe_2handed.obj",
@@ -1894,10 +1881,9 @@
       "sha256": "f11434d3e5e4df929dacd2c69d15734effb82babf8176a80bb040d2007f5f882",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/barbarian_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/barbarian_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/bow.mtl",
@@ -1906,10 +1892,9 @@
       "sha256": "9eba3317227410cc1fb0aa3560bf94756b0389777cbd1e09d58a534d60e08547",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/bow.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_bow.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/bow.obj",
@@ -1930,10 +1915,9 @@
       "sha256": "9eba3317227410cc1fb0aa3560bf94756b0389777cbd1e09d58a534d60e08547",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/bow_withString.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_bow.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/bow_withString.obj",
@@ -1954,10 +1938,9 @@
       "sha256": "d053c8d304810c7d8f5573330b3aa50a17e53eb40637552a86bd8fa4e08fd451",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/crossbow_1handed.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_crossbow.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/crossbow_1handed.obj",
@@ -1978,10 +1961,9 @@
       "sha256": "d053c8d304810c7d8f5573330b3aa50a17e53eb40637552a86bd8fa4e08fd451",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/crossbow_2handed.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_crossbow.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/crossbow_2handed.obj",
@@ -2002,10 +1984,9 @@
       "sha256": "d053c8d304810c7d8f5573330b3aa50a17e53eb40637552a86bd8fa4e08fd451",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/dagger.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_crossbow.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/dagger.obj",
@@ -2026,10 +2007,9 @@
       "sha256": "028db4d1cd8b3471e6ba21686515abd4e36ae582f8b314b71ad2ab1fb5453b12",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/knight_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/knight_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/mage_texture.png",
@@ -2038,10 +2018,9 @@
       "sha256": "9ef9672e93b231fc4e0e19238edfae3be22513aaf634df1898f45842ce6e4b5f",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/mage_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/mage_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/mug_empty.mtl",
@@ -2050,10 +2029,9 @@
       "sha256": "6e1b2447d12e15c2524dbd3c55cea825164010f2eb9a31ec88aafba59d01773a",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/mug_empty.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/axe_1handed.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/mug_empty.obj",
@@ -2074,10 +2052,9 @@
       "sha256": "6e1b2447d12e15c2524dbd3c55cea825164010f2eb9a31ec88aafba59d01773a",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/mug_full.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/axe_1handed.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/mug_full.obj",
@@ -2098,10 +2075,9 @@
       "sha256": "d053c8d304810c7d8f5573330b3aa50a17e53eb40637552a86bd8fa4e08fd451",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/quiver.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_crossbow.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/quiver.obj",
@@ -2122,10 +2098,9 @@
       "sha256": "639cd0ba5106fbdf65370b52b9290091d3bd92fe267693abc8dc474471bb800f",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/ranger_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/ranger_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/rogue_texture.png",
@@ -2134,10 +2109,9 @@
       "sha256": "2e2fc741e20e7e2c85b176c8143b49b769bca0d2ed1a1cfc1807a758a0e4d3e1",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/rogue_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/rogue_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/shield_badge.mtl",
@@ -2170,10 +2144,9 @@
       "sha256": "e44330e32bee2b477ed74a873847f463afc22573e4e304a3401490153da6ace5",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_badge_color.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_badge.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/shield_badge_color.obj",
@@ -2194,10 +2167,9 @@
       "sha256": "e44330e32bee2b477ed74a873847f463afc22573e4e304a3401490153da6ace5",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_round.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_badge.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/shield_round.obj",
@@ -2218,10 +2190,9 @@
       "sha256": "6e1b2447d12e15c2524dbd3c55cea825164010f2eb9a31ec88aafba59d01773a",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_round_barbarian.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/axe_1handed.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/shield_round_barbarian.obj",
@@ -2242,10 +2213,9 @@
       "sha256": "e44330e32bee2b477ed74a873847f463afc22573e4e304a3401490153da6ace5",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_round_color.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_badge.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/shield_round_color.obj",
@@ -2266,10 +2236,9 @@
       "sha256": "e44330e32bee2b477ed74a873847f463afc22573e4e304a3401490153da6ace5",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_spikes.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_badge.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/shield_spikes.obj",
@@ -2290,10 +2259,9 @@
       "sha256": "e44330e32bee2b477ed74a873847f463afc22573e4e304a3401490153da6ace5",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_spikes_color.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_badge.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/shield_spikes_color.obj",
@@ -2314,10 +2282,9 @@
       "sha256": "e44330e32bee2b477ed74a873847f463afc22573e4e304a3401490153da6ace5",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_square.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_badge.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/shield_square.obj",
@@ -2338,10 +2305,9 @@
       "sha256": "e44330e32bee2b477ed74a873847f463afc22573e4e304a3401490153da6ace5",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_square_color.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_badge.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/shield_square_color.obj",
@@ -2362,10 +2328,9 @@
       "sha256": "d053c8d304810c7d8f5573330b3aa50a17e53eb40637552a86bd8fa4e08fd451",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/smokebomb.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_crossbow.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/smokebomb.obj",
@@ -2410,10 +2375,9 @@
       "sha256": "e35adb03ed6f146fb549e6da9ddf0e9527c275ee2bd6b4b45fc209a94731f386",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/spellbook_open.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/spellbook_closed.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/spellbook_open.obj",
@@ -2434,10 +2398,9 @@
       "sha256": "e35adb03ed6f146fb549e6da9ddf0e9527c275ee2bd6b4b45fc209a94731f386",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/staff.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/spellbook_closed.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/staff.obj",
@@ -2458,10 +2421,9 @@
       "sha256": "e44330e32bee2b477ed74a873847f463afc22573e4e304a3401490153da6ace5",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/sword_1handed.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_badge.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/sword_1handed.obj",
@@ -2482,10 +2444,9 @@
       "sha256": "e44330e32bee2b477ed74a873847f463afc22573e4e304a3401490153da6ace5",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/sword_2handed.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_badge.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/sword_2handed.obj",
@@ -2506,10 +2467,9 @@
       "sha256": "e44330e32bee2b477ed74a873847f463afc22573e4e304a3401490153da6ace5",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/sword_2handed_color.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_badge.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/sword_2handed_color.obj",
@@ -2530,10 +2490,9 @@
       "sha256": "e35adb03ed6f146fb549e6da9ddf0e9527c275ee2bd6b4b45fc209a94731f386",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Assets/obj/wand.mtl.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/spellbook_closed.mtl"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Assets/obj/wand.obj",
@@ -2626,10 +2585,9 @@
       "sha256": "f11434d3e5e4df929dacd2c69d15734effb82babf8176a80bb040d2007f5f882",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Characters/fbx/barbarian_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/barbarian_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Characters/fbx/knight_texture.png",
@@ -2638,10 +2596,9 @@
       "sha256": "028db4d1cd8b3471e6ba21686515abd4e36ae582f8b314b71ad2ab1fb5453b12",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Characters/fbx/knight_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/knight_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Characters/fbx/mage_texture.png",
@@ -2650,10 +2607,9 @@
       "sha256": "9ef9672e93b231fc4e0e19238edfae3be22513aaf634df1898f45842ce6e4b5f",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Characters/fbx/mage_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/mage_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Characters/fbx/ranger_texture.png",
@@ -2662,10 +2618,9 @@
       "sha256": "639cd0ba5106fbdf65370b52b9290091d3bd92fe267693abc8dc474471bb800f",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Characters/fbx/ranger_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/ranger_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Characters/fbx/rogue_texture.png",
@@ -2674,10 +2629,9 @@
       "sha256": "2e2fc741e20e7e2c85b176c8143b49b769bca0d2ed1a1cfc1807a758a0e4d3e1",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Characters/fbx/rogue_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/rogue_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Characters/gltf/Barbarian.glb",
@@ -2758,10 +2712,9 @@
       "sha256": "f11434d3e5e4df929dacd2c69d15734effb82babf8176a80bb040d2007f5f882",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Characters/gltf/barbarian_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/barbarian_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Characters/gltf/knight_texture.png",
@@ -2770,10 +2723,9 @@
       "sha256": "028db4d1cd8b3471e6ba21686515abd4e36ae582f8b314b71ad2ab1fb5453b12",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Characters/gltf/knight_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/knight_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Characters/gltf/mage_texture.png",
@@ -2782,10 +2734,9 @@
       "sha256": "9ef9672e93b231fc4e0e19238edfae3be22513aaf634df1898f45842ce6e4b5f",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Characters/gltf/mage_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/mage_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Characters/gltf/ranger_texture.png",
@@ -2794,10 +2745,9 @@
       "sha256": "639cd0ba5106fbdf65370b52b9290091d3bd92fe267693abc8dc474471bb800f",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Characters/gltf/ranger_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/ranger_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Characters/gltf/rogue_texture.png",
@@ -2806,10 +2756,9 @@
       "sha256": "2e2fc741e20e7e2c85b176c8143b49b769bca0d2ed1a1cfc1807a758a0e4d3e1",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Characters/gltf/rogue_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/rogue_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/License.txt",
@@ -2955,10 +2904,9 @@
       "sha256": "f11434d3e5e4df929dacd2c69d15734effb82babf8176a80bb040d2007f5f882",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Textures/barbarian_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/barbarian_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Textures/knight_texture.png",
@@ -2967,10 +2915,9 @@
       "sha256": "028db4d1cd8b3471e6ba21686515abd4e36ae582f8b314b71ad2ab1fb5453b12",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Textures/knight_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/knight_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Textures/mage_texture.png",
@@ -2979,10 +2926,9 @@
       "sha256": "9ef9672e93b231fc4e0e19238edfae3be22513aaf634df1898f45842ce6e4b5f",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Textures/mage_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/mage_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Textures/ranger_texture.png",
@@ -2991,10 +2937,9 @@
       "sha256": "639cd0ba5106fbdf65370b52b9290091d3bd92fe267693abc8dc474471bb800f",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Textures/ranger_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/ranger_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/Textures/rogue_texture.png",
@@ -3003,10 +2948,9 @@
       "sha256": "2e2fc741e20e7e2c85b176c8143b49b769bca0d2ed1a1cfc1807a758a0e4d3e1",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
-      "chunkPaths": [
-        "chunks/KayKit_Adventurers_2.0_FREE/Textures/rogue_texture.png.part0001.txt"
-      ]
+      "chunkCount": 0,
+      "chunkPaths": [],
+      "dupeOf": "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/rogue_texture.png"
     },
     {
       "originalPath": "KayKit_Adventurers_2.0_FREE/contents.png",

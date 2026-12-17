@@ -2,6 +2,9 @@
   "schema": 1,
   "note": "sha256 -> known stored locations. Used by the duplicate guard.",
   "hashes": {
+    "0058f761d01d6465717badb13565f1ad1cfbc3afa7841b993cc6902e3a9bea08": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/fbx/Ranger.fbx"
+    ],
     "00899e7d2cceebab8c07456ca1c25e54e441eb271bb3427c3d12e371c2ef5189": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_Beard.fbx"
     ],
@@ -17,11 +20,29 @@
     "0220ea93dfdb92cecf475657c35a1fb61ca7f4140465afe028e43762055e96ad": [
       "kenney_animated-characters-protagonists/Animations/GLB format/walk.glb"
     ],
+    "0267d2a95857fff018384f732c617919030153fa650ba42f32b4fd9f1ae522b8": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/smokebomb.fbx"
+    ],
+    "028db4d1cd8b3471e6ba21686515abd4e36ae582f8b314b71ad2ab1fb5453b12": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/knight_texture.png"
+    ],
+    "038e567eea52edc4182fc2e7fafdaab8ecde78ce0ed792e4c400b6754429157b": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/mug_empty.fbx"
+    ],
     "050fe9f39c61f62c00691303fa44f85cbd6548d385f27d95011fa9936d2b48a3": [
       "Quaternius_Monsters_Bestiary_GLB/Wasp.glb"
     ],
     "05120793555ee10de54ee674bea79b39d2a7dcc8c0ca84654edc82bf3662a38d": [
       "kenney_animated-characters-protagonists/Animations/GLB format/attack.glb"
+    ],
+    "0548c3441b3ef0521a18be81a0ede5b0720802350b0fe808504bbf80ed408732": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/wand.obj"
+    ],
+    "066f8d2931471d1c5a0e7d82c251e8792de6d2612cedf986e22d0513d7ff811a": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/crossbow_2handed.obj"
+    ],
+    "0688eac2af9857c6591240a0a8215442ac570cd9e769fe99d88e238520bfbf07": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/arrow_crossbow.fbx"
     ],
     "06899fc9e557994e4f42e30162b30ba2d9a7913f2415801c796040f76ddbe75d": [
       "Freesound_World_Audio_OGG/sfx_build.ogg"
@@ -41,14 +62,38 @@
     "096a7a4ea5bcadc588f4c1e95f04b3461f8a20f3643a0308cfd23e81e180ab32": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_BuzzedFemale.gltf"
     ],
+    "0a3420d6cbbf00694e625d84e55c2afbf0a7284c4280c46642f62f066dbd3950": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Animations/fbx/Rig_Medium/Rig_Medium_General.fbx"
+    ],
     "0b30d2006292ce70c671953cb87f8b95c76daf931ecf6521f2293563b7fe3ca0": [
       "Quaternius_Nature_Village_GLB/village/Entrance.glb"
     ],
     "0b77f8b11ff84e58fa621b0697d6226bfdc2c826870de1f33d301fde11038943": [
       "kenney_animated-characters-protagonists/Animations/FBX format/kick.fbx"
     ],
+    "0c506e4a76c5ef50f7908f5d8c1242315fb3d2f8b6281ff10909cf11785a5ae5": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_badge.gltf"
+    ],
+    "0ce0dc3e7a3723b0530e46190cd0f13b14ce712d142f9da4979656d6f4390eea": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_spikes_color.bin"
+    ],
+    "0d809787d68ebec76099a4ddb7063fab24cd5201a2168209d7c95ce269e574fa": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_round.fbx"
+    ],
+    "0e52e18a7915c9bfd08ed9d45482a20c9a6a6f8658018f9de6f015440914029e": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Samples/barbarian_Large.png"
+    ],
+    "0e689cf61e686a108fb5a08229007e429669ed22b9458aad4c096825755a7c62": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_round_color.bin"
+    ],
     "0f4beaf0fe360a7732e58bbe3dbf60a2422367fbea60cb9ea4add968f383268e": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/License_Standard.txt"
+    ],
+    "0f54b400d679d72eb3d3c153ec4be02ed2c7ee5d69c7790062cee8e4d5d3c72d": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/axe_2handed.fbx"
+    ],
+    "0f9411f6b32b8650cfdfd3d54b74a36486925974d9eb8c746efb9013050029a7": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/dagger.fbx"
     ],
     "1005c97901cc6eb09d0d9f8b11fb2a692f1dab90229498b27cd50b87c48f96e8": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Eyebrows_Regular.fbx"
@@ -56,17 +101,26 @@
     "106ac5aef624710d5a8e14ce076d73b4fd85312688cc80cebb6bd45cf61daefe": [
       "Quaternius_Nature_Village_GLB/village/Inn.glb"
     ],
+    "11422afd50abf7e8c92ea107e2e0bc94abd38023d6d15f55ad580347efbfa29e": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Animations/gltf/Rig_Medium/Rig_Medium_MovementBasic.glb"
+    ],
     "11b8092c27f17b329210d057eb69019d73130154b45a396b32801975099ffdf5": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Regular.bin"
     ],
     "12aece21fecd08fb079d2fa390faa40c705e26ea8f779b5005b8bf6cbe501837": [
       "Ultimate_Modular_Women_Pack-glb/Suit.glb"
     ],
+    "12fb8170469444907c00c16149fc9f1679074795a2e0f29cffa7391ac8202c36": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/bow.bin"
+    ],
     "130bb5c3dc661bc1f01cdcfd27440693b1863b9544ce5d8e025ed6947a2eb706": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_SimpleParted.fbx"
     ],
     "13996da35c7afbf8cb5097da37207ee5b7c2e2904d4ab9e2ace9843030fff8d5": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Long.bin"
+    ],
+    "13de95ce9bbbdc3b1602e15e402c3e7f424c0947f78deb74e9be9bce9f02197b": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_round_color.fbx"
     ],
     "160e6b52e6e696fe363e64ea126b0c49bb410e558808f6a96b18322d519f8448": [
       "kenney_animated-characters-protagonists/Models/FBX format/character-large.fbx"
@@ -96,6 +150,9 @@
     "19b9b99c84d41c0b1124fe286ac3b99668d2f2d489d44affa559188881448d75": [
       "Quaternius_Nature_Village_GLB/village/MarketStand_1.glb"
     ],
+    "19f07f5b06e095d3db904daabef6da8e4d75664954eff26d4a26d38f8550dde8": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/spellbook_closed.obj"
+    ],
     "1a7fb4bb8850860eff36aabd60d65d19273a4a072b3c638001fbb38e42add4de": [
       "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Female Mannequin/Unity/Mannequin_F.fbx"
     ],
@@ -105,20 +162,35 @@
     "1b1e55db79d3ddf68c419e892a342c46e1073195e52355f4e7b63cfa2711a60e": [
       "kenney_animated-characters-protagonists/Models/GLB format/character-small.glb"
     ],
+    "1c0e4868e64347f1016046c0904544fc23cf495a87a63ab6b014758a2e19a957": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/mug_empty.bin"
+    ],
     "1d9ecad0a65c0c858a216ff25f224d02b18ce86fa0ed4df8f9ecece43f3a745c": [
       "Quaternius_Monsters_Bestiary_GLB/Velociraptor.glb"
     ],
     "1e3ea29e18a13602c76c63571ca66817741efb91adf0a2a39dc355480341c290": [
       "Aetheria_LowPoly_World_Props_GLB/water_lake.glb"
     ],
+    "1f00b2cddc144e3274f971c6f386069789f596292b0241522fd87466d0cb0b95": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/crossbow_2handed.bin"
+    ],
     "1f3a218ea498b47c1c30f4155e2334a3cc297e13b3b56833f598bc7df5839e79": [
       "PolyHaven_Terrain_PBR_Textures/grass_rock_rough.jpg"
+    ],
+    "1f7d891bde50b879c70965f155b7b765b166dc3f8518e5abb86c0002f191a26e": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/gltf/Mage.glb"
     ],
     "1f9ac00f442c4342fae060150a2cfb5a825f7e3b6e8ffd8ce01044e4fe31f7c9": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Unity_Setup.png"
     ],
     "206f14b69e05758425278f074eb61a730bfe40250e7cc30e0c433ab0b05342c7": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_Long.fbx"
+    ],
+    "2091b19054c9b97d5ebd71329ed78068ae9825a0aedf18ae8b6302f6cec97969": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/quiver.bin"
+    ],
+    "20f38e1cda4ae3bd23301ee7c9e4df282a70d8c5ce300494a43f7cbd639a2b4f": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/arrow_crossbow_bundle.fbx"
     ],
     "214dff8981ab87319b2acfaf1ad9143db020989afa14896a0d70048a667e17e3": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Hair_2_Normal.png",
@@ -133,8 +205,17 @@
     "23017b9a2cf917b599f7ff522e5412c6af4752c9db41beaba2142e41f93d2dd7": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_Buzzed.fbx"
     ],
+    "23a4c27d4e700159217033c84fcca1ab81c52ba1a3d557581a07543d4edc68b0": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/axe_2handed.bin"
+    ],
     "248b55686c0564e118402779a2c98bcc9cc144bb4a31ebc80231bfd825394645": [
       "Quaternius_Nature_Village_GLB/nature/Willow_1.glb"
+    ],
+    "25646537632555f2a4e5ae90320bce251bbc5af541e8897960ad4514122110b9": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/staff.gltf"
+    ],
+    "2623e3b80cd5378e780e37bbd0444e0324d67a98ea89a14bd8d26301b06b9278": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_square_color.fbx"
     ],
     "264fc6abe5be8c091a1c6f293dce9e8ae79b96b50ccec45f0a7fb12201db1d7c": [
       "Quaternius_Nature_Village_GLB/village/Blacksmith.glb"
@@ -148,20 +229,56 @@
     "2724f6fa8456c63941ebd7d734e7403d9ebdf5a93f3c91e300f400739c38d97e": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_Long.fbx"
     ],
+    "27622db91dbc2d8deaf89636462cc66291f902c22cc4a5a30411ebde4dd6a2cd": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/crossbow_1handed.gltf"
+    ],
+    "27b90a0bc00bfd5df55678594dab3f1a3ff93673ffd189ce48a33ba03fa2b5f0": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_crossbow_bundle.obj"
+    ],
     "27e2c63e8f98c79fb600268ffcc92b36c621b8653b5a7dcbadb08328f3f887a9": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Long.gltf"
     ],
     "29ca47ba6d5bfec3682bb8b266d67aa5f724dc1108132403a7b91436a077342d": [
       "kenney_animated-characters-protagonists/Skins/cyborg-feminine.png"
     ],
+    "2a4abdeee9b9ddc159201e22ac5d5e91b8ee48b89dd1b83eec8a47285bff8e24": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/axe_2handed.fbx"
+    ],
+    "2a4c286f12d047aef2ad84a135b23d2f548001ad8befe14328bf4e4461df5ef7": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/shield_badge_color.fbx"
+    ],
+    "2a6074d46c3e337f84f0295d0ea862b116fec7d816db8d027d75a464311228b6": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/sword_1handed.gltf"
+    ],
+    "2ae583e6089eddf48f78ddffe1decd4b05f9d9ce47360a113d44856946d78d5a": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/bow_withString.bin"
+    ],
+    "2b5c1b1c8905c7d595517ff3253e31dfd3edac70ff77180bf9dcf27a0da6168b": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/mug_full.gltf"
+    ],
     "2b60d9b6c9483ccb2d8db0f608aff1e4782ad2a37995c11e1ba59a7e316493c0": [
       "Quaternius_Nature_Village_GLB/village/Gazebo.glb"
+    ],
+    "2b7106437c1d44b393cbf03a6bfd2634d5bf267ec122922b7e00d60b13a7fa74": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/crossbow_1handed.bin"
     ],
     "2bb3593575e21c9af39a53e48c42c1314b0a894e9577f3f14abffcb145cd56c5": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Buns.gltf"
     ],
+    "2be8fbfb02a7f789b4c62990b27776ea6577fd484ac6fe58fa1876f796aa8b9a": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/shield_square.fbx"
+    ],
+    "2c92841a569202ec419e8f79c9a6a5fa9e94cae46b707e68ff9faed52408f8bf": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/quiver.obj"
+    ],
+    "2e2fc741e20e7e2c85b176c8143b49b769bca0d2ed1a1cfc1807a758a0e4d3e1": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/rogue_texture.png"
+    ],
     "2ee6cc3fe888d9b144afa8cc4b2ab7bfc5d13a0d5b7548df777f61f64ad65fa6": [
       "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Female Mannequin/Unreal-Godot/Mannequin_F.glb"
+    ],
+    "2eef4e7b6ec5b5f70638bd7a8355023f6e764c95e218ee0749385c7bff17d8e8": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/fbx/Barbarian.fbx"
     ],
     "2f3519156ebbd28ab47a3d8600cecfcbbea63cc25eba044effa154b280d87d48": [
       "Quaternius_Nature_Village_GLB/village/Tent.glb"
@@ -172,8 +289,17 @@
     "333743b52885214b428b0ac53b7cb6a125fee87a9714c6380e00c53a61d06413": [
       "kenney_animated-characters-protagonists/Animations/GLB format/punch.glb"
     ],
+    "335b61e77f3470b8de292f6e56198dc8d172af6117356a9c372ee7dcc23cf637": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/axe_1handed.fbx"
+    ],
+    "33b888630a55afed27f0054f036b1f498c487fa71dddd879bac3172923ffb62a": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Animations/Click here for more Free Animations.url"
+    ],
     "33c75a91de0734e4679427735117a6e7e97f0a150ab0431b16108456b0a63254": [
       "Aetheria_LowPoly_World_Props_GLB/timber_log.glb"
+    ],
+    "33ed062eeaaee403c51068c65428bd1c71c03f8bd97d354f53f0319b7ac5776e": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/sword_1handed.obj"
     ],
     "3447416d55d5cf3a82311c4941578068d544cc4cfa1d49a6a26a28c98b96c393": [
       "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Female Mannequin/README.txt"
@@ -184,17 +310,32 @@
     "3645858289beb51643155a924e5148735dd5fe226230532936375c06ba829dec": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Normal.png"
     ],
+    "37203cfea4150b1b14275fcc7cc8c589a8e13696c84ccfa9014393f463ce3a10": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/staff.obj"
+    ],
     "38e4e6429d8af5849bb23e9585266f8c17dfe3e987bda89dec58f606aaedcf31": [
       "Ultimate_Modular_Women_Pack-glb/Adventurer.glb"
     ],
     "39f1306790e50996916e77797c6a444df98bb5a6215f5af201819ed37eac835c": [
       "Quaternius_Nature_Village_GLB/village/Fence.glb"
     ],
+    "3a0b0166b9d61d58dcaaa739c3cc0538be46e00d2928dd5cb513d9a41770d2e9": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/gltf/Ranger.glb"
+    ],
     "3a8220a485b33d05d879115a50697728b45a151781106033afb8b8c243fca208": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.bin"
     ],
+    "3b1944cae6b3204187c126bb0f34f3bb43539fb4537813ba7cc94d285ab1c059": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/bow.fbx"
+    ],
     "3b90600cbd90d1e8b39bcb0befee4333388003a82af9d0ff00825d144cf99373": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Female_Normal.png"
+    ],
+    "3ba61390f950b12824d7d626cff32393a831e6655bf985e47ff716b39cff15f7": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/sword_2handed_color.gltf"
+    ],
+    "3c0f04767c839868df1f852cb335848c3ba7d94da3078e4c7f8a422f2369560c": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_badge.bin"
     ],
     "3e02ecfe5a0c0631d0edb0763aa3760a8b68839582f2dd6b71ad53f031d68eda": [
       "Vuena_CC0_Monsters_Owl_GLB/monsters/monster_01_pumpkinhead.glb"
@@ -205,11 +346,23 @@
     "3f30e5a7b0fc6d04d2980a4e937cc5e4b03ca923c9247869168ef13e1b40b747": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_BuzzedFemale.gltf"
     ],
+    "3f9ab46d945748bd8a067c56bdb9abc30ad4493187349b56da13a49556f96056": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/bow_withString.fbx"
+    ],
+    "415643871da87a21062c541c7f77fde15636f6f65baf6fbc03c63aa5873872e0": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/sword_2handed_color.bin"
+    ],
     "419f96dbb8811511e2d515bcdabc085ff2f219ec7b8b4e91050a84cba6888fe9": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Ligh.png"
     ],
     "41aab79b037ac1e3ee7935e73b264c3961c08cd74225ef1a60e2f1ac907e79e5": [
       "Quaternius_Monsters_Bestiary_GLB/Snake_angry.glb"
+    ],
+    "42da365328fc8804f44cd3db6becc8bc98729f11862b63e51b42820559d6e1e0": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_round.bin"
+    ],
+    "42ffb9b49e928763fe21fd928675402ebccd3750ccd89bcec8d186e12c6fdccd": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/sword_2handed.gltf"
     ],
     "4302de7b7390d2a787d40bed6513e914695d89e3e959613c8e22fa586e92ecab": [
       "Freesound_World_Audio_OGG/sfx_footstep.ogg"
@@ -219,6 +372,9 @@
     ],
     "43752a4c8f2464eb2494a8ab179bf7ad237638a3d47fb3de0a38361db40e1451": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Buzzed.gltf"
+    ],
+    "43796b063aa9501cc79cf11e801b98ce0c218022dea850e7b6b33387dd4b89da": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/axe_1handed.gltf"
     ],
     "4496f332ef179aa21e1e895c0f1dd9b84d56d1549ca41fb178268815a3810f31": [
       "PolyHaven_Terrain_PBR_Textures/cliff_rock_nor.jpg"
@@ -232,23 +388,50 @@
     "45cfb65bedb6984510b15cadf12e55c872961380228d971d1e434af438e70f8b": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_Buzzed.fbx"
     ],
+    "48a131db37ea957f3fd4323140cbaf8a7bad3918cacf7835f21caa46d358143e": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/shield_spikes_color.fbx"
+    ],
     "48fcdac8751e85c1d08ac9ff25b5c4d649e5b5d450d37ad8743b9f111a3a7e04": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_BuzzedFemale.bin"
+    ],
+    "491b2cc1f36bbc0b38fa41f81b2ca10160b9ae6526ea3ced0109708ac7d9d750": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_round_color.gltf"
     ],
     "49e317a075b33107a612e44d583e3b44fb379b5d05ee87fe4d8000df77ebad29": [
       "Aetheria_LowPoly_World_Props_GLB/crate_supply.glb"
     ],
+    "4b8349a49cd4cde737e31c7130ca03555a66ec22e376f42764180400ecdcfb20": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/dagger.fbx"
+    ],
+    "4cf311c021d81fd418b8eed01dec8f8af743d8f74dd81722f7c5f42f3ba89633": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/spellbook_closed.bin"
+    ],
     "4e00eb2d8196cebacd027e3360b9da6431d8915e27e1b5262c14f20eaaa6dced": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Female_Roughness.png"
     ],
+    "4e8100535e482ed9e2cdd5b32b1e3dc301dcff92f472bb9f6047d1021f4433b1": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/sword_2handed.bin"
+    ],
+    "4e948103979c35a8b4cfae14bd875b484ae23da2dc2bfe98207ad8b69a640fef": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_round_barbarian.bin"
+    ],
+    "4f4b130928020e0303ad5fe5fd261deac9d38f7e86b52b08cc92ad19fae74710": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Samples/knight.png"
+    ],
     "4f6d4c010201278483da8d6d46ec40e3beb8d9e679ec2139bed216c561bccd38": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Buns.bin"
+    ],
+    "4fb88bce730368e362fb833769000a8a0d84e956c09531b7564d63d293339182": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/staff.fbx"
     ],
     "5079fd95603bdd34700abd42ca6bcf43b615929f29134822aeb63a3a8bb3400c": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Roughness.png"
     ],
     "50b0cd5ca91c1bbed42d15dba159977e8bca1aa8f0b360401aaecda9b5c3ded6": [
       "kenney_animated-characters-protagonists/Skins/Source/skater-masculine.svg"
+    ],
+    "519b910e2511616bfed773c743b67decc30b379d9f24ef5c0d98a238d6e6d2e3": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/mug_full.fbx"
     ],
     "51e15acb0eec4397e491126423e58f3e4fd85acba41daccbed1170adbe45a44f": [
       "kenney_animated-characters-protagonists/Sample.png"
@@ -259,8 +442,17 @@
     "52da1303f33042b361e937e0a7a5baba09d4fcf05d92b42a07f17c1e4a29fc52": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Eyebrows_Regular.fbx"
     ],
+    "53958c479ae09944b83b5049a435f657aced8d89e47d14b39d0da99623b2139e": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_spikes.fbx"
+    ],
+    "543c2abf89eee3bf8a3e1a4d066fd47e105c65b318c3f48e0dbc20dfb027dcf4": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/quiver.gltf"
+    ],
     "548cb35f9216ffa0e38530a79e1a383cec13b241dd114125e054145bc1abe375": [
       "kenney_animated-characters-protagonists/Skins/adventurer.png"
+    ],
+    "54ed559b5b44b1d3fa0af1abb2d97bc72793788148bb9c2af40b5e037904adc1": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_badge_color.bin"
     ],
     "55b9782bc22a10e7b36e8e1bde9021ce7d8b4a3a9584aa807d1fea0c3f78c561": [
       "kenney_animated-characters-protagonists/Models/FBX format/character-feminine.fbx"
@@ -268,14 +460,26 @@
     "5600fb2cd2fc8f6bdd76d48519289c946a14c968008b3712b54c53d04edb80fc": [
       "Aetheria_LowPoly_World_Props_GLB/quest_beacon.glb"
     ],
+    "561ebaa597d65f145bf2391f64a974db391873a871d76c20e3148eac28f0e00d": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_round.obj"
+    ],
     "56993ecd73d86a5ada6323f5265ca25e236b331b3ab68f8b81e3052064346a53": [
       "kenney_animated-characters-protagonists/Skins/Source/adventurer.svg"
+    ],
+    "56e1e15b8796b2982c63f2c6beaf7e432abb5b5c985ba6bc7902e63eda884ede": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/More KayKit Assets.url"
     ],
     "56f8d5f798add0e953ac6a8fb5aec73cce0792ed0fc1a71b411e2265523e2580": [
       "kenney_animated-characters-protagonists/Models/FBX format/character-small.fbx"
     ],
     "57031e1b6102dd9bec3e27e966655588d18c3fdede34232a6b6497ce57030a85": [
       "Quaternius_Nature_Village_GLB/village/Crate.glb"
+    ],
+    "57270428cb4a7ebf60bac83d5c18093baa8ec28d573f2780b54c3678b52d471d": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/contents.png"
+    ],
+    "578911e8317bfceb428f801ea2701c8ab4e06cce70beeeaaf965ee9a7186ca62": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/staff.bin"
     ],
     "57c6359703a37e346ee38a9c7ba55c8dee761c0a02da99847d06f5a91728f3cc": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_SimpleParted.bin"
@@ -287,23 +491,71 @@
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_1_Normal.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Textures/Normals Unity - Godot/T_Hair_1_Normal.png"
     ],
+    "59ff4f962170fcc51bcf7dac6b15e6a9a0a89184f8a7096de1d23bef7b0b9828": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/sword_1handed.fbx"
+    ],
     "5a5f5de6f18e9c91cdbc40eb26319ec85cc45070bc00965bc2737beb4b2984ea": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Unity/UAL1_Standard_RM.fbx"
+    ],
+    "5a8481e22de01576473f5722db8b3dafd428e932b49cb76372aa1694ef6cfacf": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_round_barbarian.obj"
+    ],
+    "5af877d2931c279f7fc2bf574c006e0d8873c6e646029b885286c91d3c1d15c4": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Samples/engineer.png"
     ],
     "5b226ec4d3f5e7794b8034db70e930e869abe08db3665b023b37a7cbdcca5a7c": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_BuzzedFemale.fbx"
     ],
+    "5b48037236c126a84d50b971fff24b645f51f5dc22976867aa73b5edd03942ec": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/axe_2handed.obj"
+    ],
     "5d4b5452ff879ed1d516694be57d1106c070c7133e747a8c9432b01ebf20e908": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buzzed.bin"
+    ],
+    "5d9bfbd7bfe0a21de1cbab8ed226c31757576e36043a80f8e9106311893a371d": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/fbx/Rogue_Hooded.fbx"
+    ],
+    "5df79fe0537ae4772084e06ff28cf0604c3c78ddffed0ac54fd92fbe39cfd512": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/arrow_bow.fbx"
     ],
     "5e98acd3561c814127326fdc78e74f20dfa1c3397760006d17ebaea4c8d7a24d": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_SimpleParted.fbx"
     ],
+    "5ec747dcc38e36b5b55f9d2c4dc629507bf404741b2dfbc2b238d504266e5ffd": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_round_color.obj"
+    ],
+    "5f02a7ecdf80de88f2e35d0001523eb3cc3671d548a01a8aae689a34a952e753": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/quiver.fbx"
+    ],
+    "5f725c0f745f36078c7238968cd5c04843cbc6260689eb6e7f5e2bbd7ffdd7ad": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Animations/gltf/Rig_Medium/Rig_Medium_General.glb"
+    ],
+    "5f89b2e927fc6a5d4308e829e9c931e3c095ea70ad759cfdfe6005ac4e33814d": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_spikes.gltf"
+    ],
+    "60dd845f6c7c149e0465a808539b20906f7439e73a98fa0d82fcd85f660bf6d8": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/arrow_bow_bundle.fbx"
+    ],
     "61c05d351070fb5fb9f7c1b46b53f59cfd9625ddd16ba8de1ef3855f35557f72": [
       "Quaternius_Nature_Village_GLB/nature/CommonTree_1.glb"
     ],
+    "638d07d2e437f19d38f5ce23bec1520ee5a74b434f03399eacefc84aa949191c": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_bow.obj"
+    ],
+    "6392f619655a0869a5255dc9702e50027c72c19de6b17b3eecec1492bfd2a800": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/wand.gltf"
+    ],
+    "639cd0ba5106fbdf65370b52b9290091d3bd92fe267693abc8dc474471bb800f": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/ranger_texture.png"
+    ],
+    "656f8a2553d809d5d87e9fd303968c0e76d9de4efd664703de06d8ce9776db26": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_crossbow.obj"
+    ],
     "663d262b2c08c9a8a36dc1a4832c2662f3f2b6ac1000cb74bb2fff0acaa529a7": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Eyebrows_Female.fbx"
+    ],
+    "66aba5b3d2a9e3e02ced346cc3882b017a2d6d22e9b9de91d9fdbe3ed93a2f89": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/spellbook_open.obj"
     ],
     "675541ea0dfc95fe125264bc8c59eee543269469b4793ba7c20e6df58709f4c0": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_Beard.fbx"
@@ -320,20 +572,44 @@
     "6a34267233587ccd3a0e0fb0582a4c8aa37720cc65d5c549abdf3839fbbe9991": [
       "kenney_animated-characters-protagonists/Animations/FBX format/walk.fbx"
     ],
+    "6b0339d304a07d87ac0a02028d1822078e581924eddf9c7c7f2049132ad89ec4": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Animations/fbx/Rig_Medium/Rig_Medium_MovementBasic.fbx"
+    ],
+    "6b159306dd9c6c3da29f0bb2f479c560c5a9f6e9d0e787d769d897e272a7886b": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/sword_2handed_color.fbx"
+    ],
+    "6b2eaa91b65e04285be7d6c030228f0d2f33d498b807ee791b1f2cc6449059ee": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/spellbook_closed.fbx"
+    ],
     "6bf561bb3d4c1d1cfbc32d925f2afb47fa06b1ddabe180426d4cc4d3cfd12ee1": [
       "Quaternius_Nature_Village_GLB/village/Axe.glb"
     ],
     "6c57c19a6286c4eee8fef85b6aadf6c2e2ff265d62748f74a1f6354cbe6ceeb9": [
       "Freesound_World_Audio_OGG/sfx_campfire.ogg"
     ],
+    "6cf480cbba5dccd7d930b36b8ff80e63ba9ced4d834d7bb1ce6c3ba46736b8b2": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_spikes_color.gltf"
+    ],
     "6d01f55c6e4c49a2c9963e147e561945ae2c83958c8ca667d90a6bffdbfac061": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/License.txt"
+    ],
+    "6d3fcc2bc36760e40789c7f86534ef6cc17710f76954f10db8513bdbf9fd030d": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/arrow_crossbow.bin"
+    ],
+    "6dd13360be3e748bd30e2fb26a20e233905f323f09371f8f38580edc9833e088": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/arrow_crossbow_bundle.bin"
     ],
     "6e026957d1c445cf44ec1f0e5c00943079b748242c609a43bd42a3f63153e43e": [
       "Aetheria_LowPoly_World_Props_GLB/campfire.glb"
     ],
+    "6e1b2447d12e15c2524dbd3c55cea825164010f2eb9a31ec88aafba59d01773a": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/axe_1handed.mtl"
+    ],
     "6e709c691d4feccda9788df917bf9604e751f02da21cee2bc81bcc3d26b3b580": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buzzed.gltf"
+    ],
+    "6e9cee13e04b0cc17178680be14b23758e4cc210b7368af1bf4bc9a87d3574c8": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/spellbook_open.fbx"
     ],
     "6eac7a8194dd01647efbd940faa92bbb1c3ec5bc32cb8f6a9bc03d2c122f13fd": [
       "kenney_animated-characters-protagonists/Animations/FBX format/attack.fbx"
@@ -344,11 +620,20 @@
     "6f8680e5c9afe2c23a30ca093a97601e2a08715f7fe13ab1bb94600031687092": [
       "Ultimate_Modular_Women_Pack-glb/Sci Fi Character.glb"
     ],
+    "6f97a543f469ecd9848d476b14401849ec4a570cafa452c3c1f72f4817ea8619": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/arrow_crossbow_bundle.fbx"
+    ],
     "703d20f529f7bc46763c4abc59db7df636d1a018e74e348c53341b4a1083608b": [
       "Ultimate_Modular_Women_Pack-glb/Medieval.glb"
     ],
     "7074ebfdd6965680cbf4f2f1a6727935970b238aad0bf8785c60083e853b32c5": [
       "Aetheria_LowPoly_World_Props_GLB/terrain_world.glb"
+    ],
+    "71b2be668dd9bd6af6ead7fdf68427104cabfa6d101f0adb7a7f925decbc967a": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_square_color.obj"
+    ],
+    "72b356c77ab745b81cae8598935185da282b5e00fbec2148700eab818b471082": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/arrow_bow.fbx"
     ],
     "7312e2c5592476f14bbd29282f2b13d9893a63d052f0fd2b245bfc1fa66a5937": [
       "Quaternius_Nature_Village_GLB/nature/Grass.glb"
@@ -362,14 +647,23 @@
     "7612975d40a7520f5a3ca4df19685a88da37ecd3e5c7d10b198a2265baf98047": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_SimpleParted.fbx"
     ],
+    "76a948f4c5222a63850716af9f4839ccd61361cd8ba0dccb7c2afe619ccc2206": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/shield_square_color.fbx"
+    ],
     "773515aff299de98f621b769e3ad1ac5552eed54ea686791f75000014911e203": [
       "kenney_animated-characters-protagonists/Visit Kenney.url"
+    ],
+    "77607a8bb6a91e07e9c396f57fef71bb0babcdbbfddc5652c34102968afcea1b": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/shield_badge.fbx"
     ],
     "77cbb6838bf207fc948848ddb389ea43d4bb30c52ec62c5a2fc84bbf35c88c52": [
       "Ultimate_Modular_Women_Pack-glb/Punk.glb"
     ],
     "781cf9b719d75a9f8d73881d2ca0713fe580d774edc96adaded392aad37a72b7": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Beard.bin"
+    ],
+    "7823fe595c4e67089248efbed9a5405968cac70d9d8bba5947aa1f4b5589c81d": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/sword_2handed.obj"
     ],
     "78ca7eef902206a47c48370445ef3d0ef04fe912dbc3fc688caab5396c7063c5": [
       "Aetheria_LowPoly_World_Props_GLB/tree_pine.glb"
@@ -383,8 +677,32 @@
     "7aed63aeace79f98ffea5d61572de06e9e853cc65325b37f4b8bbc26e11bd516": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_BuzzedFemale.fbx"
     ],
+    "7b32bfdb51cad1bdf147d2c4539c01a4c6a8abc8af16d0911dacc798abad0cb0": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/mug_full.bin"
+    ],
+    "7bc22bd17cfe7621aa1f480fdccc52c821502d927e87b54f1f839367eb4347bb": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/staff.fbx"
+    ],
+    "7c2611eb48e885863cf9256bd7350351efac3714e5224c6964d26482c805bf8d": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/shield_round.fbx"
+    ],
+    "7d4331bf03be5944efcd58833c65f0bc0c8aa1344e60263fdc701ca68523b294": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/mug_empty.gltf"
+    ],
+    "7d70e034e5af0cde3a6e8b2cc53da46af01f6981c79917ad0c6501a7f5c87d16": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_square.gltf"
+    ],
+    "7ea543e11042564631aec7da1ad33b4a03ef1b518f1aacea91e5041cd47079a2": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/bow_withString.fbx"
+    ],
+    "7f09fb14db28de6fcc323706ab0add72ed1d6824e33164c3fa21d50c1a8aa4c2": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/spellbook_open.gltf"
+    ],
     "80013b9791ce12c65fbe693cf669b02ef5c38091c653bf13b9415d2d8380e0ce": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Beard.gltf"
+    ],
+    "80104d5558cf66120dd60519d7b974ed46f968ef024d08338a8ceeb28220c377": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/axe_1handed.obj"
     ],
     "8018e42eca984a3ed87fd4711dad594f1e2598660ceda9718af4b5ed95ab73ec": [
       "Freesound_World_Audio_OGG/sfx_splash.ogg"
@@ -404,11 +722,29 @@
     "8382f3d3b97e2338d2fd26190ddcc095d34d642d0e97105bda807ec87ccfd534": [
       "Quaternius_Animated_Animals_GLB/Wolf.glb"
     ],
+    "844ca0cf2e8dece29a07fdbf1037e4bcff5a90c23c0e2ff7529ce6ffe9f301ae": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/bow.obj"
+    ],
     "84933b9356eb69987e0e07f7fb187c04fbc6ba0639f742868d662e31abf5fcda": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Preview.png"
     ],
     "84be5ef26b07905fa7e196e943c9807bf84138c3a71d87f51c6fd57b85c48c34": [
       "kenney_animated-characters-protagonists/Visit Patreon.url"
+    ],
+    "8698b59caab1efe9ab924bd82c555e9582ad5c7d0d23c9c40efa4047d2a9e2fe": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_square.bin"
+    ],
+    "87123a1fd43ed5206e8be96a5bc89f42a50b7b5bc1cbd94bab3d2421c61013f9": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/arrow_bow_bundle.fbx"
+    ],
+    "871a758f7b42ef4957efc1f80589303a2d0c5cc79ba19fd7e565da248442e68e": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/smokebomb.fbx"
+    ],
+    "888e45aff64aba1bea6ef3abfad27024b2697f7adbab319c089bc70c077c4a5b": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/spellbook_open.bin"
+    ],
+    "88c21c52240617b5761b0e5b710603bf9d6ecba4045782a6725027f3a96ba9b7": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_spikes_color.fbx"
     ],
     "892ccddb266e96fdef4116371b39b7363279f90af3e46cc1f8b645722ed3aa86": [
       "Freesound_World_Audio_OGG/sfx_mine.ogg"
@@ -425,6 +761,9 @@
     "8a9e7bf4ba09c172aef34b1e79d2447c7a9022b4253c9c9ac7ea689fe23279d0": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Hair_Buns.fbx"
     ],
+    "8a9f1798d2e0f8a14cb7ed8880dc82af43f1b277b31bbecd5ae1b8ffb93b865a": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/spellbook_closed.gltf"
+    ],
     "8cee20ab1bc55130092447e810e26df22dd2803eccc54f52137a7d54d7ab88a8": [
       "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Unreal-Godot/UAL2_Standard.glb"
     ],
@@ -434,17 +773,50 @@
     "8e5158984421cfd8ec5040a318a2627911a6dcd7e4b43172bdd7d36f367ad3db": [
       "Quaternius_Nature_Village_GLB/village/Well.glb"
     ],
+    "8e67840391ea3e8866fad4941981310aa498f10258a73eb787bc8f45cd050101": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/bow.fbx"
+    ],
+    "8ef51a6d398b2f07b99c310d8533b2ca8fbc9f7086df150d3e098728e828ac00": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Samples/ranger.png"
+    ],
+    "8f8a94e33f1e366313a91260db42d23b58861d3ba6bad1d627b0b2db4691d228": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Samples/barbarian.png"
+    ],
+    "8fb5b782848f66a3a7170f4c5da723e1441671938d7434ecc3dd417cebaf4fff": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/axe_2handed.gltf"
+    ],
     "8fde3e49385c3b3dc214bfe2bc61dde6f873a06f57cab9b245c8fc2543bc7496": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Godot_Setup.png"
     ],
     "908fe034ca440664a3c7af11b96d7638e453b05b62544160deceb055f397b996": [
       "Quaternius_Nature_Village_GLB/nature/Flowers.glb"
     ],
+    "909561b9e5774d2ab0dcb1cbe66e1c0ea116b6eef5fcb4780ed56fe834b07f58": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/axe_1handed.bin"
+    ],
+    "914f8c886f5cbeaccae82792642a2ea111f4f8ac7ec26bb5e23505c35f5a83ec": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_bow_bundle.obj"
+    ],
+    "9365070cd62179eee4704e49838ab3f9aaf1392952bedfb66107ee4136d3f0eb": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/sword_2handed_color.fbx"
+    ],
+    "93706b75e2bbfc2e6711e0d2ed035facfc2aa816c8e79510c55823b88260ae16": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Patreon.url"
+    ],
+    "93fdc2c3b16fe39bcce37961e287cd17101721a98ddbd2bd94cac8bcda85826b": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_square_color.gltf"
+    ],
     "94500e2e37e09efc8b8b920b8c6437ef1c76ca35863992b82d0d5de6e77122e9": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Long.gltf"
     ],
     "9550d99d6eafdcf1cc7468c58573d9556d7eec71fc111bd8e3a3b8a7ee79afaf": [
       "Aetheria_LowPoly_World_Props_GLB/obelisk_shrine.glb"
+    ],
+    "96f196572282816d798fa34fc2485e963d79b58d666b02ac24170adf7c476954": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Samples/druid.png"
+    ],
+    "97f505a035b1379d65bd24462bce88f169a1be9b64f9835eb0ae63acbe95c62c": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/sword_2handed_color.obj"
     ],
     "980c6eee3a2fb2ee1028d8bdd5bb95f7df983bc9de45e974ee77646b1eafbc70": [
       "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Female Mannequin/Mannequin_F.blend"
@@ -455,12 +827,21 @@
     "996806cadf03c7ae8ea08602e140e00c5588a46d25ae2e082c8ccf67768a07cf": [
       "Quaternius_Nature_Village_GLB/nature/PineTree_3.glb"
     ],
+    "9a7725f296769fa902bdcada8b596c8d5e82f7541c13206be904f856714c5b97": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_badge.fbx"
+    ],
     "9b25cf9200216eb754b79cf4c63b5380c419780788322f3c57cdd2b3e02679a6": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Male_Normal.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/Normals Unity - Godot/T_Superhero_Male_Normal.png"
     ],
+    "9b32cd2e7aa4099342145c08587b85bef17562850abe19ef0332544f03b71821": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/crossbow_1handed.fbx"
+    ],
     "9c249b127154b605b514315c5b055d2baab4e730cdae5ad352a9141a2f7bf960": [
       "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Unity/UAL2_Standard_RM.fbx"
+    ],
+    "9c65b9990301f4bcd9e851eb39793f71ba8dcbd6a9f9e8bbecd8ad18b0f960bd": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/smokebomb.obj"
     ],
     "9cd829fc58b232b0c1e713518ff9afb0b47efd16422f1b78e898ddf7c0c3f948": [
       "Aetheria_LowPoly_World_Props_GLB/rock_boulder.glb"
@@ -468,12 +849,24 @@
     "9d24b43ac63197c3c242349d54d599d7d8dd5bdee6e7ce37847224f3ff1fb14d": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Eyebrows_Female.gltf"
     ],
+    "9eba3317227410cc1fb0aa3560bf94756b0389777cbd1e09d58a534d60e08547": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_bow.mtl"
+    ],
     "9ec086288be9d01964e0d006cd0f29c5f00d067542de846cfb7147af18d79155": [
       "Aetheria_LowPoly_World_Props_GLB/bush_berry.glb"
+    ],
+    "9ec104be838c841eb79baf314c54ba6f7cc97505b75978607e0228f1769a1d0b": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/arrow_bow.bin"
     ],
     "9ed61f7726a54fe346a78b9e5a18905d8e2b88f86235d97f53cd207a26f3f8c7": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Normal.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/Normals Unity - Godot/T_Eye_Normal.png"
+    ],
+    "9ef9672e93b231fc4e0e19238edfae3be22513aaf634df1898f45842ce6e4b5f": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/mage_texture.png"
+    ],
+    "a06d5a433da93bd583536c3f1a636859ad75e5e594a82f33372c0b503e4245c7": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/smokebomb.bin"
     ],
     "a10307dcb7030d364093fae966f01a3776e3482bf7bb0ab0231b16a3e1b65e27": [
       "Quaternius_Nature_Village_GLB/nature/Bush_1.glb"
@@ -481,14 +874,32 @@
     "a2212729826b718e59e698211ed3951c22459b48733b1ee6a24fac0abf74dca8": [
       "Ultimate_Modular_Women_Pack-glb/Animated Woman.glb"
     ],
+    "a2b181785297befb8b9e4a48141fdc627162aa3ceaf35f363a33998ed6cdab45": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/arrow_bow_bundle.bin"
+    ],
     "a3ea019a6ac39dfdffd90f115e480122deffea802a120a5a842c165085f5be89": [
       "Quaternius_Nature_Village_GLB/village/Claymore.glb"
+    ],
+    "a545bdde72151134f3f6d94bf55c5cfd73b0c865d52908bfefb454bb2a178925": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/wand.fbx"
+    ],
+    "a57c38b606178da9eecba24d4bf3041d79993d20ab14206e8012026a1bd7eb88": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/shield_spikes.fbx"
+    ],
+    "a5c29ba321cb9fcf0bd6826724dacd0a55ae9376019675f63fa8c11f0a6bd19c": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/quiver.fbx"
     ],
     "a60ceefb5f7784094174856a0a1deb355f140d3255c60cae5d7ad08200c34949": [
       "Quaternius_Nature_Village_GLB/village/Bonfire_Lit.glb"
     ],
     "a6522fe53d15de21130a957d1bf2b8a9a58d4e4e9a12af646645b667a9bb2d17": [
       "Ultimate_Modular_Women_Pack-glb/Animated Woman-nIItLV9nxS.glb"
+    ],
+    "a6be650e97a2ef53306aee1f2747148dff61086adee977dd51233ba6c6ad1306": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/spellbook_open.fbx"
+    ],
+    "a6e7a9ad4f394bac3cf6f3e57c1928050f1861b38cc23f05fdbd1606ad3f97e3": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/bow_withString.obj"
     ],
     "a74aa37050f26fe336e7dbe5d1e9f01942879dd541c67be2f836633529bc68b7": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Eye_Normal.png"
@@ -499,8 +910,20 @@
     "a91059d18fad4bd3af7546a4226976d8a2139eb82c3fe0790a1c5287c6ac6ed8": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Eyebrows_Regular.gltf"
     ],
+    "a962c42961a6b929f338646d112fc3a3f21cc90bf5b0288fdd0cd3209f4999a1": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/smokebomb.gltf"
+    ],
     "aa2b2d543fd61b6b781ffc23c173eda4baeb026dabb53af5ff3e781ba77ecf68": [
       "kenney_animated-characters-protagonists/Skins/criminal-masculine.png"
+    ],
+    "abdb63f3ee81da3fe8919c1997a2d343c5a73f078f93ec7d6c1edaa84ade60a7": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_spikes.obj"
+    ],
+    "abdecfe3fa864286eb91a9befd5c455770a5443dc01fa22052c634702d0e698a": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/wand.bin"
+    ],
+    "accce97dcde54ddb83b6512f616b7a5f5892aad28a7405b518116ec864725a81": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/crossbow_2handed.gltf"
     ],
     "acf56e7eb64e37ea4ab2a6b072dbbcfd315ba45a511bee141e5541421e2f2238": [
       "Quaternius_Nature_Village_GLB/village/Barrel.glb"
@@ -514,17 +937,32 @@
     "ae6fae77b743a069c94de27005033bed5004e2b3bf4e637553dfac2f15ae5df8": [
       "PolyHaven_Terrain_PBR_Textures/sky_equirect.jpg"
     ],
+    "ae883fc2054cb7125c1545a0352779eac60cb51932b52692d63fa1272cc576a1": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/sword_2handed.fbx"
+    ],
     "aeaf9e9e4eb786660d1a2783d95afc093e85c8386fbdeaeb9fb91fdb666e2955": [
       "Aetheria_LowPoly_World_Props_GLB/cottage_medieval.glb"
     ],
     "aeb3a606d8b9b1818025dbf6b4640ff33f14b0e9676f3cbfe410321e1a1d6a5d": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_BuzzedFemale.fbx"
     ],
+    "aed51b99a3c7244fe6fa4fe0a4446666278289838dab1124dc2c02e64729d345": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/dagger.obj"
+    ],
     "af954ddf85466f5c1c7b9dcd5e9efe94d5c00d50a2f0fb9119e6cb365a824811": [
       "Aetheria_LowPoly_World_Props_GLB/chest_loot.glb"
     ],
+    "b10b1e7a8dfc8253b93a37d757feb708a7c046f9f7b940e7cf83338011af5165": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/mug_empty.obj"
+    ],
+    "b1f3286b601ad2909995d739eebff5b79c6b011c6cfe4b1101709fc968c2ce1c": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/shield_round_barbarian.fbx"
+    ],
     "b2e4b0fc7ab3c619e7f37d36545633ad32d2e8b8f89e1431589421294ad5568e": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Unreal-Engine-README.txt"
+    ],
+    "b59019f054055c5c1356a8c75a93a064f334180183112ab374526000ea6c9f2a": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_badge_color.gltf"
     ],
     "b62fe3b8d09d3d14caca88255d7002108caa6063405658940b2b4807f1fc081a": [
       "kenney_animated-characters-protagonists/Animations/GLB format/jump.glb"
@@ -541,6 +979,9 @@
     "bb61908a02052bc344c075a148c7cec89fa906ef3d446abf92c2cad0de73b906": [
       "Quaternius_Nature_Village_GLB/nature/BushBerries_1.glb"
     ],
+    "bc018b8251fae18c7c2cb247ad9492344855ee53df974447534967c8d7c59ba1": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/sword_1handed.fbx"
+    ],
     "bc7aa863bd22ab0a995cd838cceb4d3a5186ee54ee2fb0108fad85d20c057e6e": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_BaseColor.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Hair_1_BaseColor_png.png",
@@ -551,6 +992,12 @@
     ],
     "bcbdcfc1caa8981b66efa16b93d0a7e2e277ccfa792c5c705878b7a7022bd3fd": [
       "kenney_animated-characters-protagonists/Animations/GLB format/death.glb"
+    ],
+    "bd79ca6abc16f03881c5f53f4149d0a29dfe283bda8d5e2ee5b086ad175d352a": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/arrow_crossbow.fbx"
+    ],
+    "bdff6b1f573110f1704d4e33201600bba6140c7d750f928ebf6037feb1c16b24": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/arrow_bow_bundle.gltf"
     ],
     "be684571ed655a1b892c2c07e6e2aeca053b606c442d34004adaf1d944090d01": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard_RM.glb"
@@ -564,6 +1011,21 @@
     "c2c64e659943c634f538329ea0904f7902ab4194d0aaae77ac486d236171d00c": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Unreal_Setup.png"
     ],
+    "c3984ea2c5ef17c9dfdb922bf4fa75f80224bb6a30742bf2ec8c4ec364826351": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Samples/rogue.png"
+    ],
+    "c409839e791bce9801614434e4b27dec80bc880d478de8fe9fee6b0c1fdb8efc": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/arrow_crossbow.gltf"
+    ],
+    "c452d75ea45e1020057edcd5b5e30fda36a9d7f350a8bdc5c1e3935ece88c5d5": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_square.fbx"
+    ],
+    "c498542aabe04830cf371d5c41b7c4ae8219ab8a9966a8ad6730e26db241a9d8": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Samples/mage.png"
+    ],
+    "c55e025638cfbdac33e117a83abac8d01b8d7056a0f7514c72daf937512de932": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/bow_withString.gltf"
+    ],
     "c70d6eb917b8a740727e238e28b8c7d1a87dd1ee47d77faf6e5b78227039f28c": [
       "Quaternius_Nature_Village_GLB/village/Sword.glb"
     ],
@@ -576,6 +1038,12 @@
     "c8a24e0294376ee5a195c56752a13310e1c0b5f8588a4db50e094120e3e4cc74": [
       "kenney_animated-characters-protagonists/Animations/FBX format/idle.fbx"
     ],
+    "c8acdc21adf19257e66b78e86d37855474a0a9fda796c39b39d6d08a5ca34bd5": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/sword_1handed.bin"
+    ],
+    "c8d3ac1125696e37ccd804ed621cdd002d24a042c7dbc80d880616b8b9fb27cb": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/crossbow_1handed.obj"
+    ],
     "c91ef54606aad25a9d1191deaba90cb411c0067d8cef262b2f4819f242e5b365": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Beard.gltf"
     ],
@@ -584,6 +1052,12 @@
     ],
     "caaef31203799b6f31431add1c2bbcd4e8365e3d7ec9270d2c2e51eb42bbb5fe": [
       "Freesound_World_Audio_OGG/sfx_hit.ogg"
+    ],
+    "cac991031020e199290c1352739886947f618821cf9f0fdeb6dc6a9f46ee7d80": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/fbx/Rogue.fbx"
+    ],
+    "cae5d9b2f08d53f7b4ab2617d9f42f021c546eb10920455fdcd82a110867fae4": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/gltf/Rogue.glb"
     ],
     "cb45536c0e8c2b715732d9a75a33849239ca5e788c7dee4e17998daa0986fdfc": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Hair_Buns.fbx"
@@ -613,12 +1087,21 @@
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Normal.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/Normals Unity - Godot/T_Superhero_Female_Normal.png"
     ],
+    "cff2ec4718aa9cc883ada647269c1bd467562a87c1b637cb18bb052502a39f3d": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_spikes_color.obj"
+    ],
+    "d053c8d304810c7d8f5573330b3aa50a17e53eb40637552a86bd8fa4e08fd451": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_crossbow.mtl"
+    ],
     "d08e3356a83211bc6ca21fe3a8e39f4b5c1a3b8f85457fc2c0fb57be09935025": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Eye_Brown.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Eye_Brown.png"
     ],
     "d148deb20a31a76b2afbc09b9f91af2433918f8ccbde2ecffce5783ad396e5b0": [
       "Quaternius_Nature_Village_GLB/nature/WoodLog_Moss.glb"
+    ],
+    "d16c16e23da42cbfd60ceca412715e480ff6b997d47e186c99621a26c86371b7": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_badge.obj"
     ],
     "d2338ee402f63a8626995ff7e9b4c057ef45776621c8858e0d3402abcfa0a302": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Eyebrows_Regular.fbx"
@@ -639,11 +1122,26 @@
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Dark_BaseColor.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Female_Dark_BaseColor.png"
     ],
+    "d37824a1d6e8e8af57ef9ae4a87e9271c3986210fbc432fb44670749a577ccac": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/gltf/Barbarian.glb"
+    ],
+    "d4adc31660d1db22eb60eba648e01db41577548f6fa1a3576cb4a6283dae0a58": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/License.txt"
+    ],
     "d4c10e7867680b51cf401a952834eacab08174b45d5f00e5290f450795469fc8": [
       "Vuena_CC0_Monsters_Owl_GLB/monsters/monster_03_ghost.glb"
     ],
+    "d7472607ba27dc3c9bc59007e525e69dc6e5e9ca4fd216ccec284750dcfa9809": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/mug_full.fbx"
+    ],
     "d759e35f6cf5adc7eb7e3f70135cd2a808787fc36337a523015592ba840ccd6d": [
       "Quaternius_Monsters_Bestiary_GLB/Spider.glb"
+    ],
+    "d7a44110e1e0e3d53522a644a7b24cb510a845d4f369bc847decfce7329b4a61": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_square_color.bin"
+    ],
+    "d7f709641472fdfd4344faf1787bff9ea8e5ad49d323e3ce2ddf0427b2562f42": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_square.obj"
     ],
     "d802dcfaf6eb5c267157baec1e724371c092aebe160e216be9466d2074518384": [
       "Quaternius_Nature_Village_GLB/nature/Rock_2.glb"
@@ -651,11 +1149,41 @@
     "d96160192eca609b88890040e9e98e0d196a06e30189747f391ed639fff641c8": [
       "Quaternius_Nature_Village_GLB/nature/BirchTree_1.glb"
     ],
+    "da2e46910f958452dff29c8955609e1c7796aab7130a223734de38ab06856a0a": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/crossbow_2handed.fbx"
+    ],
+    "da7857e41d902cdd39e894563a544719901a9af55053f2b96b21019ed6717677": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/dagger.bin"
+    ],
     "dac08f4ffc81561ef8ea6c43dc345d760aafe9134a59d629e96c95f49ae7a20d": [
       "Quaternius_Nature_Village_GLB/village/WoodenTorch_Fire.glb"
     ],
+    "db324dd13443d48b736fe4dba5e24090f4b476dd8d9ee53cf7c6718f00c47e1a": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/dagger.gltf"
+    ],
+    "db8d6c4bcf7f6119703565220770241a4d98047f22dcd011e66557cb7df795c1": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/arrow_bow.gltf"
+    ],
+    "dd052a109d5a003fa7ebe4641c31e89a5189ad8d606ee8fc969d05e2d99dab38": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_round.gltf"
+    ],
+    "dd101c597b749a82dccb7567c3a3aafb561b95d35e2cc46f39bd6ed9e4177d7d": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/shield_round_color.fbx"
+    ],
+    "dd5ff936dcdbbc1608ea42261ed4585331a7486ac5aecd93195b04abd159e06b": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/mug_empty.fbx"
+    ],
+    "dd9ee535d8108251ba3987eda679da1707b4d691da397b0cc4b0e564a02743fd": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_badge_color.fbx"
+    ],
     "ddcc2dc4e18f6a6b850978ec993de901d62047e3c67550f00d0b585301febaac": [
       "kenney_animated-characters-protagonists/Models/GLB format/character-medium.glb"
+    ],
+    "de615f1d5bd01a6562a91d0f41960e50c4e35712388b38af4e549832b0677e0c": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_spikes.bin"
+    ],
+    "de978d50afcc66ba30edb42e8d040bf932ae7308942b1b4e1400d252ccb8e1fb": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/bow.gltf"
     ],
     "dec30f8ca7c3cc9594ca0588612ec850a679906cbfbb3c26592c5f7b8fe2055b": [
       "kenney_animated-characters-protagonists/Skins/skater-masculine.png"
@@ -663,6 +1191,9 @@
     "df680cbc1967a61e85998bfafb8f7bc0a36dd604bb3266486c4b06b1a184bb45": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Male_Dark.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Dark.png"
+    ],
+    "dfef92e4557006dff93beec9cfe53aa6ba8abae80979cc370118d49b9de1b736": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/sword_2handed.fbx"
     ],
     "e0dc086cfc9c20eff1449461146c070b061fa8126056e7a79f900214bfe598ae": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_Buns.fbx"
@@ -676,14 +1207,38 @@
     "e1c9862deef89f096c7d85dacf62aa9ce48089e5867d2bf632ed1e1733013349": [
       "Quaternius_Monsters_Bestiary_GLB/Trex.glb"
     ],
+    "e1da73c3a8c7ed5fed1e5a14b5d2f7251e70e1e8453e973ab77f3cc4307d883e": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/crossbow_2handed.fbx"
+    ],
+    "e247770b53fcf0a93b7f83f3542633fcf072e7666bf2b06507685d183b66a4b7": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/arrow_crossbow_bundle.gltf"
+    ],
+    "e26837e42f583941cbc2f357fb81d7eb261cde1346fbd33e2bda248e60720a2c": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/wand.fbx"
+    ],
+    "e293bb352e62ddaa9ef79734026a9a86ddee71c2bca93f99b2c449afccdf62ab": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/fbx/Knight.fbx"
+    ],
     "e2ab4c1a05eb2f709e9d6545f529ceab5d0cae1c560ddbdf8e51bf18c3702b33": [
       "kenney_animated-characters-protagonists/Skins/skater-feminine.png"
+    ],
+    "e35adb03ed6f146fb549e6da9ddf0e9527c275ee2bd6b4b45fc209a94731f386": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/spellbook_closed.mtl"
     ],
     "e36ebc1f869dfe4226b98b8b55c930aec5a69404961f1e00c7ffab862535e0f8": [
       "PolyHaven_Terrain_PBR_Textures/earth_path_diff.jpg"
     ],
+    "e42a042d6c6f53e2dc2295a16b4cbfa472a8e8f00d379df6c103684b7ab47cda": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/spellbook_closed.fbx"
+    ],
+    "e44330e32bee2b477ed74a873847f463afc22573e4e304a3401490153da6ace5": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_badge.mtl"
+    ],
     "e44934ded6535de19e1e6857d81ad6bc4f7b2fbfcf610949fb051f768c9db4be": [
       "kenney_animated-characters-protagonists/Animations/GLB format/crouch.glb"
+    ],
+    "e484370733824a0740683e7f6040aae0d20e5efd4107dde1175d6a2ad7e2f199": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/gltf/Knight.glb"
     ],
     "e4ac48fa3cd4f78fa00fa766414aa94089af8fc36951710dad9b3b22da3395e5": [
       "Freesound_World_Audio_OGG/ambient_forest.ogg"
@@ -697,6 +1252,9 @@
     "e7fcea214ecf8855afbf910b50de6f9c7d1decfb71ca28bad8a4481452dafeb4": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Male_FullBody.gltf"
     ],
+    "e8f3233c6db190506fbef3ad855683e6cb8bd7350de637d923e14a08aef088dc": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/gltf/Rogue_Hooded.glb"
+    ],
     "ea6a6d1a3deddcf24b984684543c53693425560e670957e8486b4d2ba7b345dc": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Eyebrows_Female.fbx"
     ],
@@ -706,14 +1264,26 @@
     "ecd7c81959f3985d6254458a440daaaa18a8bfbb1dbe111c68a04a72374d54db": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_SimpleParted.bin"
     ],
+    "eebdae322d2611854c4fa6befb29d9a32e0367c495b817212f8431f02ab46a1e": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_round_barbarian.gltf"
+    ],
     "eeda8e963b704ecfa25025c18e3f41e2295a7da5db9f40f05c7c5832922b491e": [
       "Freesound_World_Audio_OGG/PROVENANCE.json"
+    ],
+    "f0676d282e7f5a927701699b48a6f561185628aa1227fe7161b5e3854da1cbd0": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/crossbow_1handed.fbx"
+    ],
+    "f11434d3e5e4df929dacd2c69d15734effb82babf8176a80bb040d2007f5f882": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/barbarian_texture.png"
     ],
     "f1cd6862051117a0f55320c665bd2fe4796c26f735e3ea1840a77e90a1302e1a": [
       "kenney_animated-characters-protagonists/Animations/FBX format/punch.fbx"
     ],
     "f270d908581df06e40add9ae094caab02193a24f29d477fd4912c384e72d9763": [
       "Vuena_CC0_Monsters_Owl_GLB/animals/animal_owl.glb"
+    ],
+    "f2896dbea0bfba2b9ec34ea68a60cf322bb8a791232bc4ee6453a9ba90c20098": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/mug_full.obj"
     ],
     "f2efdf2b9d44137630ff4df01cfd9068fe3c3f8c2896c009860404ea17989dbf": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Eyebrows_Female.bin"
@@ -723,6 +1293,12 @@
     ],
     "f4c260118fead5cf6ef4b60e9ea0283880b8505800aa7d117252ec0807bffcec": [
       "kenney_animated-characters-protagonists/Animations/GLB format/shoot.glb"
+    ],
+    "f58deba91c67f26671388d837f24d1e8edbaf9a5a3a0d8f100e329dd063c8b00": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_badge_color.obj"
+    ],
+    "f766ccbcdc332209abf5a7be56af4ffc65dda8abdb29db5496cc619fed44ac87": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/fbx/Mage.fbx"
     ],
     "f7b073ad629a0ca6da2fe2a1bfe0a5cbcf8f5fab7c364628189135737a7bf1f3": [
       "kenney_animated-characters-protagonists/License.txt"
@@ -741,8 +1317,14 @@
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/T_Hair_2_BaseColor.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Textures/T_Hair_2_BaseColor.png"
     ],
+    "fadfe8e5e6cd4b12e1444bf2643ace00833d8a49b91ca6b689045d200e944615": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_round_barbarian.fbx"
+    ],
     "fae75d689095ad7f9c728adecf89ee3cc0094da3b34fd55f832cbfaf080ab627": [
       "kenney_animated-characters-protagonists/Animations/FBX format/shoot.fbx"
+    ],
+    "fbb918342d3189848a357818465cf2f8abb74e8246d763a4341cffcc4fdcec5d": [
+      "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/axe_1handed.fbx"
     ],
     "fccb1043cfa5fd3c00c228496702a2b2d6fe8848364b5292dd1f1d52045c35da": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Eyebrows_Female.fbx"
