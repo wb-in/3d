@@ -318,7 +318,7 @@
   ],
   "totalOriginalFiles": 260,
   "totalOriginalBytes": 224170082,
-  "totalChunkFiles": 308,
+  "totalChunkFiles": 244,
   "files": [
     {
       "originalPath": "Ultimate Monsters/Atlas_Monsters.png",
@@ -349,9 +349,10 @@
       "sha256": "b970ed1359ce749fd81a8395d58ff5f3044d843213e17fb94b97892d417c0af9",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 3162767
+      "bundleOffset": 3162767,
+      "dupeOf": "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Atlas_Monsters.png"
     },
     {
       "originalPath": "Ultimate Monsters/Big/Blends/Birb.blend",
@@ -1064,9 +1065,10 @@
       "sha256": "b970ed1359ce749fd81a8395d58ff5f3044d843213e17fb94b97892d417c0af9",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 111667837
+      "bundleOffset": 111667837,
+      "dupeOf": "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Atlas_Monsters.png"
     },
     {
       "originalPath": "Ultimate Monsters/Big/glTF/Birb.gltf",
@@ -1251,9 +1253,10 @@
       "sha256": "b970ed1359ce749fd81a8395d58ff5f3044d843213e17fb94b97892d417c0af9",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 131565891
+      "bundleOffset": 131565891,
+      "dupeOf": "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Atlas_Monsters.png"
     },
     {
       "originalPath": "Ultimate Monsters/Blob/Blends/Birb.blend",
@@ -1625,9 +1628,10 @@
       "sha256": "6b4f11e55ec51a5f580dd00d9b19cf74100fa81218d00ec2646f771262681ac8",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 153481234
+      "bundleOffset": 153481234,
+      "dupeOf": "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Alien.mtl"
     },
     {
       "originalPath": "Ultimate Monsters/Blob/OBJ/Alien.obj",
@@ -1647,9 +1651,10 @@
       "sha256": "e5a8595ca64771ced87279f3503a172a7b30c776618b3d71a2ee85587bc11edf",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 153652964
+      "bundleOffset": 153652964,
+      "dupeOf": "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Birb.mtl"
     },
     {
       "originalPath": "Ultimate Monsters/Blob/OBJ/Birb.obj",
@@ -1669,9 +1674,10 @@
       "sha256": "9e3afca93c8e6af70c5437ff7436f235deb43d2cc32afe978ffa5aea767fba8d",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 153873716
+      "bundleOffset": 153873716,
+      "dupeOf": "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Cactoro.mtl"
     },
     {
       "originalPath": "Ultimate Monsters/Blob/OBJ/Cactoro.obj",
@@ -1757,9 +1763,10 @@
       "sha256": "b33748944888f426304a34aef97d18a1e5f0cadcde811d4fafc279764287f3d4",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 154449206
+      "bundleOffset": 154449206,
+      "dupeOf": "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Fish.mtl"
     },
     {
       "originalPath": "Ultimate Monsters/Blob/OBJ/Fish.obj",
@@ -1867,9 +1874,10 @@
       "sha256": "5b06f442345e638ecd25e81cedd79a3f0281264b8994a6b0c5f9efce18c1e601",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 155416234
+      "bundleOffset": 155416234,
+      "dupeOf": "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Ninja.mtl"
     },
     {
       "originalPath": "Ultimate Monsters/Blob/OBJ/Ninja.obj",
@@ -1889,9 +1897,10 @@
       "sha256": "08e65682ed626b8885d52d6d795e3bf3de7debf68c5df905a9a6e0e70cdbe5ad",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 155560705
+      "bundleOffset": 155560705,
+      "dupeOf": "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Orc.mtl"
     },
     {
       "originalPath": "Ultimate Monsters/Blob/OBJ/Orc.obj",
@@ -1977,9 +1986,10 @@
       "sha256": "7d4f94bd25d64c28bd5e5751eec1a114a5341fee6a474f5cd7155c7bdf7e2fa0",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 156047466
+      "bundleOffset": 156047466,
+      "dupeOf": "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Yeti.mtl"
     },
     {
       "originalPath": "Ultimate Monsters/Blob/OBJ/Yeti.obj",
@@ -2010,9 +2020,10 @@
       "sha256": "b970ed1359ce749fd81a8395d58ff5f3044d843213e17fb94b97892d417c0af9",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 156396561
+      "bundleOffset": 156396561,
+      "dupeOf": "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Atlas_Monsters.png"
     },
     {
       "originalPath": "Ultimate Monsters/Blob/glTF/Birb.gltf",
@@ -2252,9 +2263,10 @@
       "sha256": "b970ed1359ce749fd81a8395d58ff5f3044d843213e17fb94b97892d417c0af9",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 165057644
+      "bundleOffset": 165057644,
+      "dupeOf": "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Atlas_Monsters.png"
     },
     {
       "originalPath": "Ultimate Monsters/Flying/Blends/Demon.blend",
@@ -2681,9 +2693,10 @@
       "sha256": "8d1db06eb47c885e3c8e8e74c2eea63f5ef4294b3e0f72531d3f3980f89e8114",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 211120360
+      "bundleOffset": 211120360,
+      "dupeOf": "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Demon.mtl"
     },
     {
       "originalPath": "Ultimate Monsters/Flying/OBJ/Demon.obj",
@@ -2901,9 +2914,10 @@
       "sha256": "2c9e14eb1b9e2ef71009ca02b108278c53c0ee5dba75eedd3ae10843f0404cca",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 214095383
+      "bundleOffset": 214095383,
+      "dupeOf": "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Pigeon.mtl"
     },
     {
       "originalPath": "Ultimate Monsters/Flying/OBJ/Pigeon.obj",
@@ -2945,9 +2959,10 @@
       "sha256": "3fa686292b2ba131ee1d9a8461ff19eb270c4b9caa11eff03b81657d95e779f9",
       "mimeType": "application/octet-stream",
       "category": "model_3d",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 214679419
+      "bundleOffset": 214679419,
+      "dupeOf": "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Tribal.mtl"
     },
     {
       "originalPath": "Ultimate Monsters/Flying/OBJ/Tribal.obj",
@@ -3011,9 +3026,10 @@
       "sha256": "b970ed1359ce749fd81a8395d58ff5f3044d843213e17fb94b97892d417c0af9",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 216457231
+      "bundleOffset": 216457231,
+      "dupeOf": "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Atlas_Monsters.png"
     },
     {
       "originalPath": "Ultimate Monsters/Flying/glTF/Demon.gltf",

@@ -38,6 +38,12 @@
     "00b8c9389ceb8ccd580714f86451539851a95631876e31b89ca91f78d50eaa36": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Wall_Plaster_Door_Flat.fbx"
     ],
+    "00c225a500b15bd360cd903bcc0a0f84439395eed7e84bfe413e058f4125af4c": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/FBX/Monkroose.fbx"
+    ],
+    "00ffd6f3db3fee460a93b083424bc3d2b7e7fb40af1a302120730bab2029b19e": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Mushnub.mtl"
+    ],
     "0106bfbd8693392a58869ee5c2f3aeadf48d716e1fd7d40c81ebdabf8675b4e9": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Elf_Female_Roughness.png"
     ],
@@ -101,6 +107,9 @@
     "02aa62c4a13b3f651829289b3bb62803056ae39923e0ea24d9b6487b5644ed57": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Pebble_Square_3.obj"
     ],
+    "02b47134b1c33a1cbeb6c5e7dc5d0c54a17ff9a6ac740f9dbccef68e15d9f521": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/Blends/Ninja.blend"
+    ],
     "02bf57b4357d7c829006fc80596254fe95ab7a68e3dedf4f7c56aadf1e8fcd80": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Overhang_Side_UnevenBrick_Long_L.fbx"
     ],
@@ -149,17 +158,26 @@
     "0391568e37af480344b616e43d3dad1b2c210818147c39204847ec30266d7697": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_Door_Round.obj"
     ],
+    "0409aa0cdbc52fb22819dab67f10d1a7c3dbecf07cf1a7cdc5b2aeccc1efe6f1": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/Blends/Tribal.blend"
+    ],
     "04152d111c300e0490ee37797d6162770041889ce81347bb6ab280e79ad76bab": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_RoofIncline_Plaster.gltf"
     ],
     "043b01028cf17065a1916fc7f4d673679360ec93f3ae42692b27a03b866eb0e9": [
       "Stylized_Nature_MegaKit_Standard/FBX/Pine_4.fbx"
     ],
+    "043f5985131f717622e89828ed1b7214a12363f4946bf882616655921825a01b": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Demon.obj"
+    ],
     "044c0a98cb1c5f3e087abfc73e78e81aa4babfa0bfe176205bc477247d87c8c9": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_UnevenBrick_Long_L.obj"
     ],
     "0456f191bb23a0b6fa75e662f53100b72abb77d83e34790221fbb505d06954eb": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Feet_Boots.bin"
+    ],
+    "0490e030562286c636244f2e1530d0975ca63d5e6fe94523eb11a61f52ee60d9": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Armabee_Evolved.obj"
     ],
     "04ad394055b72a3d3717d8e3617ae733ea155580330d94d7387238928755eaca": [
       "Stylized_Nature_MegaKit_Standard/glTF/TwistedTree_3.bin"
@@ -218,8 +236,14 @@
     "058ca1a50384e015f7ea89433c75d4b63e75835dce42d7b7ee95a04d7d98995d": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Body_Belts.bin"
     ],
+    "05a0d1156614968abc756428bb54015d90f825f9cc14739a32cd5764691169c2": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/Blends/Alien.blend"
+    ],
     "05a95a19d2bc6dea6d572c6c76e492c43305980303c1b7b67296d74fc4fa6fd9": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick8_Half_L.gltf"
+    ],
+    "05acf47fdb7a52af8f72916edd1a1b033f91cb333e05fa5961b2820ac0fe7303": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Orc.obj"
     ],
     "05d82da5c28711391ef64a908e4537113b92cb8203b06e1d72e8cd296d701d0a": [
       "Stylized_Nature_MegaKit_Standard/OBJ/TwistedTree_4.obj"
@@ -236,6 +260,9 @@
     "05fe48cdf1f3db879371a6ba0d843fcd407667b7680def5716c9f286efe0306b": [
       "Stylized_Nature_MegaKit_Standard/glTF/Clover_1.gltf"
     ],
+    "060c6e503092fc48e0d552ecfeead953442b7e154181bc12e5da03ac6cf716d5": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/FBX/Alien.fbx"
+    ],
     "066f8d2931471d1c5a0e7d82c251e8792de6d2612cedf986e22d0513d7ff811a": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/crossbow_2handed.obj"
     ],
@@ -244,6 +271,9 @@
     ],
     "06899fc9e557994e4f42e30162b30ba2d9a7913f2415801c796040f76ddbe75d": [
       "Freesound_World_Audio_OGG/sfx_build.ogg"
+    ],
+    "069350c1a3bc032e987eb7e18e9b887f47631b817df0f640f9dbe0258b46428b": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/FBX/Alpaking_Evolved.fbx"
     ],
     "06b29438afa035cc8f5f5666d0c4dc765b99fd58d87dc5f7e46d52052afd9a3f": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Variations/T_Orc_Male_BaseColor_3.png"
@@ -268,6 +298,9 @@
     ],
     "0743022ed46e581d989dad0dd01eccff3c5151abcefac98650628b211e3dc2ae": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Column_Small_Top.bin"
+    ],
+    "074302ab7039f3a6644c8f0be2580a0d747e8981bfa9725bcc6af422222c155a": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/glTF/Wizard.gltf"
     ],
     "0746ed78004af705fb25d86b90a833d140260791833974e1ff6ac70254160517": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/WindowShutters_Wide_Flat_Open.obj"
@@ -311,6 +344,9 @@
     "08574144ff7901cb4e84ebf01978733cfdbe3bb018abde992f629f0403e43bc8": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_Platform.obj"
     ],
+    "08592bbe2774cd06bb386a829fd2a284269f2a7601be62b9cc3a5515bd02017c": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/FBX/Mushnub.fbx"
+    ],
     "086c2eb25bddfdb77d8e639ccbffb8df723ef4a1910d8e1b217e852f8668bfe5": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Textures/Base/T_Regular_Male_Roughness.png"
     ],
@@ -325,6 +361,9 @@
     ],
     "08d72eb26918772a3ae0feb0388aa330a98fc895349299d8c4c6874268ee01bc": [
       "kenney_animated-characters-protagonists/Animations/FBX format/death.fbx"
+    ],
+    "08e65682ed626b8885d52d6d795e3bf3de7debf68c5df905a9a6e0e70cdbe5ad": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Orc.mtl"
     ],
     "08fd277d0b98f6566c64460c4f7178506a3d2059de0160cdb3c679eb680b7ab1": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Entrance_Concrete_2x2.bin"
@@ -353,6 +392,9 @@
     "09defc77e6ff81ddcc312a52940099079e0f31e5d73e331cdf6391440879ede4": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/FBX (Unity)/Modular Parts/Male_Peasant_Feet.fbx"
     ],
+    "09f4bb6ce78a11296216f0db9f8ef75ba77ce3f0145fb46872253c1488d34674": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Goleling_Evolved.mtl"
+    ],
     "0a04c88f619924d9d4df10281e994da9d8e429c1a19fae2086ed6f1ebd1ba88a": [
       "Stylized_Nature_MegaKit_Standard/glTF/Pine_4.bin"
     ],
@@ -370,6 +412,9 @@
     ],
     "0ab2fdc671f493458b1bcdf67ebbaf3408c98eafb98dbb62c43c18bc917710d1": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/18_WaterDragon.fbx"
+    ],
+    "0acfc71eb7b4c6c437fae998f49495b89425ab2863b8ac1b142439533b45a80a": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Orc_Skull.mtl"
     ],
     "0acfe677e0a80c4551ffe079d0b4b4e3db1531dc3bcc0cfefc04031a25da28fb": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick6_Half_L.bin"
@@ -440,6 +485,9 @@
     "0cc0900d156359cab7028d87cd5d8897fbcb0479ddf1ddf524d5462c11e17af2": [
       "Stylized_Nature_MegaKit_Standard/glTF/Pine_1.bin"
     ],
+    "0cc6c64f3e2bad775a7ff82b3ccc11e26359266967a765740655cdaccc5c7ff4": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/glTF/PinkBlob.gltf"
+    ],
     "0ce0dc3e7a3723b0530e46190cd0f13b14ce712d142f9da4979656d6f4390eea": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_spikes_color.bin"
     ],
@@ -454,6 +502,9 @@
     ],
     "0d30ab4ad7410283d403442ecd11ecbf3e58545609937297a43af98b6bf50369": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Petal_5.obj"
+    ],
+    "0d36fd319a7015e3e4b3d897c6448b81bcb4c6ef486a134c0eb58be9da869dfb": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Bunny.obj"
     ],
     "0d3a1efc8056d034fd35b2671eeae2e7348242bd79d29ae39d2ef8f278c9b84d": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Wall_BottomCover.fbx"
@@ -521,6 +572,9 @@
     "0eee3a8083fb8e9fc943264056e9919ea71456efd4f4ad3c2a2d81e302cbfe97": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/22_Element_Air.fbx"
     ],
+    "0f174ced514ac289be39cba04096149f6d3061b171ce09a220deda41aad55da2": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/PinkBlob.obj"
+    ],
     "0f4beaf0fe360a7732e58bbe3dbf60a2422367fbea60cb9ea4add968f383268e": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/License_Standard.txt"
     ],
@@ -566,8 +620,20 @@
     "106ac5aef624710d5a8e14ce076d73b4fd85312688cc80cebb6bd45cf61daefe": [
       "Quaternius_Nature_Village_GLB/village/Inn.glb"
     ],
+    "106eb1fd6a8086de9b59b8850859c9e582ebfaea6bc2da4d2197f25371c4c941": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Dragon.obj"
+    ],
+    "109425c97a06efb412eab025b4e5a809a42883874a61fcb81d6c6dceae5e3404": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Tribal.obj"
+    ],
+    "109561ce7e6db75f5f5238215fed0fbfceb171151db6dae5d02997523b8a95ae": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/FBX/Cactoro.fbx"
+    ],
     "10abdc6beb85b336c22425c829320d228475ebb33bd94936bd6477d4e0d7c2ed": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Balcony_Simple_Corner.gltf"
+    ],
+    "10ca05955ab7f7f6e2f9bd8fd85f28ed1351c945e390b1fd0fa84428b43a5916": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/glTF/Armabee.gltf"
     ],
     "10cd71e2453e577fdd43e912b6016a99baf64964f0593e524bdd304855e15e2a": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Textures/Base/T_Regular_Male_Normal.png"
@@ -620,6 +686,9 @@
     "120710e542c3ebaf83856c4eb55b4a1e680593b39302eba7fdc5d942dfe78c58": [
       "Stylized_Nature_MegaKit_Standard/License_Standard.txt"
     ],
+    "12180f770e86b94297472f0c65d79003d1da033a87b99217411dbb445e6bcf15": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/Blends/Dragon_Evolved.blend"
+    ],
     "12272bbba85c3bc6cb26f72619cb552fdda2d20ad2f80ea5d933c91e3acd3e5e": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_UnevenBrick_Short.obj"
     ],
@@ -634,6 +703,9 @@
     ],
     "12799646808b9df25324f242fc7ef21d96e24508dc8b8376935aff055f5dcfb4": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Door_2_Flat.gltf"
+    ],
+    "1294e0afa7c3950cb9e3aaa5c503d11b561ff3ffb779f752b07f1ab845addb5e": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/Blends/Cactoro.blend"
     ],
     "129c599d35c1ecc5d030815f2a575920bb89a2857577beb04632ef343182ed79": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_CornerColumn_Center.fbx"
@@ -722,6 +794,9 @@
     "14f4835745947e7088bf706fbbbfde6b800f89bebf36122f40582fc8d45bb1ae": [
       "Stylized_Nature_MegaKit_Standard/glTF/Mushroom_Laetiporus.bin"
     ],
+    "150a0f340e5de04e7176136f913ad21a33b5ba28cc108c9d042125b380f658fd": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/Blends/Pigeon.blend"
+    ],
     "154268202ef95a6d03126b2ad3fbc51b72c8929586e16a4edab1c811b8a6cff2": [
       "Stylized_Nature_MegaKit_Standard/glTF/RockPath_Round_Small_2.gltf"
     ],
@@ -749,14 +824,26 @@
     "15caf0435b3489f364ff053b0de85a3acb1294c7a7005bace117ea9c69615967": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Male_Peasant_Arms.bin"
     ],
+    "15d285e470d108980c0f56f135bbd9a24167a62c6a10c048e17a7c1fac2b4eb8": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/BlueDemon.mtl"
+    ],
+    "15e44e46e6c52ff677d946c70d41c4cbb1acb6598e7ec09f8642ee942d7751e2": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/glTF/Mushnub.gltf"
+    ],
     "15f56a013afe0eecaded0eb97fd8f323305af11e1f0f7bb9b68472ec4cdc20d5": [
       "Stylized_Nature_MegaKit_Standard/glTF/Bush_Common_Flowers.bin"
+    ],
+    "16048b56c9444a702dd0d6acb3f05acc010e28030758130a8208a9c2c2591a1f": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/FBX/Dragon.fbx"
     ],
     "160e6b52e6e696fe363e64ea126b0c49bb410e558808f6a96b18322d519f8448": [
       "kenney_animated-characters-protagonists/Models/FBX format/character-large.fbx"
     ],
     "161123b62620f16a8a6c2245fd54918bbec9e213f03d0d41bce9de1917c4e298": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/Flower_4_Single.fbx"
+    ],
+    "1647b1d37b17d019184cd42e6337af20202858bb371d48436f936f5daf06faec": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/FBX/Chicken.fbx"
     ],
     "1661ebae50a2795d803ea9103b98bfc889870eeeeb37c2ca529645e6657be739": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Pebble_Square_3.mtl"
@@ -858,6 +945,9 @@
     "183cfdab4f120d83bc8b40b580bb683300cbb7fe4a0b4e0219f65a1070c2924f": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/Mushroom_Common.fbx"
     ],
+    "186688c7b8ff7f489cc23362452bb8746eb48d83f64dfa70c234e769a48074a8": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Ghost_Skull.obj"
+    ],
     "18835fef534eede635b081ee7fe647d01a885550a591d2e6bf071010906167d8": [
       "kenney_animated-characters-protagonists/Models/FBX format/character-medium.fbx"
     ],
@@ -903,6 +993,9 @@
     "195c6aa9ae228f81a0465385f8e2db012026509acfae339962052dce65434b4a": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_CornerColumn_Top.fbx"
     ],
+    "1997b0e62fc9792ad1149af4777832d44e69795ed6a3c5f8a44c37770037e7b6": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/FBX/Glub_Evolved.fbx"
+    ],
     "19b9b99c84d41c0b1124fe286ac3b99668d2f2d489d44affa559188881448d75": [
       "Quaternius_Nature_Village_GLB/village/MarketStand_1.glb"
     ],
@@ -927,11 +1020,17 @@
     "1a8fed582619dfeafc3660d9f28aae193715c4f3800d5593f354c99ee6723019": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_Wall_Guard.gltf"
     ],
+    "1a96edb88a168bb275b6f0886b1060b2e996fdd30bdb93c77c65a34f256b0a67": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Squidle.obj"
+    ],
     "1a9c8036b44193f5df24514d969158f0f3c4a566696ec4682da1a803e6153aae": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Acc_Pauldrons.bin"
     ],
     "1aca3db875a3f86f0cd6b6366aecbad1ed9cf0a938708e86f8d3feb146b9505c": [
       "Stylized_Nature_MegaKit_Standard/OBJ/RockPath_Round_Wide.obj"
+    ],
+    "1ad3e42c088e01e0c179d54537c63efad0dd185031df61d2833b9f1709362730": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/glTF/Armabee_Evolved.gltf"
     ],
     "1ad4c7a7329801a6bd22b5f7238f25e5c219595e69e39dabbbf6da251405e8ab": [
       "Aetheria_LowPoly_World_Props_GLB/ruin_pillar.glb"
@@ -951,8 +1050,14 @@
     "1b6c0ec2c638c82244f09b1de0b513c3136ee3e2992acc739219616c3d956d74": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Overhang_UnevenBrick_Corner_Front.fbx"
     ],
+    "1b6dfa2363c6da762181dcb06302fdea54b37a72e1bf6b6b29b47942d3b38c1b": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Demon.obj"
+    ],
     "1b74ba722dfd97e4511a630cb709e1be73bb08070cd4ad8c5d59c62f55bd51a2": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Balcony_Simple_Straight.bin"
+    ],
+    "1b8d1b125670396d520f61b01b916089805ad6ed0dbb728d5b6ba94a00310c0f": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/Blends/GreenBlob.blend"
     ],
     "1ba148e4fa5129656a21755c02fb3ede800d8659d8506ee0dd42b58c0f929f7b": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Street_4Lane.fbx"
@@ -1023,6 +1128,9 @@
     "1da8096a08ba6c341187696696b11ff8417453f8f0e2ca4efed1773b0ab8d3d7": [
       "Stylized_Nature_MegaKit_Standard/OBJ/RockPath_Round_Small_3.mtl"
     ],
+    "1dbb416a74f39e732f7d03f08cf7446aa79388a31503fd775b30bf264583e6dd": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Dog.obj"
+    ],
     "1dcdb5187e465edaab463282447945af86b0c609ef488b5191e50770f2c02c70": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Roof_FrontSupports.fbx"
     ],
@@ -1038,6 +1146,9 @@
     "1e59d95393867a3cfa0612bea2086018d5ddcb3252969525679391a52e16f94c": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/DoorFrame_Flat_WoodDark.bin"
     ],
+    "1e6f5f739c775edbfb25f2218397694b176bbacdba4680650bd2e59c206ea3aa": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/Blends/Orc.blend"
+    ],
     "1ec8ee0339965d4249aa30ccba497356c10bcabd73d3e92163e32c3110f8025a": [
       "Stylized_Nature_MegaKit_Standard/FBX/Pine_2.fbx"
     ],
@@ -1049,6 +1160,12 @@
     ],
     "1f00b2cddc144e3274f971c6f386069789f596292b0241522fd87466d0cb0b95": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/crossbow_2handed.bin"
+    ],
+    "1f093e5699b2c78ea3653767603ce6f95106f5bb0c3f0a44d86ed174f5a010c5": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/GreenBlob.obj"
+    ],
+    "1f0c4bed4489aef8927668e3fd7f63827dc3c99ec413694a62c8f12485d4f936": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/FBX/Ghost_Skull.fbx"
     ],
     "1f1ffde352a9fb97b5d9d5b3ac25d4d96b137c67da9ce0a1771ad6da1bff71a5": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/16_Belltowers.mtl"
@@ -1064,6 +1181,9 @@
     ],
     "1f4d7a8e7f57fb3d2c694eb8dfdd3e57d3f19b5e4f6caf6fc62cee4212f838b1": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_Platform45.gltf"
+    ],
+    "1f750f01af367295b1018fc414ae8a4dcecf8b471a0dbb3a3ba974f930b0401a": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/FBX/Pigeon.fbx"
     ],
     "1f77ccbdca57dc5884975dff472df6be6785ef5a34311857258b867209794ab4": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Asphalt_Curve_2Lane.bin"
@@ -1113,6 +1233,9 @@
     "209a27345707385a00de9ce6ab548ea238994f0a0721ed765aa4cdd25b7306fc": [
       "Stylized_Nature_MegaKit_Standard/Textures/Rocks_Desert_Diffuse.png"
     ],
+    "20a5b0c424ca2b03f4d4ee457d762e0f2cf236f410d4ac54a6ec1b6c66ce3346": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/Blends/BlueDemon.blend"
+    ],
     "20f38e1cda4ae3bd23301ee7c9e4df282a70d8c5ce300494a43f7cbd639a2b4f": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/arrow_crossbow_bundle.fbx"
     ],
@@ -1129,6 +1252,9 @@
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Hair_2_Normal.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Textures/T_Hair_2_Normal.png"
     ],
+    "21624f99c274f6572752abc34279ce78ebbd18e51e376bfaa646784dbe00f510": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Orc_Skull.obj"
+    ],
     "2168037cb8b92afeeca4b1aa70964f43e431bde27684f49004e6f8f21435508e": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Plant_1.obj"
     ],
@@ -1143,6 +1269,9 @@
     ],
     "21df065e6b9fd52a5d040ded6aa48fc18db5d028481c3a62b60210317e6f73cd": [
       "Stylized_Nature_MegaKit_Standard/Preview_4.jpg"
+    ],
+    "21ed475bbf4d5fb7016085290f79663ad7107aedd2a5856318f2716c7ecc6402": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/glTF/Dog.gltf"
     ],
     "2202cc2f608c4210790b112e5f121bc2e7f8dced7b5b1c7f4be6203461bdebbb": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/License_Standard.txt"
@@ -1191,6 +1320,9 @@
     ],
     "23af139eb0734b882c79126694e9e495d92a9354b361ca5b42228cdc9d5f0724": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Curve_4LaneShort.bin"
+    ],
+    "23d3e6e15c9594e8d958e642208ddade1f369e31b762caf2b14c4ef89358b026": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/glTF/Orc.gltf"
     ],
     "23e43643fcefef8d408f4219ef1f58114dab08d6e27855d3c9ba9c691201590e": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Floor_WoodDark_OverhangCorner.gltf"
@@ -1272,6 +1404,9 @@
     ],
     "26597c810172db209076d40296ca8a5c1c72b2b2ce67b7f490398f26d80237ca": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Outfits/Female_Ranger.fbx"
+    ],
+    "2661be420dce2e57d28ce69cb92ba26a6e8f14b25f3247e9089e2671d795ac81": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/Blends/Armabee.blend"
     ],
     "266f30ee31a3ca62bc787bf73f3a416ae0128f17bcbc90477236d265e7f31345": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/23_Element_Water.png"
@@ -1369,6 +1504,9 @@
     "28fb943aa111605a48920865f47ff65dfee78606c6c36e5493fbaeb7a68c6236": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Outfits/Male_Ranger.bin"
     ],
+    "29051fc39751fa5b3af69f7bce77297c620651b1b2235bbd644962bd6a895461": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/glTF/Cactoro.gltf"
+    ],
     "293df0f97faf6f94b572b0e2690bad236ba3b06e364cffef8df9e80131f05609": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_90Angle_TopCover.bin"
     ],
@@ -1405,6 +1543,9 @@
     "29e49494d7edbc15eb20dec2dead45a5ef46479c6ce0d4d14ce6ca9716cac4f6": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/DeadTree_5.fbx"
     ],
+    "2a0cf7dd9ee9fe21e0d0c11c6a9215e49c26b070466cf2ccc674627ef41f0c2f": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Tribal.obj"
+    ],
     "2a2f176e36960fff774cc3bad89091bbde41152f5c0f27f26211e75e62d438da": [
       "Stylized_Nature_MegaKit_Standard/OBJ/CommonTree_2.mtl"
     ],
@@ -1434,6 +1575,9 @@
     ],
     "2ae583e6089eddf48f78ddffe1decd4b05f9d9ce47360a113d44856946d78d5a": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/bow_withString.bin"
+    ],
+    "2aec5899afce298af0ac187db80254d84746ccf42a68e1c55086c5e7b5806c4e": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/FBX/Fish.fbx"
     ],
     "2afa819c9a10b5f488340536833ef25ff610fbc29e18c76fd6052f249de5bbb1": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Column_Bottom.gltf"
@@ -1492,6 +1636,9 @@
     "2c92841a569202ec419e8f79c9a6a5fa9e94cae46b707e68ff9faed52408f8bf": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/quiver.obj"
     ],
+    "2c9e14eb1b9e2ef71009ca02b108278c53c0ee5dba75eedd3ae10843f0404cca": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Pigeon.mtl"
+    ],
     "2ca354edd1a5fb4959f463fcd7fd29778d5807e9970daef0131994b2e84b93d2": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_4x4.bin"
     ],
@@ -1537,6 +1684,12 @@
     "2e7526829fd7adbb3383f927f0e692f16cf4c5cd6063e48c7497ccd231a3488f": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/CommonTree_4.fbx"
     ],
+    "2e84978f3455192a4c56e979acd4339ee1d209e0d866d1dee732666089c15f7b": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/FBX/BlueDemon.fbx"
+    ],
+    "2ea75f122fbcb07aa9ff733f37116225942d682ee599385ff5534461b5283c19": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Chicken.mtl"
+    ],
     "2eaec44e5d0e0dd9a63690b04192190fc21257543647a5ab539e848c67071f07": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Corner_Exterior_TopDown.gltf"
     ],
@@ -1557,6 +1710,9 @@
     ],
     "2f13a1fa7f0ab0b6d8406daed46f135bd79d72eacdd3b1bb04db1807f68fee9a": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/DoorFrame_Round_WoodDark.fbx"
+    ],
+    "2f26610fec5cdb129f14d16cdbd4e85cdcddfdcf3a266f8ab7509e9c86c65d49": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/FBX/Cat.fbx"
     ],
     "2f3519156ebbd28ab47a3d8600cecfcbbea63cc25eba044effa154b280d87d48": [
       "Quaternius_Nature_Village_GLB/village/Tent.glb"
@@ -1635,6 +1791,9 @@
     ],
     "3270d2076a759a5a6dabcb530863e643bbcc8640f0493b8d6c69589ef12ac532": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Roof_Wooden_2x1_Center.fbx"
+    ],
+    "32a03c1018936d06e4dd0c8c5e93e0f6ff5ff73aad47a1653216a7be32e3c62f": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/glTF/Pigeon.gltf"
     ],
     "32a4eb686e6ff7e5ddc71f38255f0291f51828988bd556d4f693cbab4fbeb2b5": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Stairs_Exterior_SidePlatform.fbx"
@@ -1729,6 +1888,9 @@
     "358299b0017ae71a205b51d9bdc44dfba74f0bd1bb2ade4510b66ae871b9e582": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Floor_WoodDark_Half3.gltf"
     ],
+    "358eaed7da2cad3263966e9b5d097947c450d68ef00570be0de3186be9a7a550": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/Blends/Cat.blend"
+    ],
     "3598d7a6251f71069bc43702e61151bd2ceeaf8a4cdbbb0360f92d08782a3133": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/5_Steal.obj"
     ],
@@ -1737,6 +1899,9 @@
     ],
     "35c4350bed0931ad015cd959d9750de0d103d7575deb3ac4c257488daf294b54": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Feet.bin"
+    ],
+    "35cc7410a42be5dc3fcecbe51a8d7f9b8161eb44f5c8531d9ed9a8f5de5ed79d": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Alpaking_Evolved.obj"
     ],
     "35e077841d89032552fa98743dbdc47dd0671f8cccddce88ca5f0821af737f7e": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Cards_Atlas.png"
@@ -1761,6 +1926,9 @@
     ],
     "366dbda681d5895ca77a05f99765bf300d0f6d1ecfbcba89a806b7bd8de16e0a": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Metal_Column_Small_Bottom.fbx"
+    ],
+    "368b7024f622165ec914c89c0b214158e9c77a5fbbb9c696fd97986081790d8b": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/FBX/Wizard.fbx"
     ],
     "36a118f00f96eb3faf52af4db53d89cdd95feea41894691a6b18a400f8c29f5b": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Male_Ranger_Head_Hood.fbx"
@@ -1822,11 +1990,17 @@
     "38fa700321bb27f7578197f37f1bb5d7ab2029b47722670b042b6549f7fd51ba": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_Emissive.png"
     ],
+    "39005a5d015ef75ed2cd6141879305e60c520fd79174fe6ad77418290ab0595e": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Monkroose.mtl"
+    ],
     "3904f95cfde080249d8201ac92b842d6f1afb94efdd2c5f1d4420de128c0f780": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Stair_Interior_Rails.fbx"
     ],
     "3923c4647a590759af9a70c148ec97a5f173e9869be6e5646318012850327995": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_Plaster_Long_R.obj"
+    ],
+    "39ba6ea24b5f27acf68bbf4c19fe80ba070dbec167ff14bbe933453303426f5c": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/glTF/Dragon_Evolved.gltf"
     ],
     "39be4f0e25d2c4d1a14747a885993989f9415d8eb6a724a8ecc1751c023357de": [
       "Stylized_Nature_MegaKit_Standard/glTF/Pebble_Round_4.gltf"
@@ -1966,6 +2140,9 @@
     "3cc16cd7f72aab51100d17e21d7b68f10da67e1e781cb6527fd4f1eb06071b1d": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/0_Card_Back.obj"
     ],
+    "3cc1a3b4858853c415a3ea5b29835422620c1cdcf7e05b149fbd8de84d830f35": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Goleling_Evolved.obj"
+    ],
     "3cc8ccefb15492c88570e0d88d3bbe0b95e1a201fc3d42fcd2b400448149ec50": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/WindowShutters_Thin_Flat_Open.bin"
     ],
@@ -2001,6 +2178,9 @@
     ],
     "3de2ffa51e7ab27a6649087247894b7f4b9a7614c907f5d2c0ce8719632f35b8": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Eye_Brown.png"
+    ],
+    "3df293b6039176876fae8bcb93b9e492acc5e6cbf286fd6997af33048999d07f": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/Blends/Glub_Evolved.blend"
     ],
     "3e02ecfe5a0c0631d0edb0763aa3760a8b68839582f2dd6b71ad53f031d68eda": [
       "Vuena_CC0_Monsters_Owl_GLB/monsters/monster_01_pumpkinhead.glb"
@@ -2038,6 +2218,9 @@
     "3f9f9a47d842dc443a3fe13e1a5d012a8ddcb6b675658e5214493a03e3290715": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_UnevenBrick_Short.bin"
     ],
+    "3fa686292b2ba131ee1d9a8461ff19eb270c4b9caa11eff03b81657d95e779f9": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Tribal.mtl"
+    ],
     "3fa9c24a2fb8ca52a6f6ac93c6b3d751dad31e626c9ce047d91018f20fe0204b": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Female_Ranger_Legs.fbx"
     ],
@@ -2053,14 +2236,23 @@
     "40497db4c55a73170ed4be6477743486dcdf7d65bea73c2d7fdbfcf2aeea5159": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Cornice_Trim_L.fbx"
     ],
+    "405d976bbeea9a289252d0530605d415f44661f850944bd28133cc7ebdaf3ccc": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/Blends/Ghost.blend"
+    ],
     "408494325ee920164dc2fde68975baf5c181ad8078e7bca90c76b19b9f741440": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Trim_Column_Bottom.fbx"
     ],
     "409a6d7067734baa120aebaa0af04f803fec4ef67fd3b3cbbebc4c2e42dbf5f3": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Window_Square_Single.fbx"
     ],
+    "40a563ab109ca0fc59969c3a226352fc1eb0b00e7204795e714992b30a5ed2ac": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/FBX/Tribal.fbx"
+    ],
     "40aca5717cfc398f66e22a432bc2fea467268fe4efdd1b4ea400802d50c372ae": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_InteriorWall_3.fbx"
+    ],
+    "40bea9d887874cc86b391b83e72cc5ac2cac340892e23f3d8068a568b6e61457": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/glTF/Ghost.gltf"
     ],
     "40e0ace45fc35d65cb62abd9d3ad48fe8df352973c30ae1b2ad8a74f7ee48ee9": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_HalfColumn_Bottom.fbx"
@@ -2088,6 +2280,9 @@
     ],
     "4177e84ba0d1560fb161360a69abcd3981c3f90e43c82056a7c29cd68abadc9f": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Sidewalk_Corner_Round_3m.fbx"
+    ],
+    "41974ce0c56d660950e554d672742e056776518a888e376341bebcce5951178e": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/glTF/Ninja.gltf"
     ],
     "419f96dbb8811511e2d515bcdabc085ff2f219ec7b8b4e91050a84cba6888fe9": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Ligh.png"
@@ -2134,6 +2329,12 @@
     "425426a76b0b6259a26756d5476d8da5d600b9907012e4d8a960db35a22d16d0": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/14_Coin.png"
     ],
+    "4257f6398bc7a16ae4020bd106da0d0eb12558ee31d9b6eb4edd923937359e62": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/Blends/Demon.blend"
+    ],
+    "428a2a136c160e61b516f3048e1adc87621ca0114cdeb629ed13949dcc8f49c3": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/Blends/Alpaking_Evolved.blend"
+    ],
     "428d46fcd894115070ba323212e443249bb98d6a21fa3be933891124d0480787": [
       "Stylized_Nature_MegaKit_Standard/FBX/Rock_Medium_1.fbx"
     ],
@@ -2173,6 +2374,9 @@
     "43679701cfeaf2d06d0be191c296e01421a099194158b448d186b7662e469c26": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_Planter.bin"
     ],
+    "436cc7df542a43e44e4ba35a436bc07bc1f8fedd7619803806b86e133898b5ce": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Dino.obj"
+    ],
     "43752a4c8f2464eb2494a8ab179bf7ad237638a3d47fb3de0a38361db40e1451": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Buzzed.gltf"
     ],
@@ -2190,6 +2394,9 @@
     ],
     "43ba98058b933cae9acbde0f3ef8c3dda4ba9f69f338606f9d87666d9efffb31": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/glTF (Godot-Unreal)/Outfits/Female_Peasant.gltf"
+    ],
+    "43f86abe29b57290e18eee40abe276da8f56225a7f08f968923845b6e262f62f": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Alien.obj"
     ],
     "43f8b7e04aac822421de59e8aa44ef9c68b0498a5e4c341505bb8d539bf5f46d": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Plant_7_Big.mtl"
@@ -2211,6 +2418,9 @@
     ],
     "4496f332ef179aa21e1e895c0f1dd9b84d56d1549ca41fb178268815a3810f31": [
       "PolyHaven_Terrain_PBR_Textures/cliff_rock_nor.jpg"
+    ],
+    "44b0627cc65112756642f2d0de529a1fba9d74c4fbc9829b572d90625bbb842f": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/glTF/Yeti.gltf"
     ],
     "44c6303a8b9cef8988f02d92d7309482082412ebf0a2e2f99a50a642dcb3b8f9": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/T_RedBrick_BaseColor.png"
@@ -2257,6 +2467,12 @@
     "45fa80aa2ea960523cf7ee66765208941949cabff3381516301dd2877e29aba5": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Door_3.gltf"
     ],
+    "46032cf7d5c849b20725408179a582c527b55283a7338a7d36da57cb15ec7a7b": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/FBX/Hywirl.fbx"
+    ],
+    "460e253ca8429e823a5c009054ae37788bb84668786caa3e3a70140e0411f0f3": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/FBX/Pigeon.fbx"
+    ],
     "462b3fe6abd76355a9f0ed6259e7af14f2b52a2f1e1ad67b406d476ddd3e20e9": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Exports/GLB (Godot-Unreal)/Orc_Male.glb"
     ],
@@ -2271,6 +2487,9 @@
     ],
     "46a1aa5467decbc6aede1fec8ead0c609ef7cfdc6b929774d319ee88a2f11bc2": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_Plain_3.bin"
+    ],
+    "47082b5c4c1523087d501579f8e91911cfbd23035ee7abfb53a9b1e580b30104": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/Blends/Mushnub_Evolved.blend"
     ],
     "470b3e65954b30b498702705b47534ef8534e012868ee22ddd22c58a40876b33": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_TopTrim.fbx"
@@ -2298,6 +2517,9 @@
     ],
     "47d4f9d79f2500a595822f9eb0e1a46c28c82ea17d8b2167733f15627210dedd": [
       "Stylized_Nature_MegaKit_Standard/glTF/RockPath_Round_Wide.gltf"
+    ],
+    "47e6ad90a8bdab41a13186911dadc40e8bdcafa0958aeeabcbfb9726f58027eb": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/Blends/Dino.blend"
     ],
     "47fb694cc6fb08cea0652b783512bc7702a3584e354bbd9e39effb8d77e31c6b": [
       "Stylized_Nature_MegaKit_Standard/glTF/Pebble_Round_5.bin"
@@ -2356,6 +2578,9 @@
     "49ee80cad031b3e8ecac5937def9fce3f9a5b5be7190fd7f46f5a391d9622d9a": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Metal_FirstFloor_Wall_1.fbx"
     ],
+    "49f2826c9d37c42bb94d82cfcc47974eadf31b31b9c9f9527f99374e82c5fc5a": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Pigeon.obj"
+    ],
     "4a05291a05873e4043c6354c7cae969c0726fd9b4590625a24ee3bcf940a1c9a": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Prop_Bollard.gltf"
     ],
@@ -2371,11 +2596,17 @@
     "4a3e751cd9f0623f83c7aefc0a4b01583976492772978d5e80c8064a14bd86ba": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/13_SeaMonster.gltf"
     ],
+    "4a4154046109f75e2a3e4f854583a15edf56634a960b7683de0a6d3cccf170d0": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Armabee_Evolved.mtl"
+    ],
     "4a7f10317c672de0309fea51d1911e5df6d61b6c5ab08093389b8588cf8826c9": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Balcony_Cross_Straight.gltf"
     ],
     "4a86e2896a6efec9c72828b0fd9a0c8d483495061c45ef1f3e434a6951823abb": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Peasant_Legs.bin"
+    ],
+    "4a8cac621c9595f4ccb19c16e4bb590014c01b4b2994674122b0caf2b74de58d": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/FBX/Yeti.fbx"
     ],
     "4a93fe51b8640f0a38b7ec5d65de9578aca45bcf1d291f2aaab24718329fff9f": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Outfits/Male_Ranger.fbx"
@@ -2385,6 +2616,9 @@
     ],
     "4ab322158fe5892bf1a5f2fe7f8ffaadf232588db173bfa6dd39a2f7f49783dd": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Prop_Brick1.bin"
+    ],
+    "4af32f5d9b3084c242afda66a2269ae13ea78501b023d5873dfbf210bcc89f3e": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/Blends/Frog.blend"
     ],
     "4b25c951db006caa2e76fe2a39a585e8d0a34fcec04e7b107107383cd3b58a91": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_Straight_R.bin"
@@ -2446,6 +2680,9 @@
     "4d3dce464a4f8ab3f05ee150dfdfaf44213a9c583b19b353c791c5f24f6a3b46": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/29_Block.bin"
     ],
+    "4d3f1cfeec92bb9e5fe0f252b7f4fd49d1905c3896981d0b2d99df99e02eeca2": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Cactoro.obj"
+    ],
     "4d630ef8180073e8fc782c0de8a4b75adfb54a232fa2fa3b4ed427d201b8a396": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_Door_Flat.obj"
     ],
@@ -2454,6 +2691,9 @@
     ],
     "4d969026106822eb2106a32a8d596416e069f63e20f53b475839076fb635ed5a": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_4x6.gltf"
+    ],
+    "4da46eac3d059748dad27e04dd7dd50a10460666e31d669b925d3d697b43b214": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/FBX/Ninja.fbx"
     ],
     "4dd3a0854d33a4b14e8b0f83360c2040fe5c58372c5383b335d63a52c0eb6e94": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_SingleSideThick.gltf"
@@ -2488,6 +2728,9 @@
     "4e948103979c35a8b4cfae14bd875b484ae23da2dc2bfe98207ad8b69a640fef": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_round_barbarian.bin"
     ],
+    "4e984e22bef1a49da0ff92154f5747d3e61997637937532bc066867f08e8e719": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/glTF/Monkroose.gltf"
+    ],
     "4eaf7f455e6bae4d9cbc462fd57fcb362e5e8539e32838b87646247dec174ad7": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Overhang_UnevenBrick_Short.fbx"
     ],
@@ -2499,6 +2742,9 @@
     ],
     "4ed3edb72d5749b564cff8d5c09274cea1e5a528cf1ba7a08e4dab1a43089138": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_90Angle_L.gltf"
+    ],
+    "4f0f5bf8a76b0101a46e35fcd9050f7aedfab4126d6212d84bc2052786610402": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/BlueDemon.obj"
     ],
     "4f172f399dd6fde5616b434b2bf7ec7eda9ebd0ad96355f1535686123cbe9184": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Plant_1_Big.mtl"
@@ -2548,6 +2794,9 @@
     "5021a098ff1c69eb388b62ed73183d7db4ddfc7cf944e0dc24c48532567cc443": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Corner_Exterior_Brick.gltf"
     ],
+    "502f0530567fd912b24ba15990e4a4ccca84cf4e4f63f1d7376d73202089a763": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/glTF/Pigeon.gltf"
+    ],
     "50489bae754827287c45a8544d07cf054a485d90d9a54ec0332c9fe35532bec3": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Female_Ranger_Arms_Bracer.fbx"
     ],
@@ -2574,6 +2823,9 @@
     ],
     "50d69eb946255b24be841555c8ab436506f8be4443ea07e3814e675f5c5e1e8e": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Prop_Drain.fbx"
+    ],
+    "50d9c8ad49517ae45f75dd6c8780abf99dc707b451ae2b1725e988e3958c0358": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/Blends/Alpaking.blend"
     ],
     "50ef8e15b087021c8e207a131a65efb0308ac46891297a61c19763b22ba17533": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Cornice_Metal_Center.fbx"
@@ -2616,6 +2868,9 @@
     ],
     "520f1bce3d292885b6d85d5f7b541a1f0c236697ca99eb69e57817eed47eab31": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/Fern_1.fbx"
+    ],
+    "521f4bec23db785e6e5282dac79da7383ffaa5e2f242a8368c3b1d7c5f3d21b1": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Mushnub_Evolved.mtl"
     ],
     "522cd3f266423912a6f51d6a2b58e92857da9541942415d589157b5beb9828a6": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/WindowShutters_Wide_Flat_Open.bin"
@@ -2746,6 +3001,9 @@
     "54f59bfbca42148f1660d1e5582d6f45e8bad721bcb7150926df6d18b241d4e1": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Rock_Medium_3.obj"
     ],
+    "54f638cef5aae04f4d00874d8cbbfadd863697157fedad7c5e6e5cb9724abbb0": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/glTF/Glub.gltf"
+    ],
     "5506326089bb483d22e71fea9931d5b6cc85467bd7a148a10215c07115e5db4e": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Brick_L.gltf"
     ],
@@ -2778,6 +3036,9 @@
     ],
     "55cf981c6025bb0128f9c57e2e3d630f564bb2d0ebe2fd8a49ac06c925177197": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/2_TrenchcoatMushrooms.png"
+    ],
+    "55fd4e3aabc3f803af452f0c69970bb1368f71ffca1c0c2f09349f8caf8938a5": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Armabee.obj"
     ],
     "5600fb2cd2fc8f6bdd76d48519289c946a14c968008b3712b54c53d04edb80fc": [
       "Aetheria_LowPoly_World_Props_GLB/quest_beacon.glb"
@@ -2821,8 +3082,14 @@
     "5703c52681951a3434fd9e7fa414dbc84b7abc9dedfd4a700ad576931ddd9142": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_90Angle_R.fbx"
     ],
+    "571811f39af3741a8bdc299f6022f0e3136ecd95891aad5f0945479e149c5981": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/FBX/Orc.fbx"
+    ],
     "57270428cb4a7ebf60bac83d5c18093baa8ec28d573f2780b54c3678b52d471d": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/contents.png"
+    ],
+    "5735f3c709c838d59fe430c87cd5fa045e5c6a9d69ef2597e138f2a90ca83d92": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Dragon.mtl"
     ],
     "574f12a1f9af329d0b397f43741e567fb6324b1c4be365b5fec7b86327bd72e4": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Roof_RoundTiles_6x4.fbx"
@@ -2873,8 +3140,14 @@
     "5847623e4ed6c206e59f32d1718ee75dcb2b49a1d55ede7ef70a254739caf4a8": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/T_WoodTrim_Normal.png"
     ],
+    "5882bce8685d304fb2bc112b765c97ede33567246f60a0b29e175411f2c06e19": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Glub.mtl"
+    ],
     "58c6b24154ea3283c2f3a80518e78999d302950b540240fdeffd5dba46d1fa1b": [
       "Stylized_Nature_MegaKit_Standard/OBJ/RockPath_Round_Small_3.obj"
+    ],
+    "58d9910eb53920c5b0bfeb21cf463d9c4afdbc87d727b9e882f8202762b0258a": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Cat.obj"
     ],
     "58e4c16c16e0a71051af76a37be0641ea8f7089652687f957383d3c4bd24723b": [
       "Stylized_Nature_MegaKit_Standard/glTF/TwistedTree_1.bin"
@@ -2887,6 +3160,9 @@
     ],
     "59aa896ba532894e269a00df905a57e01a81884cfc07b772b3efbe738f368437": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/7_StinkTrap.gltf"
+    ],
+    "59aba7e4ea6da3ac11be9d5220304e649de8cb8cf975eef588d30a003c6cd275": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/glTF/Cat.gltf"
     ],
     "59d896203eb653a1a5f4c7a6f025e637dd6676627c092230cd3982d34169af6a": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_FirstFloor_Wall_1.gltf"
@@ -2948,6 +3224,9 @@
     "5af877d2931c279f7fc2bf574c006e0d8873c6e646029b885286c91d3c1d15c4": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Samples/engineer.png"
     ],
+    "5b06f442345e638ecd25e81cedd79a3f0281264b8994a6b0c5f9efce18c1e601": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Ninja.mtl"
+    ],
     "5b223072e0511802a00295ba8601637f41408096ef5c80094981c8d5f7a8bd42": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Sidewalk_NoCurb_3m.fbx"
     ],
@@ -2959,6 +3238,9 @@
     ],
     "5b5074d1af7dc5b837f40313c0ff7d3af7b7e53c1b7ce63194fb31d0faade718": [
       "Stylized_Nature_MegaKit_Standard/glTF/Petal_4.gltf"
+    ],
+    "5b635b189de5a9463ccc49336364f691dd76faa623e53e9a9650fee3492db6ab": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Ghost_Skull.mtl"
     ],
     "5b64a488eda31ae05ea805bbf52f5601cd592bfd3f3cbf4088509b1e1bb5cdce": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Stair_Interior_Rails.gltf"
@@ -2975,6 +3257,9 @@
     "5b9b105aad29aa567d40788a09f2f824856ba4c4eaf07f28d66bacab56d804a1": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/WindowShutters_Wide_Flat_Closed.gltf"
     ],
+    "5b9f9f35246eae72fa5907dc5120cf25c7f4810579d6e2b36fdf5d0aaa3ae6f6": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/glTF/Glub_Evolved.gltf"
+    ],
     "5ba81ed2b131243bf02f5fb18e278083205ce16b0f30c364ccbe9355e7637c60": [
       "Stylized_Nature_MegaKit_Standard/glTF/Pine_2.bin"
     ],
@@ -2986,6 +3271,9 @@
     ],
     "5bbda62a9b219b09f4155ebf58ec357d70b7bbe511f481482ad237036adb3a23": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_Sides45.obj"
+    ],
+    "5bf24cf0f22aa94b0b58315e7d879afc53a0964a5b326aa0c844ba3278cae1da": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/glTF/Ghost_Skull.gltf"
     ],
     "5c2bc2f9f29d4f2d0cd3c54a8123c1392734f1291d1c41c6a401a6f7564fd389": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Pebble_Round_3.obj"
@@ -3137,6 +3425,9 @@
     "61c05d351070fb5fb9f7c1b46b53f59cfd9625ddd16ba8de1ef3855f35557f72": [
       "Quaternius_Nature_Village_GLB/nature/CommonTree_1.glb"
     ],
+    "61c0ef63cb6fa75b072c923d3dcac5571d2e44c915d36d39cb07a8b9eda11cb7": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/FBX/Fish.fbx"
+    ],
     "61cf2ccc03a47ee6e88b7a4c658e2797ab954a5f585efd3fc7f0f9bade027584": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/TwistedTree_4.fbx"
     ],
@@ -3185,6 +3476,9 @@
     "638d07d2e437f19d38f5ce23bec1520ee5a74b434f03399eacefc84aa949191c": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_bow.obj"
     ],
+    "639140567fe12d63db664dae5a29458bfb6b651e47b7537c3da1ddc481c84811": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Goleling.mtl"
+    ],
     "6392f619655a0869a5255dc9702e50027c72c19de6b17b3eecec1492bfd2a800": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/wand.gltf"
     ],
@@ -3211,6 +3505,9 @@
     ],
     "642232af4589b06d7014f6a555971467795480212403630801ae544c6ad7d7fc": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_Front_Brick4_Half_L.obj"
+    ],
+    "64324f8a0ee29bf44d583572e0ab3102df4d234dba2f1e601febdb0f53661262": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Frog.mtl"
     ],
     "64684aeb5bedf466af777b5c0d732e13bbb9017a826dfb0d8c8cfa5f21ba11ec": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Exports/FBX (Unity)/Orc_Female.fbx"
@@ -3344,8 +3641,17 @@
     "682418828731fd26820bd56c763ea697cecbd68c9f21e2111c138d6cdfd66367": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Trim_Column_Top.fbx"
     ],
+    "6824daddece50a5b89ce685c2b80a085bb6d59f10920463199a7b342da500fd8": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/FBX/Dino.fbx"
+    ],
+    "682e216c54011fb79c3898c467c9d44cefc88b513cedb95d622b4aa0ef6a3fb4": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/FBX/GreenBlob.fbx"
+    ],
     "687fe8183da031a2c6b66668081bf1bc8e5c408b49f165a2b13b45742280e07b": [
       "Stylized_Nature_MegaKit_Standard/glTF/TwistedTree_5.bin"
+    ],
+    "689db4c3375bc14a82a831f8fc575c0791a85bee40d1fe42ec8ac16545940afa": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/glTF/Tribal.gltf"
     ],
     "68ac2de373ef913bb6045bd4339503dcb0285be695bbe5fe2d96c347371c362b": [
       "kenney_animated-characters-protagonists/Animations/GLB format/kick.glb"
@@ -3419,11 +3725,17 @@
     "6aa10ebfe154fd1362b3f6ea8111406b692e4dcf106e8c35d292308ed067214a": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/17_Rebirth.png"
     ],
+    "6ac14e24323a56d2a99ec9b6250ee05a8715d9047b4a478e908f0df4e3a78ac1": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Monkroose.obj"
+    ],
     "6aff6c02fc9670f7623849ccc9a1f55f13f624ac8a9521aa2054a2a23520ec6f": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/WindowShutters_Thin_Round_Open.gltf"
     ],
     "6b0339d304a07d87ac0a02028d1822078e581924eddf9c7c7f2049132ad89ec4": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Animations/fbx/Rig_Medium/Rig_Medium_MovementBasic.fbx"
+    ],
+    "6b100c6e8e70db9a2a2a2f07cf5a6a00ae327cd9258e22fbdc6e57b1876526e6": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/Blends/MushroomKing.blend"
     ],
     "6b159306dd9c6c3da29f0bb2f479c560c5a9f6e9d0e787d769d897e272a7886b": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/sword_2handed_color.fbx"
@@ -3436,6 +3748,9 @@
     ],
     "6b3b1d36d6d88e7656c8c47105c9ed79e6e46ec576378baf929bdfc87459e956": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Roof_SlateCornice_Window_1.fbx"
+    ],
+    "6b4f11e55ec51a5f580dd00d9b19cf74100fa81218d00ec2646f771262681ac8": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Alien.mtl"
     ],
     "6b50c2a2c7db85ed1c87bd60fcd94df81281a678f0ef20006a19bcd350a4d493": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/HoleCover_90Stairs.bin"
@@ -3457,6 +3772,9 @@
     ],
     "6babfe6f1c8a7532bd49040b0676312b18aeb9e6b97134e9c5035abfa70b4143": [
       "Stylized_Nature_MegaKit_Standard/FBX/CommonTree_4.fbx"
+    ],
+    "6bac85db7323cffe9009f79620be8962c6e280e517ea4201034c044d6b108a81": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Cactoro.obj"
     ],
     "6bbc0b870558464cf701c667edf1f21538417e3e0f2562fa8c5ba06f2be863cf": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Cornice_Metal_Center.fbx"
@@ -3487,6 +3805,9 @@
     ],
     "6c1c14e9bc8ec8ba98a81bbb82cb3d0a36ccc24ecd62d4cc8e6c65319e84d6d4": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Corner_Interior_Small.bin"
+    ],
+    "6c216066eb0af92b82b9c132fbf9437f12fc2fea5d8e0184a72f2f7b5baf4484": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/FBX/Birb.fbx"
     ],
     "6c275efcbe22ad4c30cf18a851d0a532ab071fdba554820c8f4f94ff177b3512": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Sidewalk_Corner_Flat_3m.fbx"
@@ -3587,6 +3908,12 @@
     "6f1ab9bc997b01311dc0635ee165edfe27bd9715222718bc4cf4265e10b933af": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_BuzzedFemale.bin"
     ],
+    "6f399c0f8187e5b3ae2d7f6285fd08e70b33c9f1d5043541444a15abeb1f74e8": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Squidle.mtl"
+    ],
+    "6f3bfaab1fab8f0f962818d5adbe7035d056a1dad7f847dff769b16f4a7fe136": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/Blends/Orc_Skull.blend"
+    ],
     "6f3dddd4e94f870edd31cd3eece1d772b7d9d3213fdc013e578a2b670ad5cbb7": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Roof_SlateCornice_Center.fbx"
     ],
@@ -3598,6 +3925,9 @@
     ],
     "6f8ae926aabc02bba3d0b6bdaa283edfb61925d475c3eb5e1468cfba9bafc118": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Door_2_Round.gltf"
+    ],
+    "6f9410727feeb10121674d047c05ccc9be971191dc1304da659b60a5c3dddd19": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Goleling.obj"
     ],
     "6f97a543f469ecd9848d476b14401849ec4a570cafa452c3c1f72f4817ea8619": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/arrow_crossbow_bundle.fbx"
@@ -3707,6 +4037,9 @@
     "72486e4a363d454ebd008c201d9b42ee34142f35a02673baf723d7cdf39100e6": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Corner_ExteriorWide_Brick.obj"
     ],
+    "72650db32a5dd122e9905feca8e751e995693adf6414fbd20278067d785c0636": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Birb.obj"
+    ],
     "726ab05515b4ab8e65af8cbe2f57981860a2caeca882c8455edc11143f2c4e8e": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Wooden_2x1_Center_Mirror.bin"
     ],
@@ -3766,6 +4099,9 @@
     ],
     "74691dd17e15f755436fafdc75da25ddc156c7c7811c43f08a4b9f55eba90666": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/glTF (Godot-Unreal)/Modular Parts/Male_Ranger_Legs.bin"
+    ],
+    "747d6bd7c5e157caca10b986783ae9ac39aa74bbfe1a8878a5f2d14927d0e12c": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Alien.obj"
     ],
     "749472d85fbbe9996b20162c8d58dbb49b7271a7d865b3856e761d0a288cc8e5": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick4.bin"
@@ -3863,11 +4199,17 @@
     "77894a2ee355f5cb49203442670aa1f43b432c1437ebe3d1a92948c9c32b5b67": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/Plant_7.fbx"
     ],
+    "77c8cb364de1f63605fb5411c70237d02aa416a6ae118f2db3c7e88c7e5be897": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/FBX/Frog.fbx"
+    ],
     "77cbb6838bf207fc948848ddb389ea43d4bb30c52ec62c5a2fc84bbf35c88c52": [
       "Ultimate_Modular_Women_Pack-glb/Punk.glb"
     ],
     "77d8241fa9bf7233a975618f51035cd204dfec7a46352720d59143fa6e08234a": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_Slate_Center.bin"
+    ],
+    "77fd6be311ccef4462a05984aa77f3fe8bf5c2e9e3b9bbf493f6032bd4187ed0": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/Blends/Hywirl.blend"
     ],
     "78056b925805a3d4616147fe11b64a9e2b4ebac188dfd287294d7528dd43db6d": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Cornice_Brick_L.fbx"
@@ -3943,6 +4285,9 @@
     ],
     "7a0495a2c9dd6e5c7b9d19a2d2f42f62c3134dc77d7dced2caa4ef0c4111aa5d": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick6_Half_L.gltf"
+    ],
+    "7a085ee6b878da37b21d3a49ab251d065973e941082d824d05fede91a10addc9": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Dog.mtl"
     ],
     "7a0872134768cceeccb176c223915c53386eb8b563667ae922fa2d534aa5c629": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Straight_Base.gltf"
@@ -4034,6 +4379,9 @@
     "7c2611eb48e885863cf9256bd7350351efac3714e5224c6964d26482c805bf8d": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/shield_round.fbx"
     ],
+    "7c2f8c4da5dfb59fdaee98fd41ae03bc6ec1f7fe369da2c6f948ad81d0530e33": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/GreenSpikyBlob.mtl"
+    ],
     "7c545313ebfd376ad270c0d41656bdac4371cd87449dc67bedafb68e579054d0": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/16_Belltowers.png"
     ],
@@ -4055,6 +4403,9 @@
     "7d4331bf03be5944efcd58833c65f0bc0c8aa1344e60263fdc701ca68523b294": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/mug_empty.gltf"
     ],
+    "7d4f94bd25d64c28bd5e5751eec1a114a5341fee6a474f5cd7155c7bdf7e2fa0": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Yeti.mtl"
+    ],
     "7d57307e4ba817e807d84cf8020693ed31a82297593cca32e1780cfcdc6397c2": [
       "Stylized_Nature_MegaKit_Standard/glTF/TwistedTree_2.gltf"
     ],
@@ -4072,6 +4423,9 @@
     ],
     "7db9618e10db78fc1d8b1bfe0b917a5df3db95ca41b9e2f7225934914d237df3": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Corner_ExteriorWide_Brick.gltf"
+    ],
+    "7ded82a64f3348cc6645d3093a2d78b60b8922f27da235f7095443c2ac809e77": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Armabee.mtl"
     ],
     "7e1b90b967e327f26f57b1689860e2ff4768a97c1013af4b7a914bdb21adad17": [
       "Stylized_Nature_MegaKit_Standard/FBX/Pebble_Square_6.fbx"
@@ -4196,6 +4550,9 @@
     "8196f09d4dc81bd64b5deef823b65d5876a275641dc27243413eb7d701de7569": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Window_Roof_Wide.bin"
     ],
+    "819a5c58883323ae735d980591e493d6bc284605977f12c71817d9a3a5abc1d4": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/Blends/Cactoro.blend"
+    ],
     "81c112b82bdb01a4783be0518e107f5a9e5e5388eded4e93014308f930b7db50": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Pebble_Square_1.obj"
     ],
@@ -4313,6 +4670,9 @@
     "84e63ae6c6b95823cd1efc04e44bc7b56596c7a1b820a64a8f5dcc3ad43a468d": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner.mtl"
     ],
+    "8502320f68006a9d9be1e5dbaf099d5da2169219f0ae68af00342bab94ded45e": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/FBX/Birb.fbx"
+    ],
     "8502cb23774f8771b047053bef8a4a25fbcb30340a160c4b00c0af6ba614284f": [
       "Stylized_Nature_MegaKit_Standard/glTF/DeadTree_5.gltf"
     ],
@@ -4366,6 +4726,9 @@
     ],
     "86a0b05bc38513a1d381170ee541f2d9ea0bc726f42eb317820f3dbfc2ae1940": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Prop_Brick3.bin"
+    ],
+    "86a9aebbfe9fd4ae55828517f101867338848f4096e2609117c3c0d68520e09b": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/Blends/Demon.blend"
     ],
     "86afe0183128890a0d88bd05dc5100e484e5ffdc499e11b957f345c1b15c098e": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Window_Wide_Round1.obj"
@@ -4439,8 +4802,14 @@
     "88a44cb9bd2fdcf3bf2dfe2a25cbc33f26e247d858eba418c2983e7e086b1145": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick2.gltf"
     ],
+    "88a9ec1b17044b254dd715f7068549d1a1a9413d033e0ae0136f5267c00f12de": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/Blends/Orc.blend"
+    ],
     "88c21c52240617b5761b0e5b710603bf9d6ecba4045782a6725027f3a96ba9b7": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_spikes_color.fbx"
+    ],
+    "88ca081ed981e44e79dc9bb0ccca58759848f70b300e4893c3a7a34a3ee4d5af": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/FBX/Demon.fbx"
     ],
     "88d06836c90d6ea9ea135de0e977996e4a46f99aa2886b0d9f68c1d869101eca": [
       "Stylized_Nature_MegaKit_Standard/FBX/Bush_Common.fbx"
@@ -4463,6 +4832,9 @@
     "8947ae1f065dbf8a4ac01470e6cf1242782c3bc59733e0bbd91ba5efbdb3c1c1": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/T_WoodTrim_ORM.png"
     ],
+    "8947d9fdf82aa86c376300eb278f6718566a009c4c4df9baa2d40e4e7adb6d1c": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/FBX/Cactoro.fbx"
+    ],
     "8959458aaf9697449af3cf9b55f54ead0b7f19edd8d2222a0c8398cdc81818ee": [
       "Stylized_Nature_MegaKit_Standard/OBJ/RockPath_Square_Small_1.mtl"
     ],
@@ -4478,6 +4850,9 @@
     "89992fc7a5319df6f2908e44a3b694329fac4b500629a573224702e5fdd16f77": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Buzzed.bin"
     ],
+    "89fce228bdcefac4e498378fa061b9d928bca01b680101530648f8b28c9c9ad9": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/glTF/Bunny.gltf"
+    ],
     "8a2274f2a86ded8f3f6e3d2fcebb7d2e0449c9d3d3733f86c11e09dd8e4e6804": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/CommonTree_2.fbx"
     ],
@@ -4486,6 +4861,9 @@
     ],
     "8a4decd4e28cd500c4023d453e83a13f1eb37aa53d3e5ea55675569aafbd2a0e": [
       "kenney_animated-characters-protagonists/Animations/GLB format/run.glb"
+    ],
+    "8a73522affc7483fbd43736e95d5581ff993685312995d2c7ebb112eb7d5c004": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/glTF/Frog.gltf"
     ],
     "8a77235966e7df8eae421de3d14940ca7903951c3e85dcca6c136fbec31fa661": [
       "Stylized_Nature_MegaKit_Standard/glTF/RockPath_Round_Small_1.bin"
@@ -4541,6 +4919,9 @@
     "8be8dde582b42e2c58438ede663a4f2432bccb2bae5af6df2018961644879e57": [
       "Stylized_Nature_MegaKit_Standard/glTF/RockPath_Square_Wide.bin"
     ],
+    "8bebecb2f8baf72505c403d3ffbc0b0053c5969898526464cf4f80f4285ae5bc": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/FBX/Mushnub_Evolved.fbx"
+    ],
     "8c099cd0972a7d564ce3e173eb56d4e87fbef75b0ce5ac1eebc77eeaa9da3fef": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Wall_BottomCover.obj"
     ],
@@ -4580,6 +4961,9 @@
     "8d0a87d7165e5da0761418491511d2187e46de359e2f65110538f8b91a48e6af": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Exports/GLB (Godot-Unreal)/Puglin.glb"
     ],
+    "8d1db06eb47c885e3c8e8e74c2eea63f5ef4294b3e0f72531d3f3980f89e8114": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Demon.mtl"
+    ],
     "8d2d903be0d1db61cc2facfff0effd8ea8651108aca02e2dd00e0f61059f815a": [
       "Stylized_Nature_MegaKit_Standard/FBX/Plant_1.fbx"
     ],
@@ -4591,6 +4975,9 @@
     ],
     "8d44b3e94c008900d25598d7b79fcb5c4ba331bd91254a0dbde8dcf60bfe7958": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_TopTrim_90Angle_L.bin"
+    ],
+    "8d4577240ca673f96b8ba56bd2492212ded45fa4fdf09ca1131c547f7a8a47ae": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Wizard.mtl"
     ],
     "8d7436fad8032b02245161b3b9705d04b0a578f33bb4c421c9373a675a4bf21c": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Floor_WoodDark_Half1.obj"
@@ -4652,6 +5039,12 @@
     "8f1ad0c8d0cb656601be4b6a48ca1ed5574d182c814ff27508bc91c81d0959a0": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Corner_Exterior_Wood.gltf"
     ],
+    "8f1b879761f65654d3c2f67dfad6d3c54ac5293b0597aceb83bf255a072ce42b": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Fish.obj"
+    ],
+    "8f335c498df9b480c88bfb7c43ff3007141490c9ef254485bb128f6b293600e8": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/Blends/Yeti.blend"
+    ],
     "8f450df99c843519927f7ccd61555ddda531bd07b3408b8523e545b35281666c": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_Front_Brick4.obj"
     ],
@@ -4682,6 +5075,9 @@
     "903209b63ad4e151190dce32ccab47a2c0dc256c09d999835984a0459ef2bd91": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Building_Large_2.gltf"
     ],
+    "9038cca159b4356044d08c03f3a7122cb8660ffb84c5d8813cc4d77460ba83da": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/FBX/Ninja.fbx"
+    ],
     "905521b68ea3bbbc145900a7366d523469ac4107018e992fe0e34783bd3f4a06": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Door_1_Round.obj"
     ],
@@ -4703,6 +5099,9 @@
     "90de2ebe57b4fb23be6c20b255b21792f7e49239d4dfc66c9dc715491a226a76": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Overhang_Plaster_Long.fbx"
     ],
+    "90de780e63d457fbda862ae5a57002d28c5f6a0909f9ebad2a067d5751288eed": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Fish.obj"
+    ],
     "90eca7571c910f713952d7568674e231fd21bc6f6693de5514a563c19c91148e": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Street_Decals.png"
     ],
@@ -4723,6 +5122,9 @@
     ],
     "914f8c886f5cbeaccae82792642a2ea111f4f8ac7ec26bb5e23505c35f5a83ec": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_bow_bundle.obj"
+    ],
+    "91763421d7f193d0a6693094031b251f5aee1c8c689ef04ef43124e5797cfba7": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/glTF/Alpaking.gltf"
     ],
     "918e7351c076ab021080346ecc1c78482f7f138b84386fc75aaa8eb64ca7845e": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Column_Small_Bottom.bin"
@@ -4756,6 +5158,9 @@
     ],
     "92b6f11134949c894d8ec4bb7941ceab5d4ef77205878a07412ef136d5cb2201": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_6x10.bin"
+    ],
+    "92e466bd81324045bba49149b46b97547933c9cceb5fd474b7b1c301128e6930": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Mushnub_Evolved.obj"
     ],
     "93227b03b1502cea785e2e5e31492a5d0e3cfc934a3d767e0cad9b28ca192eed": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Door_4_Flat.gltf"
@@ -4847,6 +5252,9 @@
     "953180df01b4a7ee723aed125598bad1a74347013e419e0867951dd223a80660": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/29_Block.png"
     ],
+    "9549f80351ad7c8e97c6894662a80fb42e4df8ebc7588b6912ea8f9e2ec6b9b1": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/glTF/Fish.gltf"
+    ],
     "9550d99d6eafdcf1cc7468c58573d9556d7eec71fc111bd8e3a3b8a7ee79afaf": [
       "Aetheria_LowPoly_World_Props_GLB/obelisk_shrine.glb"
     ],
@@ -4861,6 +5269,9 @@
     ],
     "95d965e18f1bfdc78846eb38b30fe04613d6fe4aa6b5b3a1c3d04f40fd47a0ad": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Floor_Brick.gltf"
+    ],
+    "95de4e2e7d8cb0c660c248f04a3e41f6c90ac88fb79b1708e1bc62f642494b02": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Dino.mtl"
     ],
     "95fa43093067956fa6e206408f3e2f2302c18c7453b75a02f6e29fe57e2cd041": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Trim_Normal.png"
@@ -4898,17 +5309,26 @@
     "97093ac7d25611db5985fa9f59d24a87d3ecbe30261b05afbaa28a98f7b6961f": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Cornice_Trim_90Angle_L.fbx"
     ],
+    "9724b8659bda67fb8664af54467014c19517f3773e5224f1d09ca5da880d44dc": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/FBX/Orc_Skull.fbx"
+    ],
     "972a45e2f7e1443c90a7924126dd5f4036bdc4e5b3216007c852e29167839781": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_Crosswalk_Wide.fbx"
     ],
     "974d25a3d6f29e7851de17db814ea8bcd09e8e4b6dba15141baa33a04984282e": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Trim_L.bin"
     ],
+    "9779ff35883ddf0afea041d4e05628e2233d374472d242310ff2d31c7c0a5108": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/glTF/Alien.gltf"
+    ],
     "979b6024af70ca61270ce07c89e0996d2eb2debf1357e7ca10d5fc559d6b2c90": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Crosswalk.gltf"
     ],
     "979bd49b8cf47b6af493c54378a19385797a74011dec7ae11f5c62dd43156148": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_6x8.bin"
+    ],
+    "979cad0f1f0941de39bc2119b9a03729dac21f33cfe6c0c2cad746c9e917e46e": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Yeti.obj"
     ],
     "97da02e9f0bbbc9036d282a49f50fca7f4383ba176a31035abe0f22db3f0afe7": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_FirstFloor_Window_Columns.gltf"
@@ -4924,6 +5344,9 @@
     ],
     "97f505a035b1379d65bd24462bce88f169a1be9b64f9835eb0ae63acbe95c62c": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/sword_2handed_color.obj"
+    ],
+    "97f6439faff6a85a4ea390a4eb85a54feaa358db8436d920af0be5a1a0432d7e": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/glTF/Fish.gltf"
     ],
     "980c6eee3a2fb2ee1028d8bdd5bb95f7df983bc9de45e974ee77646b1eafbc70": [
       "Universal_Animation_Library_2_Standard/Universal Animation Library 2[Standard]/Female Mannequin/Mannequin_F.blend"
@@ -4988,6 +5411,9 @@
     "99ab3bb041a54547dae1426797ef060bbcb3441e88c587c4bf845d7365d7edf9": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_CornerColumn_Top.gltf"
     ],
+    "99b084cd29ad3f40984396903f64f25eeaaf0618462bd7fdec2f1a313f14b8bf": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Ninja.obj"
+    ],
     "99b5c9bd92679023be2bf6eab106c09603d6dc0749028076ef3f3b1a7977c86a": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/6_King.png"
     ],
@@ -5017,6 +5443,9 @@
     ],
     "9a7725f296769fa902bdcada8b596c8d5e82f7541c13206be904f856714c5b97": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_badge.fbx"
+    ],
+    "9a873b45c2f53da743940e2d6ab2647b322e3b7681c4758bd7eb59b077aac9bf": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/FBX/Goleling.fbx"
     ],
     "9a951691794709ab8987b2b9c6c35017266507f0ab49577c51ba21d1db649c8c": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/Petal_4.fbx"
@@ -5085,6 +5514,9 @@
     "9c345408d676cc1dd25b17e44f29bb2bd7c64a3ab9ae1659eafbcb529534693f": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_8x8.gltf"
     ],
+    "9c39575752ca9710dde0b679dff6649eb216d530c49cb4694c2b83004a94626d": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Alpaking.obj"
+    ],
     "9c409a749b66bab7033161a75cdf3c12a8b4a4446e7061c823f9793a5ca65bac": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Roof_Wooden_2x1_R.fbx"
     ],
@@ -5106,14 +5538,23 @@
     "9cce3e28113985c9269d29276a8c21c3816b47de5d49635f32325f4f8013287e": [
       "Stylized_Nature_MegaKit_Standard/OBJ/RockPath_Square_Small_3.obj"
     ],
+    "9cd499fc60495b0cb8cd779edba3ffca08405e4435816f43f0d5f18f89e63880": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Alpaking_Evolved.mtl"
+    ],
     "9cd829fc58b232b0c1e713518ff9afb0b47efd16422f1b78e898ddf7c0c3f948": [
       "Aetheria_LowPoly_World_Props_GLB/rock_boulder.glb"
     ],
     "9cd87ac9aa5aa5e04c927a73e571ebadc9183dcd1be225215ad8f9a9cd5ed653": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/10_Beehive.obj"
     ],
+    "9ce361b41a0e80d42a70f6325169b9c70a6e3304b8d856b8344a2b7f185067af": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/glTF/Demon.gltf"
+    ],
     "9ced2eacc2ad07dd1e0df707390475d03efab4cc69ec2941cd2ad6fedafc33e3": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Male_Ranger_Arms_Bracer.gltf"
+    ],
+    "9d009e0dc393731b135a40f169d337c6bd2404666fd87f98191f0fc5ff93f37c": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Ghost.obj"
     ],
     "9d24b43ac63197c3c242349d54d599d7d8dd5bdee6e7ce37847224f3ff1fb14d": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Eyebrows_Female.gltf"
@@ -5148,8 +5589,14 @@
     "9e2fc37aabceed94a2ece3dbffeae4477b87b46a220c3f3ff97503923902d4b9": [
       "Stylized_Nature_MegaKit_Standard/glTF/RockPath_Round_Small_1.gltf"
     ],
+    "9e3afca93c8e6af70c5437ff7436f235deb43d2cc32afe978ffa5aea767fba8d": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Cactoro.mtl"
+    ],
     "9eb0c26df09a7fd231b68392f543de12b9d01c7ee6ee9f37548b3e05ccdeca1a": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_UnevenBrick_Corner.bin"
+    ],
+    "9eb899fc619dff9a973669e0962452990c8ec44d4501dd41fe4f4fe5afd631f4": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/glTF/BlueDemon.gltf"
     ],
     "9eba3317227410cc1fb0aa3560bf94756b0389777cbd1e09d58a534d60e08547": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_bow.mtl"
@@ -5179,6 +5626,9 @@
     "9f52b25d4cc0d4221767cb3f441587e64365b7809a9855d022d76d341429d212": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Importing_UnrealUnity.png"
     ],
+    "9f5b6bab8f4e11fd554768949fb1e01240e9cdc194487e779272eb3841bce78f": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/Blends/Goleling_Evolved.blend"
+    ],
     "9f5b7866170daa1d32a4652c0574188379d93b9889792e13edb3f2492fed444c": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/FBX (Unity)/Modular Parts/Male_Ranger_Body.fbx"
     ],
@@ -5196,6 +5646,9 @@
     ],
     "9fbca3ea02f89571ba5146a0d56e6ab4a40335d5b093c64ef2711b9cec00e4c3": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/9_Hypnosis.fbx"
+    ],
+    "9fc4d07cc021b9869b281678065f13ae9613ec05b5dffb3279a0f23211973e92": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/GreenSpikyBlob.obj"
     ],
     "a001fb360f9ebf71beac524ef4a462dbade3d728a7475eb0362dcb6dbf686662": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Cornice_Metal_90Angle_L.fbx"
@@ -5229,6 +5682,9 @@
     ],
     "a10307dcb7030d364093fae966f01a3776e3482bf7bb0ab0231b16a3e1b65e27": [
       "Quaternius_Nature_Village_GLB/nature/Bush_1.glb"
+    ],
+    "a11045fd73ea27f43ddc4ba989e76d29acf569c8a6e6de865f0b3794fc637434": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/glTF/Cactoro.gltf"
     ],
     "a111646cf8982c0bea6d127c15a834d54a585cbc3d9191ad9b868f8c8ff5fb77": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Clover_2.obj"
@@ -5304,6 +5760,9 @@
     ],
     "a3675ce26420c2aac2a89b877f9b7786cbda9ac8f32a6c0c0b80c5343d088d58": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_2x2_90Angle_Center.bin"
+    ],
+    "a36f8c1636b692d44fd74fbca07e1164ad14acc5db71300a92d5e51bc1a476ca": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/glTF/Goleling_Evolved.gltf"
     ],
     "a372a8755eaac3d095a4846d0bc0011c9b6f31a4ebdec58281cd27fe12f60787": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Window_Trim.fbx"
@@ -5437,6 +5896,9 @@
     "a7b529cbab0c57986a8aaa9fb24b78187af70624c4ef81c8665e60c95fe7b154": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/8_LightningWizard.bin"
     ],
+    "a7b6b869d696e1ad0d01d5294a4d92e271858b04175408ff76fb05d946669555": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/FBX/MushroomKing.fbx"
+    ],
     "a7f3809e74e498b0a4c62a27194f3e5bfce3ea2f406d8dd4e46ede0814aae867": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Arms_Bracer.bin"
     ],
@@ -5454,6 +5916,9 @@
     ],
     "a8a855e8a076ace7c0b61f771aec070268a80054b6d0399e3260b626aa8ffd52": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Corner_Exterior_Wood.obj"
+    ],
+    "a8ad394817989e1e68c111a3a60b3203b203a3ab4563350b4f3a6e1b5a6c98b1": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/glTF/Chicken.gltf"
     ],
     "a8c8d2e707273901b0d26b49028d8e181169bddf2906c8825388e4e6ba50da11": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Pine_1.mtl"
@@ -5491,11 +5956,20 @@
     "a9d21b06fbef9f1a588759d5401bc32bc9ffd4e8dcd9fdff34c87a2f87b442a1": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_NoCurb_3m.bin"
     ],
+    "aa02af67967dbd599bc594fdf0f5f6684e5d820b22c719be6ac2d1641bc024ff": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Glub_Evolved.obj"
+    ],
     "aa1d174c550166026332194fd741d1883aef6d48a2673c3c24bb20992075dbda": [
       "Stylized_Nature_MegaKit_Standard/FBX/DeadTree_2.fbx"
     ],
+    "aa26952d2aea1d2110bbab05c4e5e492a8709b6207a233849d186eec32c09b80": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/Blends/Fish.blend"
+    ],
     "aa2b2d543fd61b6b781ffc23c173eda4baeb026dabb53af5ff3e781ba77ecf68": [
       "kenney_animated-characters-protagonists/Skins/criminal-masculine.png"
+    ],
+    "aa44fef46e48d32a9c50378c75f4bd6a20e10a56202406d73d1e911091837efd": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Cat.mtl"
     ],
     "aa56907f91b9cba4f502fd360d677e6f09d28cffd4fb6d64c7c4f78b53cc6b68": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_8x14.gltf"
@@ -5541,6 +6015,9 @@
     ],
     "ab3cca546bfc313ab6a1b5b16db0793cb96911f1bee925fc8cfa5eb8f09b6223": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Corner_Interior_Small.obj"
+    ],
+    "ab60f4fbc1c2e1fdc3ed4f63023dc2185240dbd55751df568099557b29af6fd5": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/glTF/Yeti.gltf"
     ],
     "ab8916db75268964b5b5bcdf14379eabb2dbee7fed0a9ccb1315b51f5c24954d": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_Corner_Flat_3m_Stripe.bin"
@@ -5635,6 +6112,9 @@
     "ad51676d10157c4a695f25612b3ec6dc2749a3234759698235f0526f80681bc3": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_BaseColor_3.png"
     ],
+    "ad8d4dde142ba5a4dbb169d42bc8af8ce1a1a7bc597666a4e821b4a0d5cd9673": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Birb.obj"
+    ],
     "adae656323f15cd2c3f1a6453685cb1ca104b700dc114076137cb3a4c253d3d0": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_MetalConcrete_BaseColor.png"
     ],
@@ -5686,6 +6166,9 @@
     "aed51b99a3c7244fe6fa4fe0a4446666278289838dab1124dc2c02e64729d345": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/dagger.obj"
     ],
+    "aed5759f91d18ce1922723d5698f5afad2c8d8b26f5c6f11b018ca967898fa50": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/glTF/Hywirl.gltf"
+    ],
     "aed5d27bb5a06e0e174d927e6c9850d8567f1b72820d2150323ca9374c3336bc": [
       "Stylized_Nature_MegaKit_Standard/glTF/Plant_1_Big.bin"
     ],
@@ -5715,6 +6198,9 @@
     ],
     "af5193ad1d4f2bdaa73d98380a03573ceab6aff1d7743a4d7448b0b3fa48c3da": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Mushroom_Laetiporus.mtl"
+    ],
+    "af555c16465c10e1ea4c1c3a8e6df15d199fc3cbcbfa4b3c788e1aff685ce11f": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/glTF/Birb.gltf"
     ],
     "af66b3955894e35a88f63743984d82cf692ba4c0c00166f790ae337f50a1e240": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/WindowShutters_Wide_Flat_Open.gltf"
@@ -5746,6 +6232,9 @@
     "afd7cf79e97b2e4b3414d2863608ba09f1d4248339bcccd775e9f29d4df66a88": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Inset_Window_Curved_Small.fbx"
     ],
+    "b00942bdcaf4193e5079ce930387191f24c9ec519b3cc57896f1cde19bca8a31": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/FBX/Dragon_Evolved.fbx"
+    ],
     "b00fea0e49db4b4e4ade8c8212df1bf6e197682e8779f8179770a7600c7085b6": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/19_OceanTreasure.png"
     ],
@@ -5754,6 +6243,9 @@
     ],
     "b039997fb666056d6c2a04ef9212d8370d285c26e3f2d48124fd11dea3b4279b": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Floor_WoodDark_OverhangCorner.bin"
+    ],
+    "b03b6a7516d5ecbdd11b634fd36a536d624096a47c11d0f0ef767a391918890c": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/Blends/Glub.blend"
     ],
     "b059bd4b46769864bd1803ea6fd8dc4dd64ced0621629ed187b73f8f630c6cc5": [
       "Stylized_Nature_MegaKit_Standard/FBX/Petal_3.fbx"
@@ -5842,17 +6334,32 @@
     "b325133091c0fb74a9915a616369c55861ad94455f4a371773013ddc2f52b08e": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Outfits/Male_Peasant.bin"
     ],
+    "b32b17ea5ba6e970231295ebf2dbc3af5a54c2f4b592a8af7514490933e9ba47": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/GreenBlob.mtl"
+    ],
     "b3304d8f85b7ab4deac439051a56a379b851d613b332264d5e89fc47b31fc108": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Corner_ExteriorWide_Wood.gltf"
     ],
     "b332bf9afd47ec6ae1c19151f8eafccee3b45037f4dfff2f115001d9d4cac34e": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_4WayIntersection.gltf"
     ],
+    "b33748944888f426304a34aef97d18a1e5f0cadcde811d4fafc279764287f3d4": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Fish.mtl"
+    ],
+    "b33f3bcbfdaa30aff551a2c363084b9dcf681bd0fb44c02ba6ecdb93c51a659c": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/Blends/Alien.blend"
+    ],
+    "b35a1ddf65eaf9d6b779b881a778d96b3aa08d83c69d4b0cf1b437cd8f62b241": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Dragon_Evolved.obj"
+    ],
     "b35e18ae1c552cc802f7a9bcdf25e5d5dbdc443da017f2a63e3c737ca6fcbf07": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_Front_Brick8_Half_L.obj"
     ],
     "b38e18d68168bab1f9b7da76ea1884613ce959aa09ae220d2b23eccdaf570979": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_ArrowForwardRight.bin"
+    ],
+    "b39a6eae8f07a4766e2d9d5ea557a8071d589ad54c4b9273fcd85d8520ced24d": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Color Guide.png"
     ],
     "b3b8b3e45ec2e08ee362fd2c63f4bfcfb638073976e33fd65c21b1a36fc8462c": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/16_Belltowers.gltf"
@@ -5911,6 +6418,9 @@
     "b56c5a6b14535a168b8a7c71671d636937aaf758b73387e5a22de4bd710bab47": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/11_Polinization.png"
     ],
+    "b575e98098ee03d00ac434ff1c32d524e466ca8ae750e4e4a259693a1cd281b2": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/Blends/Goleling.blend"
+    ],
     "b5775a5efc9397caf2a97f6c73d64810ce671fa84f74fe3eb31ea072aa9e37e3": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Metal_FirstFloor_Wall.fbx"
     ],
@@ -5940,6 +6450,9 @@
     ],
     "b6406e1ba92d36d70f7f9b4e32010f8af234a15a04742ce884ffafdf03006d86": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Male_Peasant_Legs.gltf"
+    ],
+    "b651e6989e38d421c3bd0d3d2c4d48822e0ff7b6da5f233f87a9749f1e3a6ef3": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/FBX/Tribal.fbx"
     ],
     "b652cad00f65164ac864c82ea9d668cb00635c585f32292abb085b271a3c4f38": [
       "Stylized_Nature_MegaKit_Standard/FBX/Petal_1.fbx"
@@ -5980,6 +6493,9 @@
     "b7dbddf64868c84abd62515caac55ac1a9cd70d897d9bf8a6b9b7191210365c4": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Prop_Crate.bin"
     ],
+    "b7dc1911b70fc0ed55b86256b0fc39168d0c17a8309ebf3ff5cb730600ddab8a": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/Blends/Birb.blend"
+    ],
     "b813696df6081f469a127092eb0ce45cc39d56f3ccc0699152bfcd3804810b48": [
       "Stylized_Nature_MegaKit_Standard/Textures/Rocks_Diffuse.png"
     ],
@@ -6013,6 +6529,9 @@
     "b96361e8395701d05fdf86abff7a77afc5e321d61020c392ec0e698bcf12ab91": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Elf_Male_Normal.png"
     ],
+    "b970ed1359ce749fd81a8395d58ff5f3044d843213e17fb94b97892d417c0af9": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Atlas_Monsters.png"
+    ],
     "b97194b3bac902d7b7bc7ea95d8417226140efe88efd50946882b4c185e9ee43": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Floor_RedBrick.mtl"
     ],
@@ -6027,6 +6546,9 @@
     ],
     "ba03ea38b4636190f2b585ae591b02ecc32537937341e003ad95dc70e76ed592": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Flower_4_Group.obj"
+    ],
+    "ba188e8ae7ccd2b55318b4ab8e9edeb2d117b3eb6c014ee03448d9d260d0e8b6": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/Blends/Armabee_Evolved.blend"
     ],
     "ba7d55788d8a7a7fd351855ea7bd6c5b9915b1df9c8748f1cba3abd07201718f": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Sidewalk_Planter.fbx"
@@ -6082,6 +6604,12 @@
     "bc2a87647e144c1321c7def327ac3fa5f11dc51ed9a7f8bd5deb76e31e30241c": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_Roof_Plaster.gltf"
     ],
+    "bc3b28f58d7158a9b438b559c70ef94a75df387d7627f98d60846a2cb0b3eaf9": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/Blends/Ghost_Skull.blend"
+    ],
+    "bc509a75a0a5f0e64e71747e024a4f0df562e2a7d9e372ad0ad56e682b7c1a37": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/MushroomKing.obj"
+    ],
     "bc58f2e6f8545c6a9afcb46ffcbc17753ed412da3f29072a0f24bc4de7611a2d": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Window_Roof_Wide.gltf"
     ],
@@ -6110,6 +6638,9 @@
     ],
     "bcbdcfc1caa8981b66efa16b93d0a7e2e277ccfa792c5c705878b7a7022bd3fd": [
       "kenney_animated-characters-protagonists/Animations/GLB format/death.glb"
+    ],
+    "bcbf32afd3876515fba449b95ae3840da9c0ef75f79e7a19589b49f9eb5a073a": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Dragon_Evolved.mtl"
     ],
     "bcfa1f87616e86c961329fbe04892da9b62b7cd0f4cfa0c474face34a48b4182": [
       "Stylized_Nature_MegaKit_Standard/glTF/Petal_3.gltf"
@@ -6177,6 +6708,9 @@
     "bf2f46ef5808665ef31082f787bc68c51ff063e81b76ca1a51ac86a9ae723be7": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Beard.bin"
     ],
+    "bf77678154238c3eea96c38be9ffb0ded118f56bde8fe9935f84b66c032a4773": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/FBX/Dog.fbx"
+    ],
     "bf9af65374a5b877a9165ce64e3e7b9fb66016e1a3784e7eeca036bbdef19d95": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Male_Ranger_Feet_KneePads.gltf"
     ],
@@ -6195,6 +6729,9 @@
     "bfee5e0929ff82c45295be41924945ad3b4471a6c84f6604a9d3e3b1b33f3fca": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Petal_1.obj"
     ],
+    "c01be0f73aec0ff498518b7fab049a1e5f888143948598b1d5855bda2bb1f1fc": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/Blends/Dog.blend"
+    ],
     "c0250a9855ab6670ac658ef6e6736fff0bc80b4e1698c7bd56200eb0eff1e624": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/0_Card_Back.gltf"
     ],
@@ -6203,6 +6740,9 @@
     ],
     "c05340bc02773198d1d935cab8e0a7fb6b74248af02cfa89ad0861bbc55e9105": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_CornerColumn_Cap.fbx"
+    ],
+    "c093bb3e81cfdb323465c9c550f1a5cf15d0af8b2bb8072e59cca1b585625f76": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/Blends/Yeti.blend"
     ],
     "c0aa629b294c52071f66feb89e7bc771480391bfe012f33c60b5cb4aa9881897": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Prop_Support.bin"
@@ -6294,6 +6834,9 @@
     "c3b34f87f6e58c490f7e1ceed0462215a8456ef35ee427d54d40715a65469abe": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_Platform45Clean.obj"
     ],
+    "c3cef5e674bdedc2047ed90d505bb902266828f2ba9527df555ba791077e1eff": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/FBX/PinkBlob.fbx"
+    ],
     "c3f0c080f1e7b980506df70994700e4471d3568ed9614646ebf50dec6956727f": [
       "Stylized_Nature_MegaKit_Standard/glTF/RockPath_Square_Small_3.bin"
     ],
@@ -6342,6 +6885,9 @@
     "c585c826691132fe8a63537184b2def3cbacbcbea859fb02c3eedfa752c39224": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/0_Card_Container.bin"
     ],
+    "c58cac19040b5cd44f68e5e3743a3a64cd6f44fc9b4114447b2110c1123eca4e": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Frog.obj"
+    ],
     "c58cecb52c781bed48ca5392a0ea1f94d805ef793c603031775a9b6e1ccae2dd": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Overhang_Side_Plaster_Long_L.fbx"
     ],
@@ -6366,11 +6912,17 @@
     "c5f55361aad5ac97d608bb58f083e1126ce1ba58f4c2160b17adf5da34e6cdc5": [
       "Stylized_Nature_MegaKit_Standard/OBJ/RockPath_Square_Small_1.obj"
     ],
+    "c5fec2dd329fff291b0bf4c1bbedfe70067592344782dce5dcb4461e9bce1536": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Alpaking.mtl"
+    ],
     "c6270e6bf7afed7423ada29c775c296c6a47298988d14052f3dff2291b3ad7ef": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/RockPath_Square_Small_2.fbx"
     ],
     "c62996fd9a3882c3a6b6d3744fc159bbedecc6870b665a15a2869cbd43ff516f": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Cornice_Metal_L.fbx"
+    ],
+    "c63643b64df6bba7a2eeb2c6f69e3533f5c7360ef0c7b1ee5775d05ee23bce4b": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/Blends/Fish.blend"
     ],
     "c63c3203208c86e026be8c65915e986450d305f9d31c5941e772cfc2639d45e5": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/License_Standard.txt"
@@ -6419,6 +6971,9 @@
     ],
     "c77e881e21d1e48857adbff301b0b87467024f168bd1508b1e781140a4334728": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Pebble_Square_5.mtl"
+    ],
+    "c78ac70f130b8b3de4a3d21f07c5c93c876786d02158ba1fe2015fd146516372": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Ghost.mtl"
     ],
     "c7a019fb592cd0f00a8b49d8cb45aed0fea084d3dd0abe2da0ce650848999fc4": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_6x4.gltf"
@@ -6480,6 +7035,12 @@
     "c8d3ac1125696e37ccd804ed621cdd002d24a042c7dbc80d880616b8b9fb27cb": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/crossbow_1handed.obj"
     ],
+    "c90c5eb6f313d1d69037002200539c734647e14e6df741ac7c465015f7a34b85": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Yeti.obj"
+    ],
+    "c91321aa08a94c58f4a05d73e1469adf4d0caec5472abeaccdb67ae001212c50": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/glTF/Alpaking_Evolved.gltf"
+    ],
     "c91658413d74c970c6bdd166aa612d44c5fb1cd8852db76f34714ec1c4336397": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_6x10.gltf"
     ],
@@ -6509,6 +7070,9 @@
     ],
     "c97643db2a58aed8e5e8b4a9f62afc08a27a23354ce746af5e4a9e626ac8408c": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_WoodGrid.bin"
+    ],
+    "c981f24b968c267b7dc98d1106670fa104a0f11c4e3d66ee42fe303cdaaedf46": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Glub_Evolved.mtl"
     ],
     "c98938e3295cd3d8afcbb6f05856618f39e72d11e75038bca2105ee3b4602930": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Elf_Female_Normal.png"
@@ -6606,6 +7170,9 @@
     "ccd02718886b5a57f10f0a8911a38cfe10c36880e1d6dfa3445923fba32d2a72": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/README.txt"
     ],
+    "ccf27e126b881d80a2046c3ab96ddd94eb996837480e783142009ecd6629a3a4": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/glTF/MushroomKing.gltf"
+    ],
     "cd03e23c66289aa0e720e441a163ba723869ce5604ceba1312f95ad7fc17311e": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/HoleCover_StraightHalf.gltf"
     ],
@@ -6645,6 +7212,9 @@
     "cdd1ff1774682db15ba114121b7dc8ce4834d44267363ecbc5b44d42c207e67e": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Column_TrimBricks.fbx"
     ],
+    "cdd91d745861631eb7f47e91a37ff7aec602f56de0ed6fc2c509cc1a0dd4a6d9": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Chicken.obj"
+    ],
     "cdf51bc6d02c595264af2532e2cd64607c65bf6e302728bb9f2032f63e672c8d": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Crosswalk_Wide.gltf"
     ],
@@ -6662,6 +7232,9 @@
     ],
     "ce4037a07295d723231df5fb39d8c4e97b2bcf41936d040d018c8b3febe0b93a": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Stop.gltf"
+    ],
+    "ce511c1eb19db09b11c9726e033b70f1002ba72de60591883b412c7fe5edf3ea": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/Blends/Monkroose.blend"
     ],
     "ce56ae6fdf5c52be3cb3e8de32ed092fe6fc9583e7de9a4511f1669bdae53781": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_UnevenBrick_Corner_Front.bin"
@@ -6686,6 +7259,9 @@
     ],
     "ce78f3ba853db89d84081f010b9e22dcf28f4cbbfbd6893dfb5cb86c25b8b450": [
       "Quaternius_Animated_Animals_GLB/Horse_White.glb"
+    ],
+    "cebc649f767ff3e272f090d2679034be5f1fc650092c1f0046c5854e26ad8635": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Pigeon.obj"
     ],
     "ced6afcce12cc72a27e30fc06880401aff2b3fe883a01739299a5b49e5f7509e": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Regular.gltf"
@@ -6800,11 +7376,17 @@
     "d20aa9f249a506eb145d76e264e59667cec4bef66c07e4baace6583a28cc3be4": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_lit_interior_1.png"
     ],
+    "d219a29b5e928da26c24218a64284bbf999b88484a508ac6c01e0edad9f1f56c": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/glTF/Dragon.gltf"
+    ],
     "d23048fb7cd3b9554036e7bb5e33f29212db70d5de34f87bc4551dec9495ba27": [
       "Stylized_Nature_MegaKit_Standard/glTF/Flower_4_Single.bin"
     ],
     "d2338ee402f63a8626995ff7e9b4c057ef45776621c8858e0d3402abcfa0a302": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Eyebrows_Regular.fbx"
+    ],
+    "d2422f23943125b397078377026172d36ccfd5a657057ffc3803be4a9e983307": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/glTF/Birb.gltf"
     ],
     "d24f6475c4edf51fe9383eca73a0cff76762c54df3a4cc96506533a20617f660": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/glTF (Godot-Unreal)/Modular Parts/Male_Peasant_Arms.bin"
@@ -6864,6 +7446,9 @@
     "d3c77148239e78749351db7bf866d28aabbaa7732acdd9cb84bf78c20391d89b": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_Roof_Plaster.bin"
     ],
+    "d3dab432a698379c960c3eddf25f29a48088407e67dba275d851c9a078d44ba5": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/Blends/Wizard.blend"
+    ],
     "d3dfb6e4d6ed15182438ebed18cfbeb1c42f018f101632996584b75c9bffa079": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Peasant_BaseColor.png"
     ],
@@ -6891,6 +7476,9 @@
     "d4c10e7867680b51cf401a952834eacab08174b45d5f00e5290f450795469fc8": [
       "Vuena_CC0_Monsters_Owl_GLB/monsters/monster_03_ghost.glb"
     ],
+    "d4ce6d79769909b5e14d82ab06a1b09711533dd6183db3b669444b6a39af0748": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Preview.jpg"
+    ],
     "d4eab98682c8f33142e0e6ba205002c43960e11cae4eca267cd59a4a920a3178": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Male_Ranger_Body_Belts.bin"
     ],
@@ -6912,6 +7500,9 @@
     "d563b5cb640a41eb8564742af4b65a7217be263d1a7346d72fa6766daf67667c": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Curve_2Lane_Curb.bin"
     ],
+    "d595983d2e8cc9ad12d3d16dadbf6eb3c12420b537b4ce7893f0b58f605b5b33": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Wizard.obj"
+    ],
     "d5db5faffb29b42ce04b8136e0ab02e4344f8cbe8fe4a9e9a3400ea2fe4b27d4": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_ArrowTurnLeft.gltf"
     ],
@@ -6930,6 +7521,9 @@
     "d63f9bc78522c3ce9524af8784dcaf46038e1d078d9954e51d3f00662a53bcc6": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_DoubleYellow_Straight.gltf"
     ],
+    "d67447bc241f443409811bf41500892d0c3c6b11d315277d164bcb2040de332a": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/MushroomKing.mtl"
+    ],
     "d6822678cb99052b80d8d75e5a7e5102323a7d604f3b3d4159b4243c3a89892d": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Window_Roof_Thin.bin"
     ],
@@ -6942,8 +7536,14 @@
     "d6af5a06df296fb627db60f592bfe286e5769fd19826726146426a3719351086": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_Window_Wide_Flat.obj"
     ],
+    "d6cb906fc7ca61bc405d3b1b6d19ef71521755b6e2d206050e30f2a6c9882f81": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/Blends/Ninja.blend"
+    ],
     "d6d686673647f6ab827c412d92f1284acb42081b989e0c35e2a32bb1937f604c": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Curve_4LaneShort_DoubleYellow.bin"
+    ],
+    "d70fb3e2912125a0f3ae7835d5856940a895ba75c0a63e93df9c53d8bc35a9fe": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/FBX/Armabee_Evolved.fbx"
     ],
     "d73391a812afae83241489d690a74c1903785386f7e13d116a9b14772b5fe17b": [
       "Stylized_Nature_MegaKit_Standard/glTF/RockPath_Square_Small_2.bin"
@@ -6960,11 +7560,17 @@
     "d759e35f6cf5adc7eb7e3f70135cd2a808787fc36337a523015592ba840ccd6d": [
       "Quaternius_Monsters_Bestiary_GLB/Spider.glb"
     ],
+    "d792a61abb4428126fc15a3faa2d204461fb895a57e99ae5a3a0e9806375c254": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/FBX/Glub.fbx"
+    ],
     "d7a44110e1e0e3d53522a644a7b24cb510a845d4f369bc847decfce7329b4a61": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_square_color.bin"
     ],
     "d7aed09650f98c6fd64e550708803131c499d8a07529d5a9f244f2f1e0f8369f": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Roof_SlateCornice_Window_1.fbx"
+    ],
+    "d7c57a4ad6444f9c845ecdc13782a7430fcb377594a00f719cd2d37b9434b6de": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/glTF/Dino.gltf"
     ],
     "d7eb20ffdcdbc2af368bcd2f8fd6d9ecfeb8cc836a23fe87734edf2a60b2ee6c": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_Side_Plaster_Short_R.gltf"
@@ -7059,6 +7665,9 @@
     "da2ee31cfd2034f92effac20f74d914df976f3f5f6f78e04afc8c5ae446b312e": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Outfits/Female_Ranger.gltf"
     ],
+    "da3f16dea3a469aa65985cfc313b0d7e82b22db5cdd0e7f861df3b45a6c5b8b2": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/Blends/Pigeon.blend"
+    ],
     "da420f20792dc0223d9f28790fc1dc3624ffe5fa247b04dc8bfbabb4a1a5ff13": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Rock_Medium_1.obj"
     ],
@@ -7076,6 +7685,12 @@
     ],
     "da88be46c64d390d816d56d4a9464463ec0f6b8edc99a5e3834689b5dd1aba01": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Elf_Male_BaseColor_1.png"
+    ],
+    "da8e23dd09d7dd1c11f7e51fe2cd5853b77b0edfc27feff68e1dde36f2772f14": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/Blends/Dragon.blend"
+    ],
+    "da94f919801b128ec422042b8356fa4cbb4e7301af3715eac5ced0cf78e1518e": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/FBX/Armabee.fbx"
     ],
     "daaa452abe8762c3bee7b1b30066c76d62077873c72cbf826de1a0f575ac3cb0": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/glTF (Godot-Unreal)/Modular Parts/Male_Peasant_Body.gltf"
@@ -7107,11 +7722,20 @@
     "db49354fd6878f6d99756cb8ee1ee1b91f75795e9359274221e3bdefdb8b7438": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Curve_4Lane_Short_Curb.gltf"
     ],
+    "db86f5c06f8889c0d55fdcd1ba7e3599dc9e9b0871b28afe474fe6de67a9bf62": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/FBX/Alien.fbx"
+    ],
     "db8d6c4bcf7f6119703565220770241a4d98047f22dcd011e66557cb7df795c1": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/arrow_bow.gltf"
     ],
     "db975e97c271e25ced7d4b03372ee2e7c87f5f682648235e06ee191b9ff4a515": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Overhang_Side_UnevenBrick_Long_R.fbx"
+    ],
+    "db98183a78e71e178e013ac916e304d2c8a2cd296af37227fe782ff8fcd390ff": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/Blends/Squidle.blend"
+    ],
+    "dba315260399af68b08ecf559534dca3a21fd921770a8888afa84fc2d86037c0": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/FBX/Bunny.fbx"
     ],
     "dbf463ea5d4f0c1a340bcee6275f4c8d3a911b34a5da689c3251b0fbe8d08bc9": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Roof_Front_Brick8_Half_R.fbx"
@@ -7157,6 +7781,9 @@
     ],
     "dcc53d999ad89bb94f25ee8fa9f53c7f1081c2f01b47cfddfdc328a533eb4860": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Street_2Lane_noSidewalk.fbx"
+    ],
+    "dccd81248589fa71810381d54ca105d0ed8851dee6eefddb3d4973959e0990a5": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Bunny.mtl"
     ],
     "dd052a109d5a003fa7ebe4641c31e89a5189ad8d606ee8fc969d05e2d99dab38": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_round.gltf"
@@ -7215,6 +7842,9 @@
     "de978d50afcc66ba30edb42e8d040bf932ae7308942b1b4e1400d252ccb8e1fb": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/bow.gltf"
     ],
+    "de990ef6fc68cffd7fd1ae342c4d0c823b541b8848d8f76bca5d3339f4de6f6e": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/License.txt"
+    ],
     "dec30f8ca7c3cc9594ca0588612ec850a679906cbfbb3c26592c5f7b8fe2055b": [
       "kenney_animated-characters-protagonists/Skins/skater-masculine.png"
     ],
@@ -7249,6 +7879,9 @@
     "dfc6d03f7ca806a129a08d86f7480abc20c1cf8c5a4a31a4717b21170d6183ad": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_FantasyHair_Normal.png"
     ],
+    "dfd78b43710499661f7bf353953b9ee18da977c252ac9cb963b520a783d1d947": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/FBX/Goleling_Evolved.fbx"
+    ],
     "dfef92e4557006dff93beec9cfe53aa6ba8abae80979cc370118d49b9de1b736": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/sword_2handed.fbx"
     ],
@@ -7257,6 +7890,9 @@
     ],
     "e0523e4bf70bbf8061df17d807aab150970d8dea1384b100c3c010f97d427e75": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Female_Ranger_Feet_Kneepads.fbx"
+    ],
+    "e07562e93326af46e546bf444cc16219375e64cd298a7243f82ae9a3e5499df7": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/Blends/PinkBlob.blend"
     ],
     "e08839f48d8a52b1d9cb2241d2bb3248b3dd398734ab9e8b29b4fb4245711e67": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_ArrowTurnRight.bin"
@@ -7321,6 +7957,9 @@
     "e1da73c3a8c7ed5fed1e5a14b5d2f7251e70e1e8453e973ab77f3cc4307d883e": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/crossbow_2handed.fbx"
     ],
+    "e1f2c2fe2681de7783a7c43bce53ce0a6bd189752ef3c037f2415dfe1e7dbc84": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/Blends/Birb.blend"
+    ],
     "e20376304b550782f1818d282d2245f78ff0485019b08fb750280fbbd4fffae7": [
       "Downtown_City_MegaKit_Standard/Textures/CM_Dark_Interior_1.HDR"
     ],
@@ -7354,6 +7993,9 @@
     "e27546e8495dc60f78ece9bcc6bd9ed0f37214e4181e9538200c002978e96a77": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_6x12.gltf"
     ],
+    "e27e3acf826e9f5cad021c647bd3ce6f1c82d2aaa3530c03ee442df4828a710e": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/glTF/Orc_Skull.gltf"
+    ],
     "e293bb352e62ddaa9ef79734026a9a86ddee71c2bca93f99b2c449afccdf62ab": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/fbx/Knight.fbx"
     ],
@@ -7365,6 +8007,9 @@
     ],
     "e2ab4c1a05eb2f709e9d6545f529ceab5d0cae1c560ddbdf8e51bf18c3702b33": [
       "kenney_animated-characters-protagonists/Skins/skater-feminine.png"
+    ],
+    "e2d2049ebe8d243bd0f60a3f48a7e174444f641ebc40cbea2f6c23cb97a82519": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/glTF/GreenBlob.gltf"
     ],
     "e2f541ed4594f426ef9c53d5f0a8b9b2934c2f3f943fc08b4912a8ee44adb1c0": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Street_Asphalt_Curve_2Lane.fbx"
@@ -7410,6 +8055,9 @@
     ],
     "e45939ed0d8bf2c532502e761a6298f13a4b06f5dc53530d1311c907be88f969": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Rock_Medium_3.mtl"
+    ],
+    "e46b5857a60f802196dff63e8a9ba06070052836b752d6a1e1cec77e7e02672d": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Ninja.obj"
     ],
     "e46bde795f7b69b351d322d7a5628e07131cfb48ed0afe366293f1b3f530433c": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/glTF (Godot-Unreal)/Outfits/Male_Peasant.bin"
@@ -7459,6 +8107,9 @@
     "e5952b1fe4fce2d26b88e2e5363e8b6942608bc9fd43ec56e61df78f83db34ba": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Plain_1.gltf"
     ],
+    "e5a8595ca64771ced87279f3503a172a7b30c776618b3d71a2ee85587bc11edf": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Birb.mtl"
+    ],
     "e5c3c5d5a3d274b90fccf8b47f84408f21126708f61e08ee7d687279fc909952": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_RoundTiles_6x6.obj"
     ],
@@ -7467,6 +8118,12 @@
     ],
     "e60d0f0eae8a9791dce407767991cc3b759f2f7660cd8eae5018e61f11e1aaef": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/FBX (Unity)/Modular Parts/Male_Ranger_Feet_Boots.fbx"
+    ],
+    "e61a0dc67cbd7c58e1bc7522b1a8da72d241d8d46a4316e195e3fbfa98f848ab": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/FBX/Orc.fbx"
+    ],
+    "e61a37f8d9b2eee28928bdfad2c55e0798cc0a212e925cc5dcc66b243526c1a3": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/glTF/Orc.gltf"
     ],
     "e635461fc8dace85ec67a7f7941e949a7c3f108b51ae4d2da1557e6e01749df8": [
       "kenney_animated-characters-protagonists/Animations/FBX format/run.fbx"
@@ -7488,6 +8145,9 @@
     ],
     "e6f45c9f58b4fd17c7e646a4f29654b5f702835dbf56c1303fd2f621b79126dd": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/2_TrenchcoatMushrooms.fbx"
+    ],
+    "e6fec42f9d4db3c3177da9027c5cdb2c4abd71cb934ea4f4788aea155f267124": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/glTF/Alien.gltf"
     ],
     "e701d824c588d4d4f3a3552f27332807f3d8c6b56633f7665a6ab53bff495467": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Sidewalk_Straight_3m_Stripe.fbx"
@@ -7528,8 +8188,14 @@
     "e7c3692c8b2d2d47fde03dbe073bae554466cff1fad071bc567d47b57f2b7411": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Female_Ranger_Body_Belts.fbx"
     ],
+    "e7d6ce7e0b08e43c387ab814ef1c7db6464e80f3f5eeabba224862445cd3910c": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/FBX/Ghost.fbx"
+    ],
     "e7fcea214ecf8855afbf910b50de6f9c7d1decfb71ca28bad8a4481452dafeb4": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Male_FullBody.gltf"
+    ],
+    "e836b7b97506b3032106528aa5c324fe4158df143f285209ac6d2b5b35e524f1": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/glTF/Demon.gltf"
     ],
     "e85382434c1dc4075624588313b3bf654f6732c4f6549a60f9887621a7ddcf14": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Cornice_Brick_90Angle_L.fbx"
@@ -7609,6 +8275,9 @@
     "ea6a6d1a3deddcf24b984684543c53693425560e670957e8486b4d2ba7b345dc": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/FBX (Unity)/Eyebrows_Female.fbx"
     ],
+    "ea6c90e8522eeeba7c6c4cece3a031706de55e9b7e660b362f261a4e5bfaff95": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/glTF/Mushnub_Evolved.gltf"
+    ],
     "ea79527d4c2b3bdb7a28bf589bf0c1fd96d192a4d0738636753911dd58681e99": [
       "Stylized_Nature_MegaKit_Standard/glTF/Rock_Medium_1.bin"
     ],
@@ -7645,6 +8314,9 @@
     "ebfe5caef6fb8498f84b8672e549327349541f69de6324b6e75fe484def4cf91": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Arms.bin"
     ],
+    "ebff484ac636228cf000905473a2d95a29356c8948425971bd88986add24b6e3": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/Blends/Tribal.blend"
+    ],
     "ec20827cc1ffb7d075bc4556cfc5a27d3f72c8b3f4f964c28487422414074fa7": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Street_Asphalt_Curve_4Lane_Short.fbx"
     ],
@@ -7653,6 +8325,9 @@
     ],
     "ec294eb3dbe1b2027090e336255fa34ade5f2182c8964530404f3af7ad45939e": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Female.gltf"
+    ],
+    "ec3445e38878d4c0845cfda9d1a273bca9e7c01d9bea5ee8300c5660b34df603": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/FBX/Yeti.fbx"
     ],
     "ec369099fa519625d3bea9653e1ed81684622dc9839d7066707a1aed6fb9e520": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Window_Wide_Round1.fbx"
@@ -7677,6 +8352,9 @@
     ],
     "ecab8daaf9070a55cf93d5cef47b3204ef81a60ae0d99c3b0a9f354d66438397": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/License_Standard.txt"
+    ],
+    "ecb6310825192ad96cb7035db9e7b3947ca43431b5ccfb479f0ddec8936ce1c3": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/Blends/Chicken.blend"
     ],
     "ecc903449092161ea466ee9e0ef3bce0f23462338880905f5af64cce5fde27f8": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Stairs_Exterior_Straight_R.fbx"
@@ -7707,6 +8385,9 @@
     ],
     "ed0bdb13470004dd88b1ff0947dfc72f219d7babed04e893ad39196255daf430": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/1_Fireball.gltf"
+    ],
+    "ed41b8a3e4a49d0eb9522e52d3055a85e7c051607c6f1092aeb4242e0c87c77b": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/glTF/Squidle.gltf"
     ],
     "ed6ca1d71cf97686eadf3631cab2e9f6bb54d80e42b0a0fbd7f0a12419837775": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/Unreal Normals/T_Imp_Normal_Unreal.png"
@@ -7759,6 +8440,9 @@
     "ef11ce92b54b734f769fe2c10d17ca1b83c6d52726470f9462755cb438f4202c": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_ArrowStraight.fbx"
     ],
+    "ef16f19d6354881e8013fa219c162954a66506b627df025bfc83b86fb04fbb9c": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Hywirl.obj"
+    ],
     "ef540db1d55ace3f0f02d6bc267afb53e7d4215bff9ddf75eb523e0d0872bd32": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Window_Trim_Single.bin"
     ],
@@ -7789,6 +8473,9 @@
     "f0676d282e7f5a927701699b48a6f561185628aa1227fe7161b5e3854da1cbd0": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/crossbow_1handed.fbx"
     ],
+    "f0a033477c80abf716975696716fabdc75e2c4b3dcf423c1cedf54a4b81f8055": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/Blends/GreenSpikyBlob.blend"
+    ],
     "f0c10ad28ce81314742a2fa31b75e130e57b161305b81ebe33246096cf3298dc": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Preview.png"
     ],
@@ -7800,6 +8487,9 @@
     ],
     "f103514119fbb071abde8a62cc1fc1a1f05fc3bdae8a78e1abb9916a79664f7e": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_BaseColor_1.png"
+    ],
+    "f1042e533bd24b98ceee179eaf4119517051fd745feb8d71af1b78a4ac3c88a3": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/glTF/Ninja.gltf"
     ],
     "f11434d3e5e4df929dacd2c69d15734effb82babf8176a80bb040d2007f5f882": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/barbarian_texture.png"
@@ -7836,6 +8526,9 @@
     ],
     "f1e352910cb4f7be686212a5f1d6441861202d237575f7df4852b24cf1cae7eb": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/Pine_1.fbx"
+    ],
+    "f2054e37e9b14fb9a476dd9aff8448d027a8195e07cd035ba9025db4d55e202d": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/FBX/Demon.fbx"
     ],
     "f2235efcb17e3c7c761eba632bba8901f0299e65a27483528b486fbaece29bb5": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Door_1_Flat.bin"
@@ -7890,6 +8583,9 @@
     ],
     "f399e311565967fda33f8dd010831b71fcc5f143a39ef4d9851d5aae40d25649": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_FirstFloor_Window_001.bin"
+    ],
+    "f39fa3ea2d57955c5313722664796c8fd55e92e478d8b982da18952721472193": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/Blends/Bunny.blend"
     ],
     "f3a3d0cb4e82cd332b8f9a76138dac3cb9573db1c4f1dc5b77b787c3e605d4c8": [
       "Downtown_City_MegaKit_Standard/Preview_1.jpg"
@@ -7981,6 +8677,9 @@
     "f6721652f63854841c4ab327957aaeeace18c15e255d55a341399e36ab9adc73": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_InteriorWall_3.bin"
     ],
+    "f68812c4b9cad4455bd4ef34e065667ba2c395482034f0c1e118949257afb77c": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/FBX/Alpaking.fbx"
+    ],
     "f68f36721d6d1000c1f16d1d1482c33479aa6ea518d2872e9649ce762b01c52c": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_4x6.bin"
     ],
@@ -8017,6 +8716,9 @@
     "f787104e34d233492be866a8f8ee2b0309307e4113779633b80bd81546e8f388": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_TopTrim_90Angle_L.fbx"
     ],
+    "f7a7f876333901f30259a7c984696fcf075ba93c49ab49b43966e1b5b677d3dd": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/PinkBlob.mtl"
+    ],
     "f7afbff03d4f3a240f84b586eabaea6a1651180f32b99adbbb7b1a39e6d4964b": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Roof_SlateCornice_Corner.fbx"
     ],
@@ -8044,8 +8746,17 @@
     "f82c6e06055721ff6ba371a5a86ff45ae9ec6e8bd413b4adda8c743759ab0cf3": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_RoundTiles_6x14.obj"
     ],
+    "f83aed52b07bee1f8427cdc90473494a1dff8f57288518ab9df3d8d7e62a87ad": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Glub.obj"
+    ],
     "f857d0391c663a15cd4995ab75f198854e5a3801a5cd650e62a41f9ac1b7af63": [
       "Quaternius_Nature_Village_GLB/village/Chest_gold.glb"
+    ],
+    "f8646687dbe0ed2fec23c8be1339fdb2f9486edd97ead5cc836b52f58390f190": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/FBX/GreenSpikyBlob.fbx"
+    ],
+    "f86f1473da7ce46d8dd89baf806074fc3c2206ef4c870aedb41ebe0e3fd20707": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Orc.obj"
     ],
     "f8acbdf9284cb14f4ae748da69e1917f8c7513fda98d2edc4db256c2556b964a": [
       "Stylized_Nature_MegaKit_Standard/OBJ/RockPath_Round_Wide.mtl"
@@ -8064,6 +8775,9 @@
     ],
     "f904be29181f09fb783be55b3ce412e4afb92919c02e291db570641ef0c3e986": [
       "Stylized_Nature_MegaKit_Standard/FBX/Rock_Medium_3.fbx"
+    ],
+    "f91325642d3d5dc9f999096773ef07a97f5c0bf9dc38f70fbdc6dadf68b56de7": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Mushnub.obj"
     ],
     "f93f82f7e69aa0bf1900f8ab3f252390f091b771f0b84a345c5fefb0f0155cd3": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/T_RockTrim_Normal.png"
@@ -8112,6 +8826,9 @@
     "fac3955c3b2d3809480430282c3ed9a1bd94240a079d5671383de0313593735d": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Pebble_Round_2.obj"
     ],
+    "fad1c4d98e88b21a139fadd74e96c370f1c8ece8d1ae8c4b3bec80d1d7163c29": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/glTF/Goleling.gltf"
+    ],
     "fadfe8e5e6cd4b12e1444bf2643ace00833d8a49b91ca6b689045d200e944615": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_round_barbarian.fbx"
     ],
@@ -8132,6 +8849,9 @@
     ],
     "fb4b280726d2ca067d93fe60051792bb0257fe22427500f08784132e29b47e39": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/0_Card_Back.mtl"
+    ],
+    "fb65ac06f8b6af889ea5153568fb94de95577c1c27a7c9a26d9ccedd1311d839": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Hywirl.mtl"
     ],
     "fb7061f2bf9fe850870b056431f8f66cd8fdeb443c90695c5efbcf1fe6876d53": [
       "Stylized_Nature_MegaKit_Standard/glTF/CommonTree_5.gltf"
@@ -8181,6 +8901,9 @@
     "fcabe4416af80d7a34633f8f96273ad516ae536530082044fcb432eb528bcde3": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/10_Beehive.gltf"
     ],
+    "fcb1af3997d29c3323108ab609f88578fb7eeda60e733ec9f3891c218ef5e394": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/FBX/Squidle.fbx"
+    ],
     "fccb1043cfa5fd3c00c228496702a2b2d6fe8848364b5292dd1f1d52045c35da": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Eyebrows_Female.fbx"
     ],
@@ -8199,6 +8922,9 @@
     "fd4530bb696a083ac7f9c2f685b4bb15d91150040e76c905db591c7644b4aa87": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Hair_1_Normal.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Textures/T_Hair_1_Normal.png"
+    ],
+    "fd514b8fa2368443a257bbd0f60dfa2f188a701407ad4fdca325a2d08e7b6c2b": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/Blends/Mushnub.blend"
     ],
     "fd7d634c1bad3ac6a9820f2951e8a346c7f291db5ac5c230904fa608ffb0bdf7": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_Slate_InnerCorner.gltf"
@@ -8248,6 +8974,9 @@
     "ff3f269d16ec6ff98f3740a99e6ee2479d7ba449a55fe8ad5513c2ae11368a45": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_Only.fbx"
     ],
+    "ff55e6424f20576cac02578d012b3527af642ef15e7bab4abd2fd8d1f51b3e7e": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/glTF/GreenSpikyBlob.gltf"
+    ],
     "ff62d4852ad6e5a3df7748d9d8fdebba17716849de505dd3452a2514d35b7f9d": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Stair_Interior_SolidExtended.gltf"
     ],
@@ -8259,6 +8988,9 @@
     ],
     "ffbdb54cba246b1d7da80f6fb4c7066d18069a1ef0306af9688059528a2587ac": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Female_Ranger_Arms.fbx"
+    ],
+    "ffe686b0f0e7a2fb968ea9829358f059df903d2a60c9a94bd3516b1c3d42b7c4": [
+      "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/glTF/Tribal.gltf"
     ],
     "fff619340f9b70141e2291c7b465de179f25992bdd8cc3f06872ff4bb41a2013": [
       "Stylized_Nature_MegaKit_Standard/glTF/Pebble_Square_3.bin"
