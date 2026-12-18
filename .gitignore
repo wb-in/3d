@@ -5,3 +5,11 @@ __pycache__/
 .DS_Store
 reconstructed*/
 game_assets/
+*.jks
+*.keystore
+*.keystore.base64
+local.properties
+games/aetheria-chronicles/.gradle/
+games/aetheria-chronicles/.kotlin/
+games/aetheria-chronicles/build/
+games/aetheria-chronicles/app/build/

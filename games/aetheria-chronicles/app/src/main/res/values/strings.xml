@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Aetheria 3D</string>
+    <string name="game_subtitle">Shattered Crown</string>
+    <string name="play_now">Enter Valley</string>
+    <string name="resume_game">Resume</string>
+    <string name="restart_run">Restart Run</string>
+    <string name="settings_title">Engine &amp; Controls</string>
+    <string name="credits_title">Asset Credits</string>
+    <string name="upgrades_title">Sanctuary Forge</string>
+    <string name="pause_title">Paused</string>
+    <string name="victory_title">Crown Restored</string>
+    <string name="defeat_title">Fallen in Aetheria</string>
+</resources>

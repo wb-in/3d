@@ -1,0 +1,6 @@
+{
+  "name": "Aetheria 3D",
+  "description": "Production-grade 3D Action RPG on Google Filament with dynamic FPS and resolution scaling for Android 10+",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
