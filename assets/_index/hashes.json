@@ -5,6 +5,9 @@
     "0019ae4ae3f1a9005d3a6993cfca9218d7e74ec7e10ce1c54e67d63e8054f134": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Textures/Peasant/T_Peasant_2_BaseColor.png"
     ],
+    "001f1db224c7eaef120b261197077184629ab0e2a7a3fbf12d377d9000f03e67": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/DeadTree_1.mtl"
+    ],
     "0058f761d01d6465717badb13565f1ad1cfbc3afa7841b993cc6902e3a9bea08": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/fbx/Ranger.fbx"
     ],
@@ -23,6 +26,9 @@
     "00740c23f48581876bc9d1eca8be7d1d35418097901e27b0288b43cd13576d13": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Exports/FBX (Unity)/Imp.fbx"
     ],
+    "0077e95001bddf5aba1f631468d77a6b9321fc616d5387c5c1594dad735008e0": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/BirchTree_4.mtl"
+    ],
     "007cc4ea363b385e38010079f04296b219076bf6fa22ab0ae0c090959a456dbf": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Floor_WoodDark.fbx"
     ],
@@ -40,6 +46,9 @@
     ],
     "00c225a500b15bd360cd903bcc0a0f84439395eed7e84bfe413e058f4125af4c": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/FBX/Monkroose.fbx"
+    ],
+    "00f08d668d9bd773f8d7944dfa5dca7b63870fa65c2bb59a2417872e20a3edde": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/DeadTree_4.fbx"
     ],
     "00ffd6f3db3fee460a93b083424bc3d2b7e7fb40af1a302120730bab2029b19e": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Mushnub.mtl"
@@ -88,6 +97,9 @@
     ],
     "01f3a91102605046b4bce90717e71ee836737409fdcef8f7f9bf7e92ea8767bc": [
       "Stylized_Nature_MegaKit_Standard/OBJ/CommonTree_3.mtl"
+    ],
+    "0208dd07c6ef610ab5cb2aebdbd4dd88c1a27f2a8f5c0571f3eaad8d6f94fe24": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/DeadTree_4.gltf"
     ],
     "0220ea93dfdb92cecf475657c35a1fb61ca7f4140465afe028e43762055e96ad": [
       "kenney_animated-characters-protagonists/Animations/GLB format/walk.glb"
@@ -140,8 +152,14 @@
     "033759d72dd329e01989548db0fd5085a15c78619603205d9a07beb20af38da7": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/HoleCover_90Stairs.obj"
     ],
+    "0347b5da6c46f135c3443983e6167fa334150bc2cf71e06d5c01273e85637f3c": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Rock_4.obj"
+    ],
     "034d59e03fe1fc61ac4b985d7a0f3ba3b9ae8d97733e0859b9de8351b6ad7335": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick4_Half_L.gltf"
+    ],
+    "03581650b24fb2909a6e30e29de1a161becf43ea9bdeda54e2e561d7983425cc": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Rock_5.obj"
     ],
     "036f29d96f5e0c1dedf58e5a5c957d786e0a9a7a53356a9b903c7f53d51b85f1": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Chimney.mtl"
@@ -157,6 +175,9 @@
     ],
     "0391568e37af480344b616e43d3dad1b2c210818147c39204847ec30266d7697": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_Door_Round.obj"
+    ],
+    "03cfea606b55f8f38220f2922e28efb92d724abac801f76191ba062c398bf09c": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/MapleTree_1.bin"
     ],
     "0409aa0cdbc52fb22819dab67f10d1a7c3dbecf07cf1a7cdc5b2aeccc1efe6f1": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/Blends/Tribal.blend"
@@ -296,6 +317,9 @@
     "0736df35025896b0a08c7a391a9f572c2a7837ba80868668ac7a920d9e986ebd": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/Pebble_Round_3.fbx"
     ],
+    "07425f5bcc9f19c807898b5eae04683a7dfeff54cb03a3ba68dfd1eae6076cd1": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/DeadTree_9.obj"
+    ],
     "0743022ed46e581d989dad0dd01eccff3c5151abcefac98650628b211e3dc2ae": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Column_Small_Top.bin"
     ],
@@ -319,6 +343,9 @@
     ],
     "07a455d19f55c6b3663a5423b1b0d9f7b94efd2fae8b78d7884e1bbe2af16d2f": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/FBX (Unity)/Modular Parts/Female_Ranger_Body.fbx"
+    ],
+    "07a81fa5e217b05ee3ef552c7cad176810c1bccbe803c87fa6bf05ba6f065c1f": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Bush_Flowers.fbx"
     ],
     "07b275c524f19703b75b032c820d49e3f5175ee9939bec90976038ba4ae5fd31": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/26_BloodRing.png"
@@ -359,11 +386,17 @@
     "0885bc870422d4ca27a5609fb045923d120719a4f6307016c33ddc165f9da7a7": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Male_Peasant_Legs.fbx"
     ],
+    "08ba8c95ed396d8f3ab5164d88832ea2305df708e5eb648bb9fd50c11e2034ce": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/BirchTree_1.mtl"
+    ],
     "08d72eb26918772a3ae0feb0388aa330a98fc895349299d8c4c6874268ee01bc": [
       "kenney_animated-characters-protagonists/Animations/FBX format/death.fbx"
     ],
     "08e65682ed626b8885d52d6d795e3bf3de7debf68c5df905a9a6e0e70cdbe5ad": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Orc.mtl"
+    ],
+    "08f75e960c641a01d1da1f3d66db6345c0882534cbc999d315a0bca155b00545": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/DeadTree_4.blend"
     ],
     "08fd277d0b98f6566c64460c4f7178506a3d2059de0160cdb3c679eb680b7ab1": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Entrance_Concrete_2x2.bin"
@@ -379,6 +412,9 @@
     ],
     "099002b275669d77f610cd96c41613b1a3de19d8408df7be7d80827c83356f7f": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_Corner_Round_3m.gltf"
+    ],
+    "09c2005375b7dbb6a7a0ff30d73498c1f0e64f7ff3d56f6da60ff29d5af698d1": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Bush_Large.fbx"
     ],
     "09c6b6d5ae4c92e6de533bf5cae926b049fd0f120f8fd62d53bf0adef7dd08e6": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/10_Beehive.mtl"
@@ -398,6 +434,9 @@
     "0a04c88f619924d9d4df10281e994da9d8e429c1a19fae2086ed6f1ebd1ba88a": [
       "Stylized_Nature_MegaKit_Standard/glTF/Pine_4.bin"
     ],
+    "0a28c832a5447c443bf83eaa33ca7ee504315b30801abdb8588f16d98498b3ca": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Grass_Small.gltf"
+    ],
     "0a3420d6cbbf00694e625d84e55c2afbf0a7284c4280c46642f62f066dbd3950": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Animations/fbx/Rig_Medium/Rig_Medium_General.fbx"
     ],
@@ -406,6 +445,9 @@
     ],
     "0a8ebca501b195199244230b4edf427367edd9e83d7f543a2fecdc2b7f681fe0": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Wall_UnevenBrick_Door_Flat.fbx"
+    ],
+    "0aa0455e7af8a66b779d46d9748a97e7416fda849a5c14506d9437abf9769f9f": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/PalmTree_2.fbx"
     ],
     "0ab259a7264873e292d73b8ee0a50527535beaa2ffc5097eadbbf59e8799b338": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Floor_WoodDark_OverhangCorner.obj"
@@ -418,6 +460,9 @@
     ],
     "0acfe677e0a80c4551ffe079d0b4b4e3db1531dc3bcc0cfefc04031a25da28fb": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick6_Half_L.bin"
+    ],
+    "0b1cf744c9b8f99d2d2955ae90a5141cf3a61333b0c4c1f29b298cd498107a48": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/MapleTree_1.mtl"
     ],
     "0b2730cd637eaff1681a865a829f886b9ea37ca7b5a8dc8888a81e6818677026": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/DoorFrame_Trim.fbx"
@@ -449,6 +494,9 @@
     "0b7b5d6862affbe9e9501dece0e1eea4b71575885e45fbc9aae2229bff6f00aa": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_RoundTiles_8x14.obj"
     ],
+    "0b8c042a35073de46c4e73c81c23df9af412460d59f90178e4491d9353bb2b9c": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/BirchTree_3.gltf"
+    ],
     "0ba5396e77812e6bd22aeb78adaa82e30b5a8effc7270ef58999c916eebd1fa6": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Prop_Brick2.fbx"
     ],
@@ -476,6 +524,9 @@
     "0c961d2554f79dae9901c81e7e4cad923b2b0af1f825db5d90368a2652e04676": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_RoofIncline_Plaster.bin"
     ],
+    "0c9fda890831cb6a151850da09fb4f2aa4be24cc5973d06b6d7f4b6cce7b6305": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Rock_1.mtl"
+    ],
     "0ca31d1e8ddebbfd8910a50ee68608841fa8b59b1f91a41df71ea03e5a1054b0": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_FullWindow.gltf"
     ],
@@ -488,11 +539,17 @@
     "0cc6c64f3e2bad775a7ff82b3ccc11e26359266967a765740655cdaccc5c7ff4": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/glTF/PinkBlob.gltf"
     ],
+    "0cd76119637c927a44c1da118906592ddcabb10e6a51f100727dc8fae95ae068": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Bush_Large_Flowers.fbx"
+    ],
     "0ce0dc3e7a3723b0530e46190cd0f13b14ce712d142f9da4979656d6f4390eea": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_spikes_color.bin"
     ],
     "0cfc1619f90fecc52185b5d848cd6eb231e786296077234b23a6140505e6ec84": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/13_SeaMonster.mtl"
+    ],
+    "0d1037196f0ec42317a989d7b3ae7b75759ad92401858c2369f4ee82f23b256c": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/BirchTree_5.obj"
     ],
     "0d1b07cf8e3a64c24436e5bf192e360688acc7f17d498f3918afa8593a4c2d94": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/21_Element_Lightning.obj"
@@ -515,11 +572,17 @@
     "0d809787d68ebec76099a4ddb7063fab24cd5201a2168209d7c95ce269e574fa": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_round.fbx"
     ],
+    "0d8a7afbeb1ccd3fec5f66230e9406f59ff906c374f82a7049cd4c2abfe682a9": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/DeadTree_10.mtl"
+    ],
     "0db2b0058ce3072bd88fe15b35fbd7203e36cf2e4b0a373197d2708d3a957d2f": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Roof_SlateCornice_InnerCorner.fbx"
     ],
     "0dcfc8dbdb02164c85642791dea307fe7dc70271781b715247892f6450b325c7": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_Wooden_2x1_Middle.obj"
+    ],
+    "0de483e14e0b2038278b918b40a84876c11a2cacd7c2eba063d41ae2b6c95dce": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Flower_3_Clump.fbx"
     ],
     "0e02fc89b76722d86445711674982e5f569078c9d01b7ae0ee3564132e09f8c5": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Preview.png"
@@ -611,6 +674,9 @@
     "10132fd4a1da893af67ffe436f839eabfbc92632587a8f1b07f0afb53983744f": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_Plaster_Short.bin"
     ],
+    "102d5c76a678a151ec013005d42ca254fb8852dfc7c6006564f1ed83b3118582": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/NormalTree_3.blend"
+    ],
     "105303ac59dd8c22f732f0d06c3a93ae3f823ed384ddd1e4cda6019e34548164": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_CornerColumn_Center_Half.fbx"
     ],
@@ -683,6 +749,9 @@
     "11fef23ffa6099722f44f7411622f24db8728e9b7b5c028d5c40f980f5f97501": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Feet.gltf"
     ],
+    "120616460d6f3bf771a090f636b487067303417cad8aff2bf3277ed42d31474f": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/MapleTree_2.obj"
+    ],
     "120710e542c3ebaf83856c4eb55b4a1e680593b39302eba7fdc5d942dfe78c58": [
       "Stylized_Nature_MegaKit_Standard/License_Standard.txt"
     ],
@@ -695,6 +764,9 @@
     "12296c0a8e161c76e910a2d8b39d2a31f5e27d106b3bb14e2c93b8322e000ff0": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_6x6.bin"
     ],
+    "123c8c8e87a41dac68f14b9c0c49f686087100d985f3d1161df4130e64935058": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Plant_2.fbx"
+    ],
     "123e9d77c073e8a22a8a5d49349d0110731f419778185b458f31f5796249f213": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/Grass_Wispy_Short.fbx"
     ],
@@ -704,6 +776,9 @@
     "12799646808b9df25324f242fc7ef21d96e24508dc8b8376935aff055f5dcfb4": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Door_2_Flat.gltf"
     ],
+    "1284d0ad4a49edbb94850f598715e540b2e6242ecbfe52ecab0570fbea5ddbfb": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Rock_4.fbx"
+    ],
     "1294e0afa7c3950cb9e3aaa5c503d11b561ff3ffb779f752b07f1ab845addb5e": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/Blends/Cactoro.blend"
     ],
@@ -712,6 +787,9 @@
     ],
     "12aece21fecd08fb079d2fa390faa40c705e26ea8f779b5005b8bf6cbe501837": [
       "Ultimate_Modular_Women_Pack-glb/Suit.glb"
+    ],
+    "12dccd2db9962426989818fa93fd84b35f60358e1891d3bded87d034971fa72f": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Petals_1.mtl"
     ],
     "12e9bb1a099d5d7f437fad5fd85aae2e36ca0e5828ef4b4bcc515c57b008d105": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/21_Element_Lightning.bin"
@@ -743,6 +821,9 @@
     "13996da35c7afbf8cb5097da37207ee5b7c2e2904d4ab9e2ace9843030fff8d5": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Long.bin"
     ],
+    "13b94c085e1ace7f133b53c7157a0acded4f80a9de6266bed6f43c0484c4edd4": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/DeadTree_9.blend"
+    ],
     "13bca96f6bbd9ea400ea1796d8fdb23eec2548ea33342615c907b2eb26fccaf3": [
       "Stylized_Nature_MegaKit_Standard/OBJ/RockPath_Round_Small_2.obj"
     ],
@@ -763,6 +844,9 @@
     ],
     "140784aaedc9eaa2795da24280406c65ee6232ff060a7fc5f2a1d0530a4be0d0": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Front_Brick6.gltf"
+    ],
+    "1440d34b8c8d2bcf15216bfe7c3c7840b64d8b289b1c2c588528001860f6a6a2": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/Leaves_BW.png"
     ],
     "1441edef3ce9c9e38e60c03c76de57cb04c31c211f588c65860578236bbe5d78": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_CornerColumn_Center_Half.gltf"
@@ -800,6 +884,9 @@
     "154268202ef95a6d03126b2ad3fbc51b72c8929586e16a4edab1c811b8a6cff2": [
       "Stylized_Nature_MegaKit_Standard/glTF/RockPath_Round_Small_2.gltf"
     ],
+    "154975646b62e28206337cfe7442a4eaa8047c56a6613ae9863dbf1cb67ffca5": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Flower_4_Clump.gltf"
+    ],
     "15514442b52ed9e4bea685faaf83c45ca68a227810d5cec5f66b0f311f5f6fc7": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Door_Round.gltf"
     ],
@@ -809,8 +896,14 @@
     "1577dd900ac326dc5d202729d3d3f2cee901b6ac17f4ea8d340d32f4b98b1b0e": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Wooden_2x1_Corner.gltf"
     ],
+    "157a3c647fa9588dc5a35c3713c7c2348f48f6a412f5a8147560d5d8c0f69fa3": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/DeadTree_2.mtl"
+    ],
     "157fc338dbec6a4833a613b43740247f67fa58d3a2b5c94d0428aa1a1e0894be": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_SidesU.obj"
+    ],
+    "1587d7a652502c1c13a8f1e1d9217aa0dcdf0dd7bb2fa05074df4eec8e4e7121": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/PineTree_1.blend"
     ],
     "15b1ababff2142e129d4f9c2ca594d789cbfc6b520e2687ec2e3e517cde01500": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/29_Block.fbx"
@@ -839,11 +932,20 @@
     "160e6b52e6e696fe363e64ea126b0c49bb410e558808f6a96b18322d519f8448": [
       "kenney_animated-characters-protagonists/Models/FBX format/character-large.fbx"
     ],
+    "16101806e69cfb3103490394a09c10c770fb2f9f3892a5e69a92eb0dc8f8455a": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/PineTree_5.obj"
+    ],
     "161123b62620f16a8a6c2245fd54918bbec9e213f03d0d41bce9de1917c4e298": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/Flower_4_Single.fbx"
     ],
     "1647b1d37b17d019184cd42e6337af20202858bb371d48436f936f5daf06faec": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/FBX/Chicken.fbx"
+    ],
+    "164d23579653290ff6b751b61a492f7c99c60a152bed7b5cc129b0f123aee827": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/BirchTree_4.gltf"
+    ],
+    "1653a61b3e34354bf896e38c73666bcbd3400c3cc4ba7259872037613f67ebb0": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Bush_Large_Flowers.mtl"
     ],
     "1661ebae50a2795d803ea9103b98bfc889870eeeeb37c2ca529645e6657be739": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Pebble_Square_3.mtl"
@@ -856,6 +958,9 @@
     ],
     "168df82fab204a3cfc23a378ffb8ab30b0d24c1e98ee21dd49b6a96ed603cd09": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/6_King.obj"
+    ],
+    "16a426ec0a7e3a2d3288e5b19c4ea7bfadaa9cd2d2dfbdbf5b85ba0f977a94bd": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/DeadTree_9.mtl"
     ],
     "16aad644c9c453a21aa1757ac27149b33bd2f8d06c43f4cd68d5b30d2b18342e": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Asphalt_Curve_2Lane.gltf"
@@ -900,6 +1005,9 @@
     "1742880cfa42e1cf2a824128060ac6c998e0fdd4a5e0c7610f02132b6624e7a4": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Trim_Wall_Guard.fbx"
     ],
+    "174f2e1a4c63b6d22ed997af806b541523a3e825a015453392edfeaf30695310": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Flower_4_Clump.bin"
+    ],
     "17692958738eec4e0e2cd1fbc5fa6ed26711750aa26cadeff577d15f00905b80": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Inset_Window.fbx"
     ],
@@ -918,11 +1026,17 @@
     "1794e8967d3de91dc90a1d6ddfeafd5d13f63a85e87c83706d1bda1b1d1f7912": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Modular_RoundTiles.bin"
     ],
+    "17c6402f5a163ffb52b9c0d16ed2fadd2a09fb2825cd8f17be17360348f86a07": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Bush_Small.fbx"
+    ],
     "17c6537aa8042bb7255fbb501bf7aeb2b6db87c16766f794f9c37be3ce70c976": [
       "Stylized_Nature_MegaKit_Standard/glTF/CommonTree_3.gltf"
     ],
     "17cfa087ecdc137a866450c5c362d0b7c6a1a132ed577dce4b98cb449ec0fc7f": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Overhang_RoofIncline_UnevenBricks.fbx"
+    ],
+    "17d8836b4eb3462c486bc0ca596d8d4dcde918c0ce0dd37eec9111b2e175be69": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/NormalTree_Bark.png"
     ],
     "17df13a735b2cfcb34e0f8ffe5e8273f3e2e37e3540f72707e5b628712599538": [
       "Stylized_Nature_MegaKit_Standard/OBJ/RockPath_Round_Small_2.mtl"
@@ -938,6 +1052,9 @@
     ],
     "1829ee5d92645c2a1dd89dfe1401906263be941366942f5f62245c76c64eb230": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_Column_Top.gltf"
+    ],
+    "183645b8dc99e810e9b4c5d48a0944ccff4c2f2a9bd5f1816ab66a367cfe9a92": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/MapleTree_Bark.png"
     ],
     "183bb0e998b220d5ee9edfc2d60284e770aa0f3b4537db9a920091877d9f8332": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Pebble_Round_3.mtl"
@@ -962,6 +1079,9 @@
     ],
     "189dd0e9d9b3e3f736827ef587cc44b29d2ccda18d987e9b1001bcb2642ae87c": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Pine_5.mtl"
+    ],
+    "18aa9e2bbf2a4ca2b4440ade6e471f7bace9489480fd224edb28ac3014687c97": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Petals_2.fbx"
     ],
     "18e5aafbb9a0bb4773007f764fb7e04bdcffb67ea9a4c4e5ff2341c2eb5b2289": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_Corner_Plain.fbx"
@@ -1008,6 +1128,9 @@
     "1a0736d9c476008e7d2a635d13a0fc2e5730cd0a0dd1a6fa5659c239230e0e81": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_Side_Plaster_Long_R.gltf"
     ],
+    "1a18093a35d633c55a0b2caabe5bde57b48209ca0128c7e475e7bc069d113226": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/NormalTree_3.obj"
+    ],
     "1a499d02736828457b840c95ecee82af2b148d375a184ae46f69c1b323caffea": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/4_Market.bin"
     ],
@@ -1053,8 +1176,14 @@
     "1b6dfa2363c6da762181dcb06302fdea54b37a72e1bf6b6b29b47942d3b38c1b": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Demon.obj"
     ],
+    "1b72869bc54f86bec502051e28ec3e3af0d6d6560c656d83512e5d634cff565d": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Flower_2_Clump.gltf"
+    ],
     "1b74ba722dfd97e4511a630cb709e1be73bb08070cd4ad8c5d59c62f55bd51a2": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Balcony_Simple_Straight.bin"
+    ],
+    "1b7b888d516e28f3b47c6374444fc38ee6e666745950c0ae311e45bc282a2b30": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/DeadTree_2.gltf"
     ],
     "1b8d1b125670396d520f61b01b916089805ad6ed0dbb728d5b6ba94a00310c0f": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/Blends/GreenBlob.blend"
@@ -1070,6 +1199,9 @@
     ],
     "1c18a6cfc6e76ee774712d2964e4b71027b45b8c9095f7c638e9ee89fe4e09ee": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Trim_FirstFloor_Wall.fbx"
+    ],
+    "1c1a60de614b5a7cc7fa9b1a28a46a1623deec5a1bdf2de05e4b6958ee8f7e93": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/BirchTree_5.blend"
     ],
     "1c38135b9816fea332d0cead1a3d83a7eb89984238897c8341c490de8e0c188f": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/20_Element_Fire.png"
@@ -1094,6 +1226,9 @@
     ],
     "1c97a6b767f8ded473aa1dae86306121634422245524e7eba0e7a524e4950b49": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Door_4_Round.gltf"
+    ],
+    "1c98fa39e4b0e3b4915548dfc45f6faf489e86a6c9807db34a942e2e7f63a1f5": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/PineTree_3.fbx"
     ],
     "1ca6b7f07788567d4ababb02ca04903b5eb01f7f854fc3955729b94802687ca5": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Pebble_Round_4.mtl"
@@ -1143,6 +1278,9 @@
     "1e3ea29e18a13602c76c63571ca66817741efb91adf0a2a39dc355480341c290": [
       "Aetheria_LowPoly_World_Props_GLB/water_lake.glb"
     ],
+    "1e3f10636f718113bce4a3715328bbe91c9836b9dbb5563b6a49f403df53324e": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Rock_1.fbx"
+    ],
     "1e59d95393867a3cfa0612bea2086018d5ddcb3252969525679391a52e16f94c": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/DoorFrame_Flat_WoodDark.bin"
     ],
@@ -1157,6 +1295,9 @@
     ],
     "1ee900fe9e88e9ddb92533b7953c081dfe29659fa5ddb2fc6ae178736e06c534": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Street_4WayIntersection.fbx"
+    ],
+    "1eee23b062cf170b9030e81e64e6ca0555341d306e858301d2091f5b7d8fba9a": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/PalmTree_2.mtl"
     ],
     "1f00b2cddc144e3274f971c6f386069789f596292b0241522fd87466d0cb0b95": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/crossbow_2handed.bin"
@@ -1200,6 +1341,9 @@
     "1fa495e0d7e413001eed79f4eb7f40ec388ac4dd8c367936319ee729b8f9cdc3": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Male_Peasant_Feet.bin"
     ],
+    "1fbba6645e7fdaf9340b01428ede1929a090240f507e2e3d387febacda5edbd4": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/MapleTree_4.gltf"
+    ],
     "1fd155424bf13d98893c72ef0c3ae7466442a0b38dde3e6ccab90a07ee3c805c": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_Column_Center.gltf"
     ],
@@ -1211,6 +1355,9 @@
     ],
     "2057fecd5f405c56adfc94df056d3f0bcfe7cd3e444779bcabc85db389761503": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_RoofSlate_BaseColor.png"
+    ],
+    "205a4e0d02ab870c7e7ca605116d99ab0d0421c8d960d311f576f4e25356d719": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/PineTree_2.fbx"
     ],
     "206d613e51d9593a7e1f07913635851012d43241d644446eec34302d855daaa4": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Metal_90Angle_R.gltf"
@@ -1248,6 +1395,9 @@
     "21363b77d923e71afa3655dff7e9b33ceaf9503b980ea22965eaee645d5ef5df": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/26_BloodRing.bin"
     ],
+    "21477f303c2492d4700f1aeeeb80fb5a368808316c61a5c67ed4b54f66d4a248": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Flower_3_Clump.mtl"
+    ],
     "214dff8981ab87319b2acfaf1ad9143db020989afa14896a0d70048a667e17e3": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Hair_2_Normal.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Textures/T_Hair_2_Normal.png"
@@ -1263,6 +1413,12 @@
     ],
     "21b32d912da3cb93426d974fb945e86f5b2e86970acd2ce89905e0fbf9f1dcc2": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Unity/UAL1_Standard.fbx"
+    ],
+    "21cb3f681b28879bcdd203dcebf9b6d8e34f1465eebf4477ba6cb2a717edc491": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/MapleTree_2.fbx"
+    ],
+    "21cd315cf71b454d9ddd54eb07c5289a0258ec0d48a6727beefa1b94a96d6c8f": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Bush.gltf"
     ],
     "21d01058a19d7ac27c977e59b697fd456ad2dde5b5eb23106a0782001d92165a": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Peasant_Feet.gltf"
@@ -1309,6 +1465,12 @@
     "2356c782bcf4447c133af93e36c4eb1ad22bfc113dfcc5a2b23b6689f8e79d62": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_SidesU.bin"
     ],
+    "23573b2451a88a3a8b00a18ef45f782df2c79267961baa1efca1533c1a08a40f": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Plant_1.blend"
+    ],
+    "23673fc87e55d8f7cbc699581a164cffec505376bd8b0b90b593dc387aa569fd": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/Flowers.png"
+    ],
     "2391e71f02a8eb112363a53d58f0e5f32ebe48e24d833af818cc116feb74d96c": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_Sides.obj"
     ],
@@ -1345,6 +1507,9 @@
     "24541f46fd9553e2389aba15575f2697009226e82118ed76868284114fd12b49": [
       "Stylized_Nature_MegaKit_Standard/glTF/CommonTree_3.bin"
     ],
+    "24594129f351739af692278720b84e2689ae252945ad9a060b73b0b325387ea6": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Petals_2.obj"
+    ],
     "245d554bde6e26bd553c2b42709f6627ce7c6f4b47ecd162d7b180ba0e6fc829": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_Inset_Window_Curved_Small.fbx"
     ],
@@ -1354,8 +1519,14 @@
     "2469d34f983da0fdd35302c6a0e938deae617463a6f1f87c364da452810f3bf3": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Importing_UnrealUnity.png"
     ],
+    "247f66e4720d51de147273b0c46bec9d467199492cc7e0902cf9746884b2c612": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Flower_4_Clump.blend"
+    ],
     "248b55686c0564e118402779a2c98bcc9cc144bb4a31ebc80231bfd825394645": [
       "Quaternius_Nature_Village_GLB/nature/Willow_1.glb"
+    ],
+    "24fdc539049d00b1354d4a6c28882dfcb5612c3277d344ad07ae90199ba467b5": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/PineTree_4.fbx"
     ],
     "2515effd7e8bd9adaa4c13c1943a2c5058314db9db74f8f86f8618ee8f4d4514": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Slow.gltf"
@@ -1378,8 +1549,17 @@
     "25646537632555f2a4e5ae90320bce251bbc5af541e8897960ad4514122110b9": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/staff.gltf"
     ],
+    "257dd43c3c795bc9fab897760006c1bce5f136e21bcec1e7bec90365a4141e8a": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Plant_Flowers.obj"
+    ],
     "257fffb8f0aa38e54d35956d7fed1afdeb107c3600a76378325fad06b006f154": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Wall_Plaster_Window_Thin_Round.fbx"
+    ],
+    "25b2237f429b510a9ee2cafbde0d13ba56a20fe15e0c01790c19795348cc6254": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/PalmTree_2.obj"
+    ],
+    "25b2ff0c230fb650b807f4a2d32a929e75842642fecc6fc9f19d4065bee08b36": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/PalmTree_3.obj"
     ],
     "25e78839c6bf96eaef940154b921ce0d0d9f94eb2921dca33fda0ac21e3d292f": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_UnevenBrick_Corner.gltf"
@@ -1422,6 +1602,9 @@
     ],
     "26d761410cce9c648023af2ad819ca0620d7db9b8421df46aa4e6d793bc16b29": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Plain_3_noWear.gltf"
+    ],
+    "26d8534f5e7a9e843270acd397dca7b0ca1926a108a75f0dff18ca90cc449d2f": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Flower_1_Clump.bin"
     ],
     "270b8be7dbde95980a308212319d99580a433821ca8daa7d115f3d289ede9608": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/CommonTree_1.fbx"
@@ -1471,6 +1654,9 @@
     "27fc2ce5cb99d02a5ccf73fa2a80570ca26ac2729d275815443c88c8529394d1": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/License.txt"
     ],
+    "282d8c6522d23d731631978dd3758b6738b7b29310369691040b405c9205fd68": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/DeadTree_3.fbx"
+    ],
     "285a41cedf7a75adb309cd0d6fccd9f7c70a71a1792a08084185d2882b65534b": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Roof_RoundTiles_6x12.fbx"
     ],
@@ -1491,6 +1677,9 @@
     ],
     "28a06eaf7f66f94488bc754d99a8a7f74412b9e00ff3dc237e959079d8f09c27": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Curve_4LaneShort_DoubleYellow.gltf"
+    ],
+    "28a11459d8dd832ce5426d8432013233ce1a426c6b4ba7e28ec98a989106863b": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Flower_2_Clump.blend"
     ],
     "28a1f522866ded3073d89b58f960fde11dcbf1cd8238a16579e9ab320e862fa8": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Curve_4LaneShort_Stripe.bin"
@@ -1642,6 +1831,9 @@
     "2ca354edd1a5fb4959f463fcd7fd29778d5807e9970daef0131994b2e84b93d2": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_4x4.bin"
     ],
+    "2cb4dcfd1d19e158d544cd90ddac855e482c51189f7004c36f369b7306cd8a21": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/MapleTree_3.obj"
+    ],
     "2cc0413cfe7416f3a0885a5e6d87e728506cd9308cdc3f3f43c99ca8f6d1a34d": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Window_Wide_Flat2.gltf"
     ],
@@ -1668,6 +1860,9 @@
     ],
     "2e2fc741e20e7e2c85b176c8143b49b769bca0d2ed1a1cfc1807a758a0e4d3e1": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/rogue_texture.png"
+    ],
+    "2e3d97d57838d6e8203f0fab2858bada8ad1e6d6f240c0e898f8e88c110f2f5d": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/MapleTree_Bark_Normal.png"
     ],
     "2e46d350a59b3c9b8ea0a43313fd9523a31590c6f2eaae994f1aa369496d794f": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Roof_Slate_Center.fbx"
@@ -1701,6 +1896,9 @@
     ],
     "2eef4e7b6ec5b5f70638bd7a8355023f6e764c95e218ee0749385c7bff17d8e8": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/fbx/Barbarian.fbx"
+    ],
+    "2ef83286520b93cc257da0fbd1e8ea98032a682b38b5c8a4f963e8bc8a9f87f3": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/DeadTree_3.blend"
     ],
     "2efd193ffd50ce213d3368db8a304b8f992d7609a72075c81fe800cbf662e3d3": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Floor_RedBrick.gltf"
@@ -1737,6 +1935,12 @@
     ],
     "3065d7788d7e844c156f34e1282619acbaa05f433aabdad22b870efec30c5ebf": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Window_Thin_Flat1.gltf"
+    ],
+    "30976c5541d69595c6c46859ab6ae0d856ab03789512faa3f20c1eea80af7cf9": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/PalmTree_4.blend"
+    ],
+    "30bc2a7cbdd360fda46992001a92b500d3c3558025bca93e9857e5a94ff4af1c": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/NormalTree_5.obj"
     ],
     "30c7bc1f34988bafb8751bbde4ae6639277d67d27be24ea3b87be67e5122f446": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/14_Coin.obj"
@@ -1791,6 +1995,9 @@
     ],
     "3270d2076a759a5a6dabcb530863e643bbcc8640f0493b8d6c69589ef12ac532": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Roof_Wooden_2x1_Center.fbx"
+    ],
+    "327bcd0ea065b833d5001fc62e9c208dd6be4a25c0754e368535120fd344bf43": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/DeadTree_1.obj"
     ],
     "32a03c1018936d06e4dd0c8c5e93e0f6ff5ff73aad47a1653216a7be32e3c62f": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/glTF/Pigeon.gltf"
@@ -1873,11 +2080,17 @@
     "34ca5bb4dde82065bfb371bdc4d535b2d9da0c97cd3d0447f27f7960ac564445": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Male_Ranger_Feet_Boots.gltf"
     ],
+    "34f7b92fd796bffea384fad59d7ba62231b2596c26ff2b0b5dd42b78fbdcdb8e": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Grass_Small.mtl"
+    ],
     "3500eaa25cf695bf779ee1f5bcbc3c9b971c77a280b39dc25afad54b726740ec": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Plain_3_noWear.fbx"
     ],
     "3510d3804bc07f6f39450eba44fcb07eef8c5f0b16850e37cd5776a2e4ffb008": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Metal_R.bin"
+    ],
+    "35115a960c43f0f9d76e7bfede2d4a7ff65c3d9380f82ee3d9bd4109aea3d0e6": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Rock_2.fbx"
     ],
     "35198d2d7daac15af38d1c1a88372ad20ccf8eea3a5cdaea6c4e28984e7b1c5e": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/27_Book.bin"
@@ -1891,11 +2104,17 @@
     "358eaed7da2cad3263966e9b5d097947c450d68ef00570be0de3186be9a7a550": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/Blends/Cat.blend"
     ],
+    "358fe0e80813503209bdbd852f962fe1a6202a624226d422d516efd4cbce89b8": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/MapleTree_4.fbx"
+    ],
     "3598d7a6251f71069bc43702e61151bd2ceeaf8a4cdbbb0360f92d08782a3133": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/5_Steal.obj"
     ],
     "359c661e40a94b904db98a026464b4cf26b281c2f8fe3870ed8dd6caefa5d40e": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Textures/Ranger/T_Ranger_2_BaseColor.png"
+    ],
+    "35a56a56be07322978c52ec2af6cec19a96508212063fd3aa4739f6f2ddca085": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Petals_3.fbx"
     ],
     "35c4350bed0931ad015cd959d9750de0d103d7575deb3ac4c257488daf294b54": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Feet.bin"
@@ -1930,8 +2149,14 @@
     "368b7024f622165ec914c89c0b214158e9c77a5fbbb9c696fd97986081790d8b": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/FBX/Wizard.fbx"
     ],
+    "3695ea8205c59601e7186d5997357ae14ccd0ab87ac9f8971880a4fc7db95f8f": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Flower_2.gltf"
+    ],
     "36a118f00f96eb3faf52af4db53d89cdd95feea41894691a6b18a400f8c29f5b": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Male_Ranger_Head_Hood.fbx"
+    ],
+    "36b8ffbe73a5d6c0d5a9be84e611dc3879e259eb0f2325e0b2225f8521534be4": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Bush_Large.gltf"
     ],
     "36c8c89aa0b77f060270dfc515752df310b5cac77a917ef97dc2d87476122dac": [
       "Stylized_Nature_MegaKit_Standard/OBJ/RockPath_Round_Thin.obj"
@@ -1954,6 +2179,9 @@
     "37328e60e3605563ec5b5f02a309829a68ba56c54bbde507c73deaae34d4ee5f": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Entrance_Concrete_2x1.gltf"
     ],
+    "3768f7f9194dc6c4d447454fba5a317b148de031c01bcb678ba329b6b9c2f545": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Flower_4_Clump.mtl"
+    ],
     "37729d358c248c7a43e4e07653c9978d4806d8875c0807e206b74c7ab503a0bc": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_BaseColor_2.png"
     ],
@@ -1972,6 +2200,9 @@
     "37fabcac3cc2c457ed0a7f7422550485b781f2321145efeb2d692b92dbfa2c00": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Female_Ranger_Feet_Boots.fbx"
     ],
+    "37facc2c41b719fb2828e004953196088e90cf4ca15ccfb96dfed94933a9b4dd": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/PalmTree_1.mtl"
+    ],
     "381fc15a3555008dbd281ad475969d373d999b17d70da34496c28861cea831fa": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/Normals Godot-Unity/T_RockTrim_Normal.png"
     ],
@@ -1981,11 +2212,17 @@
     "384f33f7eee0eb7496d513a1da721de6e755016f541215f0a3ad42a042406459": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Trim_R.bin"
     ],
+    "38aaa57114acb609a96f0a72c64bd3e3f80a598052a90eb9eb2528ef247fedac": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/PineTree_3.obj"
+    ],
     "38cf4dbb8598992d306d274cc4518ddb0bc8d83c94bf51d9650530260be4f5bb": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/15_Cult.png"
     ],
     "38e4e6429d8af5849bb23e9585266f8c17dfe3e987bda89dec58f606aaedcf31": [
       "Ultimate_Modular_Women_Pack-glb/Adventurer.glb"
+    ],
+    "38ec7fed9a248cccc15a186db77ba3096306d8e257b2f6e884a83a8eaa0c4b70": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Grass_Large.fbx"
     ],
     "38fa700321bb27f7578197f37f1bb5d7ab2029b47722670b042b6549f7fd51ba": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Puglin_Emissive.png"
@@ -1998,6 +2235,9 @@
     ],
     "3923c4647a590759af9a70c148ec97a5f173e9869be6e5646318012850327995": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_Plaster_Long_R.obj"
+    ],
+    "396a3e050b02768de7e95cb315163437bd2bf58a9e7682863ec2585774e264ae": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Grass_Large_Extruded.fbx"
     ],
     "39ba6ea24b5f27acf68bbf4c19fe80ba070dbec167ff14bbe933453303426f5c": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/glTF/Dragon_Evolved.gltf"
@@ -2020,6 +2260,9 @@
     "3a0b0166b9d61d58dcaaa739c3cc0538be46e00d2928dd5cb513d9a41770d2e9": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Characters/gltf/Ranger.glb"
     ],
+    "3a390979e6ed8f5f1d4897267b0e46751cf806559dd55fc993bb0d4b798da559": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Bush_Flowers.gltf"
+    ],
     "3a39cc79f8ceae549ae8680fe3927ecde4c592478eb8efe9e302ef903afe8911": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Column_Small.gltf"
     ],
@@ -2028,6 +2271,9 @@
     ],
     "3a67a3d75d86045376d4cc0af919860904613429387422e6a9adedeafa5b17c2": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_Platform45Clean.bin"
+    ],
+    "3a67c42011c57f21d73c599f7a3d5dd2f438602f8c5ee4d921514923acab1ca3": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/MapleTree_1.gltf"
     ],
     "3a8220a485b33d05d879115a50697728b45a151781106033afb8b8c243fca208": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/Superhero_Female_FullBody.bin"
@@ -2055,6 +2301,9 @@
     ],
     "3b004772bace43cc43bf76f3c75d47f68dce175510a26690468efe63bfc05f95": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Wall_UnevenBrick_Straight.gltf"
+    ],
+    "3b134532c604274ec9607c3da722f50affedfc4d87dba64ff2518e1af9908d91": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/BirchTree_2.bin"
     ],
     "3b1944cae6b3204187c126bb0f34f3bb43539fb4537813ba7cc94d285ab1c059": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/bow.fbx"
@@ -2113,6 +2362,9 @@
     "3c3dc336b1fda289ecd5558936345eb3fb67fb147cac791c08ded7e7dbfed9e6": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Prop_Crate.fbx"
     ],
+    "3c5596c8e8e9986cc4538f761f57318c5f2916917af1fa2563b286d25d3f5cad": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/PalmTree_4.obj"
+    ],
     "3c59b2c1b62ad7c740a509b17ce8618b904c95d70f498bf60bb4ca110b6d8fb0": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Short.obj"
     ],
@@ -2170,6 +2422,9 @@
     "3d6e14722508e525e084546abdd2e2fd42cea51a4e742ffd508db2213f931078": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Metal_Column_Small_Top.fbx"
     ],
+    "3d93f46d0b12b0007ce9b6b396e2c582092f1e46747d951c0e3008e48d601c78": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/PalmTree_Trunk_Normal.png"
+    ],
     "3dbdfbc57aeb708f8dc73314b6c6a407a53316a32d1ddd9d7bc1541480da9bbf": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/WindowShutters_Thin_Round_Closed.gltf"
     ],
@@ -2205,6 +2460,9 @@
     ],
     "3edb3d11849f91f3928d7b2d47d7cc1c4241c2d39719ec2f6fcb26eecad5cd17": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_CornerColumn_Center.gltf"
+    ],
+    "3f2e95807f76a13b8f857e3873e36ee0b980c5d03cd4ffc321061102c4138ba2": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/MapleTree_5.obj"
     ],
     "3f30e5a7b0fc6d04d2980a4e937cc5e4b03ca923c9247869168ef13e1b40b747": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_BuzzedFemale.gltf"
@@ -2311,11 +2569,20 @@
     "41fe0bc5b1df3679734560d2d25015763b696196b8fd1bfd6c5517a1245fa4a9": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_Only.fbx"
     ],
+    "4203173fe415f9e7acf8f6184b7b6328a4de419446756b976d078bfc20aaabe3": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/DeadTree_5.fbx"
+    ],
     "420986ed0a1ed6e7ac3189b82c3960bd8aea71ae23f2c3619b75b249d431d1ec": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/10_Beehive.fbx"
     ],
     "42117190ccbaec33586b9107078753127cd927cb77a736b917d783da51f007f9": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_Sides.bin"
+    ],
+    "4211d43c08cd0d7ba7ac54456164224b2735ff57a22396791aa1b0386f7c6b4b": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/DeadTree_9.gltf"
+    ],
+    "422030a832482332115f10dc25ddc38993a55c33ebc13531e3cf194219f30984": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/PineTree_1.fbx"
     ],
     "42271473b0441901c06b11004d1ec3028a0f193939ab18ffdf812312c5aba1ae": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/T_Peasant_Normal.png"
@@ -2368,6 +2635,9 @@
     "434c62e704037b5d2a12a0c7237513617806fc6cf53d67608f120b0908dd3396": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Eyebrows_Regular.bin"
     ],
+    "435465f861b8d268e2454ba0283882b0b418314e768cadc308d49fdf6447fdbf": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Petals_1.blend"
+    ],
     "436458bfb84e46f3cdec68c666916e3f06f32dec8de5178cca1ee2c7320597ea": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/24_Element_Dark.png"
     ],
@@ -2418,6 +2688,9 @@
     ],
     "4496f332ef179aa21e1e895c0f1dd9b84d56d1549ca41fb178268815a3810f31": [
       "PolyHaven_Terrain_PBR_Textures/cliff_rock_nor.jpg"
+    ],
+    "44a705ec41937edb15f1ff008c7ba95bb16ad230caa7be991b993f7c21bf6114": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Rock_2.mtl"
     ],
     "44b0627cc65112756642f2d0de529a1fba9d74c4fbc9829b572d90625bbb842f": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/glTF/Yeti.gltf"
@@ -2488,6 +2761,12 @@
     "46a1aa5467decbc6aede1fec8ead0c609ef7cfdc6b929774d319ee88a2f11bc2": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_Plain_3.bin"
     ],
+    "46a5f1ebaef9b6a74e65a57539785c01d809d07acb15c0e834d15e2451d6a43c": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/BirchTree_2.obj"
+    ],
+    "46c7cc52e26d5d83693e212a6bc1a5f331aa4f54fe384b5b2651dd217c17920c": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Flower_3_Clump.blend"
+    ],
     "47082b5c4c1523087d501579f8e91911cfbd23035ee7abfb53a9b1e580b30104": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/Blends/Mushnub_Evolved.blend"
     ],
@@ -2517,6 +2796,9 @@
     ],
     "47d4f9d79f2500a595822f9eb0e1a46c28c82ea17d8b2167733f15627210dedd": [
       "Stylized_Nature_MegaKit_Standard/glTF/RockPath_Round_Wide.gltf"
+    ],
+    "47e3dee2e5eed79dbe467c9a2e8341ed125a4c8eedc7de1a344e3b6b16f185ff": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/DeadTree_10.fbx"
     ],
     "47e6ad90a8bdab41a13186911dadc40e8bdcafa0958aeeabcbfb9726f58027eb": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/Blends/Dino.blend"
@@ -2599,6 +2881,9 @@
     "4a4154046109f75e2a3e4f854583a15edf56634a960b7683de0a6d3cccf170d0": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Armabee_Evolved.mtl"
     ],
+    "4a56eba0412ec53e8a234cfbd3d70a873bd6ade6c0a588417ccd79f7fd9167f7": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/PalmTree_5.obj"
+    ],
     "4a7f10317c672de0309fea51d1911e5df6d61b6c5ab08093389b8588cf8826c9": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Balcony_Cross_Straight.gltf"
     ],
@@ -2607,6 +2892,9 @@
     ],
     "4a8cac621c9595f4ccb19c16e4bb590014c01b4b2994674122b0caf2b74de58d": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/FBX/Yeti.fbx"
+    ],
+    "4a93bcfdcd3dc8ebfb64fb61459dffa0e0d14f64c28fd0433c5dd61be1af8a36": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/MapleTree_2.mtl"
     ],
     "4a93fe51b8640f0a38b7ec5d65de9578aca45bcf1d291f2aaab24718329fff9f": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Outfits/Male_Ranger.fbx"
@@ -2632,8 +2920,14 @@
     "4b8349a49cd4cde737e31c7130ca03555a66ec22e376f42764180400ecdcfb20": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/dagger.fbx"
     ],
+    "4b89dab5a16409913558ec7022b4ea38dd578ef8a6d89c4a21c081201df36e63": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Grass_Large.mtl"
+    ],
     "4bbb83c8ac7799e142dec6783a030d59cc67812751ef9eb36febe15a586caef1": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Wall_UnevenBrick_Door_Round.gltf"
+    ],
+    "4bc5f530628502981a516a6e7cd50d81a2356d9ab98ace1c60462c0424ef6c4b": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Grass_Large_Extruded.obj"
     ],
     "4be4a1e02f29c34626ebaf2aeab7148a1a7644ac2269cca4c4632dad8b319af7": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/6_King.bin"
@@ -2719,6 +3013,9 @@
     "4e37fd9b3279bbb3c358e576f0b3805bc23d510699432170ffcb5ec6c7a07f36": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_TopTrim_90Angle_L.fbx"
     ],
+    "4e40d44686aff173cebe90d19c979bc6b62c8ab63065ba8d67d0e9c3e1dfb313": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/DeadTree_10.bin"
+    ],
     "4e8100535e482ed9e2cdd5b32b1e3dc301dcff92f472bb9f6047d1021f4433b1": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/sword_2handed.bin"
     ],
@@ -2731,6 +3028,9 @@
     "4e984e22bef1a49da0ff92154f5747d3e61997637937532bc066867f08e8e719": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/glTF/Monkroose.gltf"
     ],
+    "4e99256172595c649dbdc168359c4150971bced5cb3e924a2941f43fee575744": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Flower_5_Clump.mtl"
+    ],
     "4eaf7f455e6bae4d9cbc462fd57fcb362e5e8539e32838b87646247dec174ad7": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Overhang_UnevenBrick_Short.fbx"
     ],
@@ -2739,6 +3039,9 @@
     ],
     "4eb0fff5637cb65909103fee86c799f13883c9fa18a0118cc5233a77b67db1d2": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/glTF (Godot-Unreal)/Modular Parts/Male_Peasant_Arms.gltf"
+    ],
+    "4ed3ce5f73da9a028793408577f040a47d72252079935a84ed28cfa8d02a162c": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/NormalTree_4.fbx"
     ],
     "4ed3edb72d5749b564cff8d5c09274cea1e5a528cf1ba7a08e4dab1a43089138": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_90Angle_L.gltf"
@@ -2776,6 +3079,9 @@
     "4f7bc6298a1a7b45f0a511da41aa21e02038b50fe463d685c0a510c077d67b87": [
       "Stylized_Nature_MegaKit_Standard/glTF/Petal_1.bin"
     ],
+    "4f999aa11da9c7e9a28392ca9a018c6aad9a0c334fecaa5df80a591f411a09fd": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/NormalTree_4.mtl"
+    ],
     "4fa52cc5bb9aa42d5ce1eee6cffca0f0a7f25dd07fe4431e371548e89bc30233": [
       "Stylized_Nature_MegaKit_Standard/glTF/CommonTree_4.bin"
     ],
@@ -2788,6 +3094,9 @@
     "4fd17b6d3133b60166a42f5b578c9779e54b2f8b26dfaa89917884dcc1707af8": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_UnevenBrick_Corner_Front.gltf"
     ],
+    "500f39ed6e7dd34fc9a9e8b8949b18b20dab2e4e322a074a894b610a0a5a6b30": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/BirchTree_4.obj"
+    ],
     "50206c75f538f121f3c1461be96a859194332a5f735c3c2d74a40bdccadcf2c8": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Column_Small.fbx"
     ],
@@ -2799,6 +3108,9 @@
     ],
     "50489bae754827287c45a8544d07cf054a485d90d9a54ec0332c9fe35532bec3": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Female_Ranger_Arms_Bracer.fbx"
+    ],
+    "504d8d7e87ad686efd267a4f6eba2b2faacc589b4a169f1904aca1d6ff5e672d": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/PalmTree_Trunk.png"
     ],
     "5079fd95603bdd34700abd42ca6bcf43b615929f29134822aeb63a3a8bb3400c": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Male_Roughness.png"
@@ -2836,8 +3148,14 @@
     "51123670d5c217c25736a6b79f54327cdd76d2b613ea540975c382a968b25b14": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/4_Market.gltf"
     ],
+    "516384de3ddb67ff883a585b8f00cb37a8f3dbb4f6b8fb28557e323ef2b3f672": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/NormalTree_1.obj"
+    ],
     "516af4807c1cf2d85559a6c9815e36c30ce49b4b823151cfacfabc85c1f5d79a": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/DoorFrame_Metal_Single.bin"
+    ],
+    "517c3e62d1420672598e54fa025f114faa5f531a9e73d41bd5596e1071aca4e0": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/BirchTree_1.obj"
     ],
     "518f90310c4358621e3898ad58a7ddec6898e7b08281409f46865cfe32a2c257": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Window_Trim.bin"
@@ -2914,8 +3232,14 @@
     "52da1303f33042b361e937e0a7a5baba09d4fcf05d92b42a07f17c1e4a29fc52": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Eyebrows_Regular.fbx"
     ],
+    "52db01bdfe49d7718021dee3918e3159c287260737d9b6babb4d41dc32d6e5cb": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/PalmTree_1.blend"
+    ],
     "52e08108d7018519db4112af7c1c1f8066171bf3c3e07767eee344900b4873ad": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_TopTrim.gltf"
+    ],
+    "5321aab67434224db186b64a182c534b5200db3c5cb845511a99aaec54cfa195": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Plant_Flowers.mtl"
     ],
     "5326ab98fef8a68b3b4d980c066d882b21e1d0489ccbc1228fd4b156d5f21ac1": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Prop_Vine1.gltf"
@@ -2931,6 +3255,9 @@
     ],
     "536e45846f656d80de2d2c33d4b2208a1d778fde91db58af7fd4fde1441bb89e": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/12_Mimic.obj"
+    ],
+    "538738266d73419a900e461b4ad8d212b74e2dd85df4f9d3691aaf3709d8d14e": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/NormalTree_5.blend"
     ],
     "53958c479ae09944b83b5049a435f657aced8d89e47d14b39d0da99623b2139e": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_spikes.fbx"
@@ -2989,6 +3316,9 @@
     "548cb35f9216ffa0e38530a79e1a383cec13b241dd114125e054145bc1abe375": [
       "kenney_animated-characters-protagonists/Skins/adventurer.png"
     ],
+    "54b55ddc6107238fc158787b8af4edc1dc3b676cee60e3fce422ec24fea727a7": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/PalmTree_3.blend"
+    ],
     "54c72a4d614f053dd4b3d4404076a361de6085ec6a34560e42a76d7e79d89830": [
       "Stylized_Nature_MegaKit_Standard/glTF/Pine_3.gltf"
     ],
@@ -2997,6 +3327,9 @@
     ],
     "54ed559b5b44b1d3fa0af1abb2d97bc72793788148bb9c2af40b5e037904adc1": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_badge_color.bin"
+    ],
+    "54efb3df31729855bd867fda3d974699ca26300597e80cec251ea8852e5325bf": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Petals_1.fbx"
     ],
     "54f59bfbca42148f1660d1e5582d6f45e8bad721bcb7150926df6d18b241d4e1": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Rock_Medium_3.obj"
@@ -3067,6 +3400,9 @@
     "56993ecd73d86a5ada6323f5265ca25e236b331b3ab68f8b81e3052064346a53": [
       "kenney_animated-characters-protagonists/Skins/Source/adventurer.svg"
     ],
+    "56a41780a3da0e5dc9717182ac983294320bc4927a684efc0b79d967b8ab55ef": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Bush_Small.bin"
+    ],
     "56df2a2fce30f8d2cda980f2cbd7685edff39de53eb15f2e92d415d85f6453b8": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Stairs_Rails_Metal_Straight_1.fbx"
     ],
@@ -3093,6 +3429,9 @@
     ],
     "574f12a1f9af329d0b397f43741e567fb6324b1c4be365b5fec7b86327bd72e4": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Roof_RoundTiles_6x4.fbx"
+    ],
+    "576942a4fbb3253e779fbf0fed0a694d798f60cc355433fb213df641b30be574": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/DeadTree_4.bin"
     ],
     "578911e8317bfceb428f801ea2701c8ab4e06cce70beeeaaf965ee9a7186ca62": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/staff.bin"
@@ -3143,6 +3482,9 @@
     "5882bce8685d304fb2bc112b765c97ede33567246f60a0b29e175411f2c06e19": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Glub.mtl"
     ],
+    "58b7311020775a2fec59528296369fa6e575542571462240e5e1612a3f48a0e2": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/BirchTree_4.blend"
+    ],
     "58c6b24154ea3283c2f3a80518e78999d302950b540240fdeffd5dba46d1fa1b": [
       "Stylized_Nature_MegaKit_Standard/OBJ/RockPath_Round_Small_3.obj"
     ],
@@ -3164,6 +3506,12 @@
     "59aba7e4ea6da3ac11be9d5220304e649de8cb8cf975eef588d30a003c6cd275": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/glTF/Cat.gltf"
     ],
+    "59b2d0742a51273faceb93ccf02248a3295ebe66186a24a59e7fffd86a26397c": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/DeadTree_7.mtl"
+    ],
+    "59b6ba036c96cf6270ed6a6b616ff8b73829108ebd7cc9f41da2415d93ca4890": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Plant_2.mtl"
+    ],
     "59d896203eb653a1a5f4c7a6f025e637dd6676627c092230cd3982d34169af6a": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_FirstFloor_Wall_1.gltf"
     ],
@@ -3182,6 +3530,9 @@
     "5a220f2a51bee4e2494e477d91b53c850e86c4debf57b450fab8ce9b519c78a2": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Prop_ManholeCover.fbx"
     ],
+    "5a2b25c8ccb601b64510dc3fecc57164520830ea2b885f52aec089daaa5d6a8e": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/MapleTree_5.fbx"
+    ],
     "5a46594dd7e5878ce51f05dc9d675973d8460003652e7f1794de1d5aba9fd766": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_Side_UnevenBrick_Short_R.gltf"
     ],
@@ -3193,6 +3544,9 @@
     ],
     "5a6092eeb46cd61a5b9fe6782574e2d90942e1e41408e41a54ba6413974b0a13": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Asphalt_6x6.gltf"
+    ],
+    "5a6aefddc2003e784e2ede51116a4a1b297aa8641dc51b82120b4161b12b21c4": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/NormalTree_1.mtl"
     ],
     "5a77e5cb0f6cda3ae2feec3a6deec509bed68c2d811f9672cddd7a1cb1f02d0c": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_RoundTiles_6x4.obj"
@@ -3233,6 +3587,9 @@
     "5b226ec4d3f5e7794b8034db70e930e869abe08db3665b023b37a7cbdcca5a7c": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_BuzzedFemale.fbx"
     ],
+    "5b36b4b6c6cd2491b2edfec14a1749688ddc339bb0697fb57512f4169eaea970": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Plant_1.obj"
+    ],
     "5b48037236c126a84d50b971fff24b645f51f5dc22976867aa73b5edd03942ec": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/axe_2handed.obj"
     ],
@@ -3242,8 +3599,14 @@
     "5b635b189de5a9463ccc49336364f691dd76faa623e53e9a9650fee3492db6ab": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/OBJ/Ghost_Skull.mtl"
     ],
+    "5b63aad72313b98da47063debdf890b28d82930d31ccbad5b430cfdfb4e5b3fa": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Petals_4.obj"
+    ],
     "5b64a488eda31ae05ea805bbf52f5601cd592bfd3f3cbf4088509b1e1bb5cdce": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Stair_Interior_Rails.gltf"
+    ],
+    "5b752e7b487fe952ca34a02e3e6117c881202179d301257346439188e671e49e": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/BirchTree_5.gltf"
     ],
     "5b753138ef6b3d35fff72c279025c398be088802dce1aa7d33fe308a84f8843e": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Prop_Bollard.fbx"
@@ -3284,6 +3647,9 @@
     "5c531f2329c241c625aafd6cb769de29f33b480ef2a16491c2489f3c68e62a6a": [
       "Stylized_Nature_MegaKit_Standard/Textures/Flowers.png"
     ],
+    "5c640cd3225cc0413c5c103a2d7363c1e2ce177b669245be67400d5a1cdad12e": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Flower_1.gltf"
+    ],
     "5c7faa0b10231255b48a68ffef39f6359b390f619d43040579ca49307fe2b7a6": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/22_Element_Air.gltf"
     ],
@@ -3308,6 +3674,9 @@
     "5d4c12bd6d6af0f5c37a1b13c266a562d3ec630d1f76a05569a461e6539c3316": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Male_Ranger_Feet_Boots.bin"
     ],
+    "5d579d3fa56351495a22d02ed64d0e4c9c5ea056b2671f6f855a423ac3ecf8a7": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Grass_Small.obj"
+    ],
     "5d69048193b246a73c996b892607fb36c75d0c60afcb2dab8aa12de3c0b2d9bd": [
       "Stylized_Nature_MegaKit_Standard/Textures/Grass.png"
     ],
@@ -3326,6 +3695,9 @@
     "5e4abb4cff41e1106eaec7302429e43aaa7d5b1f67a8991618344abf6c372943": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/WindowShutters_Thin_Flat_Closed.bin"
     ],
+    "5e539737e21fc5c18810e6014fa179073691628bd637e8ae6f20716083ec01d2": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/PalmTree_4.mtl"
+    ],
     "5e92b87a27f81a69fe15347a533df3c77d567b48298dceeef43168ccb7c22853": [
       "Stylized_Nature_MegaKit_Standard/glTF/Fern_1.bin"
     ],
@@ -3335,8 +3707,14 @@
     "5ea36df99f6046fcaf7a6cc92f192534b34934269703487060ffbbb8ece7c464": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Balcony_Simple_Corner.obj"
     ],
+    "5ea86ef84307394d6808d91d61b1685d483ad91862de828b3207b099816477ef": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/DeadTree_6.bin"
+    ],
     "5ec747dcc38e36b5b55f9d2c4dc629507bf404741b2dfbc2b238d504266e5ffd": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_round_color.obj"
+    ],
+    "5ed63d73ded3572cad7a99e1dfeaa47dd21f5ac171dabe1837712008a51ee7f6": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Flower_5_Clump.fbx"
     ],
     "5ee0bec1217c3a4021ddb0445534b2b3902a0c45cf1a214f38d62c7907184e53": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/12_Mimic.gltf"
@@ -3380,6 +3758,9 @@
     "605fd11ae38a9f2f511dd01d722464d61e2df4fc548249ad6be3321da3aeeb58": [
       "Downtown_City_MegaKit_Standard/Textures/Unreal-Normals/T_Concrete_Normal.png"
     ],
+    "607b1f4c5e6f13c0485c2fedf4c10a49190da18b617711d7d73f2a786cdcbc5a": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/MapleTree_4.mtl"
+    ],
     "608f523134537c80866a6a1f73ebed7e210cd038b9b3778e5027f4671b89f2ac": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_ExteriorBorder_Straight2.obj"
     ],
@@ -3416,6 +3797,9 @@
     "613bb3e657f35474bfb528666044b6545afd8a3bc28dc7d337f5aaaa45c9aae9": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/18_WaterDragon.gltf"
     ],
+    "61527fc9cc29cbc729d98c06ee6d969e8b77612a30e6f4612b554f59a1e93f28": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Rock_3.mtl"
+    ],
     "6195e8027400bf7d20297f78224b5e7cfaf1e558864446691a9b2a9aa992c6ab": [
       "Stylized_Nature_MegaKit_Standard/glTF/DeadTree_4.bin"
     ],
@@ -3442,6 +3826,9 @@
     ],
     "6295fba5e2bf9cbd3762a7aeba6459f49b42092aa30e7ecb63a5749627302f73": [
       "Stylized_Nature_MegaKit_Standard/glTF/RockPath_Square_Thin.gltf"
+    ],
+    "629875bc57a0f427745393e09d9f29e950a6cd56c00ee14c8dfc6e2b0989de77": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/DeadTree_1.blend"
     ],
     "62ae2d9990cb855925f904a0b00105f5d40a5b069f37f325e7b51dba012cd396": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/HoleCover_90Half.fbx"
@@ -3482,6 +3869,9 @@
     "6392f619655a0869a5255dc9702e50027c72c19de6b17b3eecec1492bfd2a800": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/wand.gltf"
     ],
+    "6398f4fba1d7612526065f0be51d8c285f57cd3e6883bd4e464c9b7e6d1df15d": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/MapleTree_Leaves_BW.png"
+    ],
     "639cd0ba5106fbdf65370b52b9290091d3bd92fe267693abc8dc474471bb800f": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/ranger_texture.png"
     ],
@@ -3508,6 +3898,12 @@
     ],
     "64324f8a0ee29bf44d583572e0ab3102df4d234dba2f1e601febdb0f53661262": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Frog.mtl"
+    ],
+    "643ab14cff99f62ad78f16e895de38dbae27c26a4a93c2bc86a6169af78c1029": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Rocks.jpg"
+    ],
+    "643d97219a00269b67f49b03123dff8d138cb4036c1a77153f917a3843332ce0": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/Rocks.png"
     ],
     "64684aeb5bedf466af777b5c0d732e13bbb9017a826dfb0d8c8cfa5f21ba11ec": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Exports/FBX (Unity)/Orc_Female.fbx"
@@ -3569,11 +3965,17 @@
     "663d262b2c08c9a8a36dc1a4832c2662f3f2b6ac1000cb74bb2fff0acaa529a7": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Eyebrows_Female.fbx"
     ],
+    "66430c7f27de9529a34a4086a715e7f52cdfde7b12c35feea7f7b1b0e8907bec": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/DeadTree_6.gltf"
+    ],
     "6649b2a1bb1d7b154ed906e2d70345713398603e496a4bd081979c3b111cbc9a": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Roof_Front_Brick4.fbx"
     ],
     "66538ffa99e49d0641cd49cb0f7b8018bda61898fcb41539baa2e67400cd68e6": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Exports/FBX (Unity)/Elf_Male.fbx"
+    ],
+    "66a186d555b9e79e33a4baf878ea3a33c7d9e48cf6568a7578cd2b5819c5948c": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Bush_Large.bin"
     ],
     "66a257a29ad2c38782305b05575620470c6138a92a6693dca552f7cacdf823d4": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/15_Cult.gltf"
@@ -3587,8 +3989,17 @@
     "66d67d146800fb8d08f4b6816d40ca7b0090ba9e1cacef06a0a4ae10ddd940ae": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_InteriorWall_1.fbx"
     ],
+    "66d78582c45584dc8cba2954e7dd1c6cac668993ef748dc3b46f7929b81d5100": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/DeadTree_6.fbx"
+    ],
     "66dc94f3f37f1079a8ab8056cae422e777bb979c2c39c61de4cd98135bc8807b": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_RoundTile_2x1.obj"
+    ],
+    "66f03e7dc97a8dd05caa0f7caab3ad1c57250413378c240d32bf4b87b7bb627b": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Bush_Small.mtl"
+    ],
+    "6702bdeb0d5496527a049145583c98c4fdaee9fc55ea5d33a3ca2a9014a0cc74": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/PalmTree_Leaves.png"
     ],
     "67160975f0ac991b4a2ffb2add4ab4037b5e9c1bef9f66dac5235fcf0ba9bd52": [
       "Stylized_Nature_MegaKit_Standard/glTF/CommonTree_2.gltf"
@@ -3626,6 +4037,9 @@
     "679a273fcdd1a2b07e21e9f48414a72bc6082f903e662d70dc9120c5d112c96c": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_Wooden_2x1.mtl"
     ],
+    "67a3fd037f3c20223a6fdc1b90de7942f3d6e6ff3f10fb348181d652a2336bdb": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Flower_3_Clump.bin"
+    ],
     "67e91b9f9054ae0b17ba7b7c2f1a3a6ddce68704b08ee69cf66c7300993e5b54": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/FBX (Unity)/Modular Parts/Male_Peasant_Arms.fbx"
     ],
@@ -3652,6 +4066,9 @@
     ],
     "689db4c3375bc14a82a831f8fc575c0791a85bee40d1fe42ec8ac16545940afa": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/glTF/Tribal.gltf"
+    ],
+    "689dd3e55523e999cf9a2271aa1e8ce1ac6a7cf3a2dc4bd796dd76860a33154b": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/BirchTree_Bark.png"
     ],
     "68ac2de373ef913bb6045bd4339503dcb0285be695bbe5fe2d96c347371c362b": [
       "kenney_animated-characters-protagonists/Animations/GLB format/kick.glb"
@@ -3680,8 +4097,14 @@
     "692da2f58909263f074cb17b36defd09f56bf89ab7efda567a9a3e59261747b3": [
       "Stylized_Nature_MegaKit_Standard/Textures/Bark_DeadTree_Normal.png"
     ],
+    "6938dfaaaa6f87ddade41a656decde8bae39e4f33b247421be730d5b40249cf4": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/PineTree_5.mtl"
+    ],
     "694702897a0b44a55cd421b1ab02015f825cbfec653ec27806038c110763d4ac": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Wall_UnevenBrick_Window_Thin_Round.bin"
+    ],
+    "69473e07a885cb20f52ecd79ac6421277d3b61f3a0d440a36e6f22ea947d3b6c": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/PalmTree_Trunk.jpg"
     ],
     "694766f08e221dcc06a81f9b001765dfe253db1b5fb351b5b296598611be5c74": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Orc_Female_Normal.png"
@@ -3703,6 +4126,9 @@
     ],
     "69ead56b36b50f06a0cf18380797fce7434302e9b2da7bf68a85014b993c6134": [
       "Stylized_Nature_MegaKit_Standard/glTF/Flower_4_Group.gltf"
+    ],
+    "69fc368edce8767938d7b2bb87b3e309660f55e69da0f500c93972a551641d21": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Petals_4.blend"
     ],
     "6a2c6a416f09e4245d8ed3bb107c001feca4c6ac12e6405844b0a77848dba002": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/T_Imp_BaseColor_3.png"
@@ -3742,6 +4168,9 @@
     ],
     "6b1db4bdff7dec25bcb70d304c14ba7b278755b8398587e3ff0c5272ec7b1952": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_Window_CurvedDouble.fbx"
+    ],
+    "6b2c2d4e53fff8083a4b84b17cdcf82b309288632bde9b2e548585fc56809a07": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/BirchTree_1.blend"
     ],
     "6b2eaa91b65e04285be7d6c030228f0d2f33d498b807ee791b1f2cc6449059ee": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/spellbook_closed.fbx"
@@ -3800,6 +4229,9 @@
     "6c12bee03e75d36be98ed85a1bea7bce0c58df2c8e5cc1b9c80fc032859256a2": [
       "Downtown_City_MegaKit_Standard/Textures/T_Noise_Drips.png"
     ],
+    "6c1306ba93ddb05dee5e075ba6d905f1bdba7cc67ce81b207e490c3b8c8e73ae": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/DeadTree_8.blend"
+    ],
     "6c162dcf27e81b41447077fb390227b50714742ed45aafe4535f7d464fa784fa": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Column_Small_Center.gltf"
     ],
@@ -3823,6 +4255,9 @@
     ],
     "6c61528757c37c82aa9abf0a5c61deaedd3e27b3714efe3db63c05c43656eb49": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Roof_Front_Brick8.fbx"
+    ],
+    "6c74966858d351d76d725527ba2f4891bc07b468dffa312976c49618647d8e35": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Flower_1_Clump.blend"
     ],
     "6c76583b62e20a05adf9c829196ae7cc1f90534ae0167072528644112bba6ab2": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Textures/Ranger/Normals-UnrealEngine/T_Ranger_Normal.png"
@@ -3857,11 +4292,20 @@
     "6d8bfb334fab0ae043797824901ce7fe9219217ee74188353c3e3e04ed1a8af6": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_2x2_90Angle_R.gltf"
     ],
+    "6da90532d5ec9c16dee2080a6e75a7c878d988725c1e158f61b8123abe7eaa59": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Bush_Large.obj"
+    ],
+    "6dbd16ccc5bbbf5f59306c4e49fa875552d35fd95a7bfc84f521af8fb35a60cd": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/AllModels.blend"
+    ],
     "6dccb78f817f03f921d125848470458050b5da6e0f20b65907bed3a7c543f44f": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_FirstFloor_Wall_1.bin"
     ],
     "6dd13360be3e748bd30e2fb26a20e233905f323f09371f8f38580edc9833e088": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/arrow_crossbow_bundle.bin"
+    ],
+    "6de3fa09c6909ce0a88fdc34e22ffe24c5dba926f46c454f9662bd73dd5d27d1": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Flower_2_Clump.obj"
     ],
     "6df0cbcb13dd30214f1b39b01507f412273e340ce9cbd0bff9c027e1f17f50b6": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Corner_Exterior_Wood.fbx"
@@ -3920,6 +4364,12 @@
     "6f40c4081233c40ec1c86894769fa40d169a687f5c4aaec0afd22ccdc7861073": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Column_Small_Bottom.gltf"
     ],
+    "6f5a0e6d00bb1b58a03bcc03bd066ed4720cd6ad15540eb8a861baabdb8fd4ed": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Flower_1_Clump.gltf"
+    ],
+    "6f61887368b68e6125e8b8db73aff95976fa4705e82374837926457e48bf66df": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Flower_3_Clump.gltf"
+    ],
     "6f8680e5c9afe2c23a30ca093a97601e2a08715f7fe13ab1bb94600031687092": [
       "Ultimate_Modular_Women_Pack-glb/Sci Fi Character.glb"
     ],
@@ -3946,6 +4396,9 @@
     ],
     "6ffd1e9d4b2898e881e612a01faf7cd8120061aec9f1b7c8abe71d63b205341c": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/Rock_Medium_2.fbx"
+    ],
+    "7028dfc6ca8f77fc16b8fb01ff01cb1de074793944d8e7b1d8c93a4fca33a5b6": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/DeadTree_5.gltf"
     ],
     "7029b4722a0565f1583c6018c1f0402f485ed56ae21a0a95e2107bb61609719d": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Balcony_Cross_Corner.gltf"
@@ -3977,6 +4430,9 @@
     "70cd28d4bd5d7f73880abb0912a33a7ecf73ad5de97f0a5eb329d86a47c19e35": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/Petal_5.fbx"
     ],
+    "70e40af5fd572a39d3051ab2ee62ab2a48758182b33a16b6f581ce529078a525": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Grass_Large.obj"
+    ],
     "71068615da1870ef401b4319866a77756c210c7fad95a48cbcc5c3b75fe30db3": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/0_Card_Front.obj"
     ],
@@ -4003,6 +4459,9 @@
     ],
     "71b2be668dd9bd6af6ead7fdf68427104cabfa6d101f0adb7a7f925decbc967a": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_square_color.obj"
+    ],
+    "71b89fc0cb6016661a05bdf4cdeca426c82ad217070fc1df482c0365f40ba293": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/DeadTree_5.blend"
     ],
     "71b8d08da722418e73b4036d240a073c3499f558a28593c6cda67896ada3c3d1": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/Clover_1.fbx"
@@ -4046,6 +4505,9 @@
     "728d7f47b562c066db4757044dc03fd726d3d803f20595db9be2ac122c64cc64": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_Straight.obj"
     ],
+    "72b2877e13a8e81d11eddc30226a9c17bb09131577b40fcd086e3442f2ac9c1a": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/BirchTree_3.mtl"
+    ],
     "72b353ff5f0a00352ea15a02b522e26ca95e3f2989a3b5ee2028c1c57d092e78": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Corner_ExteriorWide_Brick.fbx"
     ],
@@ -4060,6 +4522,9 @@
     ],
     "7312e2c5592476f14bbd29282f2b13d9893a63d052f0fd2b245bfc1fa66a5937": [
       "Quaternius_Nature_Village_GLB/nature/Grass.glb"
+    ],
+    "734b6e9b6ba16d764158de2ab919054cbc8dd2461f8aa903bf44e454a7557445": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/NormalTree_2.blend"
     ],
     "7351dfc1557c21235d76a4e72f90b6918ac733d63cb737c8e024d412d9141333": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Prop_Drain.fbx"
@@ -4082,6 +4547,9 @@
     "742396d8e0d03bfbea48d61002c8d21ff3ebf9fbda4497b9347b4c4e4de29a10": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_Side_Plaster_Short_R.bin"
     ],
+    "743e532014921934afaae6df5b724ada3a27407a4615f7e77d955e141c81decb": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Flower_5_Clump.gltf"
+    ],
     "743f811857db0b950f3ad09a0733dfa4888801ead332313ca25becea14c54f8d": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/T_Superhero_Female_Light_BaseColor.png"
     ],
@@ -4099,6 +4567,9 @@
     ],
     "74691dd17e15f755436fafdc75da25ddc156c7c7811c43f08a4b9f55eba90666": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/glTF (Godot-Unreal)/Modular Parts/Male_Ranger_Legs.bin"
+    ],
+    "74728e33bcea0508154ed37be30140351149b044141f9d858fbea033fc095d18": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/DeadTree_2.fbx"
     ],
     "747d6bd7c5e157caca10b986783ae9ac39aa74bbfe1a8878a5f2d14927d0e12c": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Alien.obj"
@@ -4154,6 +4625,12 @@
     "765463c9c7f67f26467ef9cbe48a671850c86667372b64978ea29262f9c6c083": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_Wooden_2x1_Corner.obj"
     ],
+    "765717fbcd70023ff9aa9d65b7ddd5763738eb61ca0e15704e97de2024fc0d7c": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/DeadTree_1.bin"
+    ],
+    "76689f38388e5974be31589d77a159115e6ae159b021ce41c2a3fcf4a4f7f57a": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/DeadTree_5.obj"
+    ],
     "766b0f24f25856ade805e2e9ca3d67430f90f1d88bcd9cb68a5b9db572e8dab5": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_Plaster_Corner_Front.gltf"
     ],
@@ -4178,6 +4655,9 @@
     "772d919ffcf58fb67c8e9f320fb577d733a862941d16a28d27dbf5c03ae60f7c": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Overhang_UnevenBrick_Corner.fbx"
     ],
+    "77315194b7aaadb8fb27788e5231067f116a7d21442c9b0e45e4dfd42eee631f": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Bush_Large.mtl"
+    ],
     "773515aff299de98f621b769e3ad1ac5552eed54ea686791f75000014911e203": [
       "kenney_animated-characters-protagonists/Visit Kenney.url"
     ],
@@ -4196,8 +4676,14 @@
     "77811fca92610cb254713d3d49d5029ab6cf13050c3afb61aa942786a7b2ca90": [
       "Stylized_Nature_MegaKit_Standard/glTF/Bush_Common.gltf"
     ],
+    "77823e9d8e74615b32a679efe8f7c27dec9f6612955a5cb74136cf640d0b494b": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/DeadTree_9.bin"
+    ],
     "77894a2ee355f5cb49203442670aa1f43b432c1437ebe3d1a92948c9c32b5b67": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/Plant_7.fbx"
+    ],
+    "77a86fce3675b3d41f2ca5d8ae6842219e96d83d55c7737892eed9684947450d": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/PineTree_2.mtl"
     ],
     "77c8cb364de1f63605fb5411c70237d02aa416a6ae118f2db3c7e88c7e5be897": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/FBX/Frog.fbx"
@@ -4213,6 +4699,9 @@
     ],
     "78056b925805a3d4616147fe11b64a9e2b4ebac188dfd287294d7528dd43db6d": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Cornice_Brick_L.fbx"
+    ],
+    "780b50270f5bb264c5642eae514191a372a7799eafc444cc9afb5ce501b9109a": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Bush_Large_Flowers.bin"
     ],
     "781cf9b719d75a9f8d73881d2ca0713fe580d774edc96adaded392aad37a72b7": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/glTF (Godot)/Hair_Beard.bin"
@@ -4265,6 +4754,9 @@
     "794b82d18f219aa6d7a0bf8f75c5578ba178f149a03d79ffc1fd8edb22f51ebc": [
       "Stylized_Nature_MegaKit_Standard/FBX/Pebble_Square_5.fbx"
     ],
+    "794e27059ef4f6f8f57a78c1ac9f5d090c6682cdb123bac93961c900916d3eeb": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/NormalTree_2.mtl"
+    ],
     "7959e519dbc1f123a5371482963804f042dd9887b4771f9c5700b13ac10f59fd": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Grass_Wispy_Tall.mtl"
     ],
@@ -4294,6 +4786,9 @@
     ],
     "7a0f0f7a9ac39cfa4b303bac03a6594f43e48d873b73553fa06a79e4df1271e9": [
       "Stylized_Nature_MegaKit_Standard/glTF/Grass_Common_Short.bin"
+    ],
+    "7a11f38e5ec011340f57527b04e59bb691f76fc4116053b534246ba1caf5a4dd": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Bush.blend"
     ],
     "7a35abe9d699556718cd0b49317140231f069ebd893486bcd2f73ba89e9c8ffd": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_Corner_Flat_3m.bin"
@@ -4349,11 +4844,17 @@
     "7b3ef03544c3db808e00c2adea7ecd7237f9faeb33b03e1a24133a9cf0206ab9": [
       "Stylized_Nature_MegaKit_Standard/glTF/Pebble_Round_4.bin"
     ],
+    "7b4d762aa015c7f7c571aee3e1b8cdb82c5513d064b00d8fad0394ad26005010": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/BirchTree_5.mtl"
+    ],
     "7b7ecdc57f806049ff3d4140e7dcf09f5d72ca07d78d9b9da3f2fd8f5ebd584b": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Bikelane.gltf"
     ],
     "7b82f19ea2f955eeb335383a8bd3d8a1b843b862181d5bb4593b2ae12a89d513": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_TopTrim_90Angle_R.fbx"
+    ],
+    "7b859d3a504759ef532cd55aff828989e1931cf459253407d3ad8cd14e418fa0": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/MapleTree_3.blend"
     ],
     "7b9105b8b7b6d256cb7d4362900cde2baf24e06bd2f53c0ba72fadc8edbc97dd": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_SingleSideThick.obj"
@@ -4379,6 +4880,9 @@
     "7c2611eb48e885863cf9256bd7350351efac3714e5224c6964d26482c805bf8d": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/shield_round.fbx"
     ],
+    "7c2c1584a1de331d3443af6b7352635243912f57ae4ae5a8f2ecbc66492f4376": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/PalmTree_4.fbx"
+    ],
     "7c2f8c4da5dfb59fdaee98fd41ae03bc6ec1f7fe369da2c6f948ad81d0530e33": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/GreenSpikyBlob.mtl"
     ],
@@ -4394,8 +4898,14 @@
     "7cf52f049139dbef65db1f94cccbb3d9f45d75bce6a56ea512122bea45f9ea06": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Door_2_Round.fbx"
     ],
+    "7d1f1009a7609ae1b59b3e0131d63c9b8660aa0fac1aea01ebd7caaa2e6ddab5": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/BirchTree_5.bin"
+    ],
     "7d2ea282513082d26e63a4f2bf52ae08b095a25ccc60983e0ee52a1a07e65d90": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Roof_Slate_Window_1.fbx"
+    ],
+    "7d377ac74d5ac136ee6889a5d10cc913a6833b12cb8df404e0955040777c8624": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/BirchTree_5.fbx"
     ],
     "7d4265164de99347b2cb2089b978492d69ec5f6928a48df2e9bedb983a802f9a": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Plain_1.fbx"
@@ -4408,6 +4918,9 @@
     ],
     "7d57307e4ba817e807d84cf8020693ed31a82297593cca32e1780cfcdc6397c2": [
       "Stylized_Nature_MegaKit_Standard/glTF/TwistedTree_2.gltf"
+    ],
+    "7d58e15540cbfb0aaed0e2ffd825e6053150c4d955128cdc832fdd2053b7645c": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/MapleTree_5.mtl"
     ],
     "7d70e034e5af0cde3a6e8b2cc53da46af01f6981c79917ad0c6501a7f5c87d16": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_square.gltf"
@@ -4448,6 +4961,9 @@
     "7eae55e33fd7ae829c75d097a182ecea55673c9d07707a7c503e94dbceefedf9": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Wooden_2x1_Center.gltf"
     ],
+    "7ecf6fd1e1cb5a61d62df2db00c74d82d01dd597ff000fc22573032290778fb2": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Bush.mtl"
+    ],
     "7ef67e718e81968e0ab046a997d5005526d24fc303ae915b9bab841623b3c27b": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Metal_Center.bin"
     ],
@@ -4474,6 +4990,9 @@
     ],
     "7fda1b1102b8d7fbdaa0f172f0de32c03740e97c79d3514808ab323da0044f6b": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/DoorFrame_Wooden.gltf"
+    ],
+    "7fe022d9b01a2392e12bc45d62b8c59dad5827c29293f17348e836966759e706": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/NormalTree_5.fbx"
     ],
     "7fe57e28ac11bc3c6b43feeb90844c98f0481e074eee702348ec1c44f82bc1d8": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_CornerColumn_Center.fbx"
@@ -4520,6 +5039,9 @@
     "811606cc84f0bfdefa2e6f1396f3d94c35138308a96d78a4f447b2e7dfc6ed6c": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buns.bin"
     ],
+    "8136a8d6dc18e6b055c7cb53cf42bc6bac41319e102289d8ba25ee5837fbc39b": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/NormalTree_Bark_Normal.png"
+    ],
     "81479571b9d20de0af4af6fe53e384687f9abf00d62d3fea83596584b8d8c7cd": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Metal_L.gltf"
     ],
@@ -4553,8 +5075,17 @@
     "819a5c58883323ae735d980591e493d6bc284605977f12c71817d9a3a5abc1d4": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/Blends/Cactoro.blend"
     ],
+    "81a68183307fe668f1d104167480e20f41a50fddb9760419c8521eee12888400": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Flower_1.obj"
+    ],
+    "81b2dac110e27a85f3cda40788b8444f691b758b7ebc60fbf8a5e40dcb882921": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/DeadTree_10.gltf"
+    ],
     "81c112b82bdb01a4783be0518e107f5a9e5e5388eded4e93014308f930b7db50": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Pebble_Square_1.obj"
+    ],
+    "81f6f9ed133a129f2cd785e3506e481a8dcac76676822e7dbe23247aab38068b": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Grass_Large_Extruded.mtl"
     ],
     "82096c59f0e1ec4144673ed257c921fc15985bade34804926a170f1790999d93": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/21_Element_Lightning.fbx"
@@ -4604,11 +5135,17 @@
     "833f44b4d5c60805e081604cebb5f763cd88712fb9aeab321af2c5a2cf5cafcc": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Window_Wide_Round.bin"
     ],
+    "834e4910379b86c10a05f0b546f8b7d49df41007d3f52d2c1a11cb4e828757a0": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Bush_Small_Flowers.obj"
+    ],
     "835e29611a13c130cb6a77c2165849fc09ce0015a1fd8b3fdccc2518802df753": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/22_Element_Air.png"
     ],
     "83806df826ed159d9f627ca58225b4f33e15d1663dacfd46e5d5137ef9f01947": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_Corner_Round_3m_Stripe.bin"
+    ],
+    "8380bc240caffaa37e3de9c66da406ac338fd5e33aa3baec52d99b1cb3dc233b": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/PineTree_2.blend"
     ],
     "8382f3d3b97e2338d2fd26190ddcc095d34d642d0e97105bda807ec87ccfd534": [
       "Quaternius_Animated_Animals_GLB/Wolf.glb"
@@ -4628,8 +5165,14 @@
     "83c3f1b2ad84b65aab88d5744e6997730a04140e41d230e2cecfe9bfb2ae0559": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_lit_interior_2.png"
     ],
+    "83d76727480420d8d4a2289ce9120da7795828475886433d6523a0d66d0b4db6": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/DeadTree_8.mtl"
+    ],
     "83dc14923b3bf5dc432bedff80db6d2b413c9a884419555c3bef095c20cc34f2": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Street_Curve_2Lane.fbx"
+    ],
+    "83e0ee77029808bc97f5fe1bc36ebb424b1a8250cc8874b64f1062934f27756f": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/PineTree_1.mtl"
     ],
     "83f4e5de6b06a40ce3ff8f1f91197ca32621def6ce9d5c37f38dc426dff21083": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Brick4.obj"
@@ -4666,6 +5209,9 @@
     ],
     "84caea809434b67980cd52f0303d38fa6b42222a25e7faf7ad917771483d914e": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_90Angle_R.bin"
+    ],
+    "84dae78be1f467f354faa9d810dafb0dc33fd76ae1a5f539bfec728fabc7fba0": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Flower_2.obj"
     ],
     "84e63ae6c6b95823cd1efc04e44bc7b56596c7a1b820a64a8f5dcc3ad43a468d": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Plaster_Corner.mtl"
@@ -4736,8 +5282,17 @@
     "86bbc9f3a6f7dd893c8960311071fc2f6163f858cfce38b8704c45b228323dfd": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/Pebble_Round_4.fbx"
     ],
+    "86dc7a6b16301f2a8272bb9550d6c4f1484503870d23b31cea813b4afd04822d": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Rock_1.obj"
+    ],
     "86f7ff7a214f5424de48d269568f36a15485e61c80677e426c7be9f45181eef9": [
       "Stylized_Nature_MegaKit_Standard/Textures/Leaf_Pine_C.png"
+    ],
+    "86fd32f1c4be3466bba1fe9b09dfcf6abbfa254101bbf7f90f56a68c98c62b62": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Grass_Large_Extruded.bin"
+    ],
+    "87008ffc4a3ff6966f94651fd7ec83b30283ab4ba9d1f2ffd019392c96c4d441": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Petals_4.fbx"
     ],
     "87123a1fd43ed5206e8be96a5bc89f42a50b7b5bc1cbd94bab3d2421c61013f9": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/arrow_bow_bundle.fbx"
@@ -4781,6 +5336,9 @@
     "88416b839c0d208040a1bd5b52984f7e927232356dfe9e8faec48838defac654": [
       "Stylized_Nature_MegaKit_Standard/glTF/Flower_3_Single.bin"
     ],
+    "8856fb5d794b41cc503c5115a7ced7a540427dfdc2ee6bbe3c06b78a4a87d0eb": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Bush_Flowers.blend"
+    ],
     "885ca5c4fb69e011a80de9484aaa2b2127611d11206c4c9e49560c7b5d1524a2": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/20_Element_Fire.gltf"
     ],
@@ -4816,6 +5374,9 @@
     ],
     "88d264df9da6b0408ec276c36ae744ae79813046ba2938f03ed0837778f66fc9": [
       "Stylized_Nature_MegaKit_Standard/glTF/Mushroom_Laetiporus.gltf"
+    ],
+    "88d8756a319ec2bbd40b8bf76b95a376d4ff6460ca069bed8c1baed552f3f1f5": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Rock_4.mtl"
     ],
     "88f290f1a47c553bd860a8095f482e7c179aa611fc3c282da40e08eeb223aed1": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Male_Ranger_Body.gltf"
@@ -4853,11 +5414,17 @@
     "89fce228bdcefac4e498378fa061b9d928bca01b680101530648f8b28c9c9ad9": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/glTF/Bunny.gltf"
     ],
+    "8a01c10f325ab84f6376182b87786172829592f5391814294a38d733bbe6afa0": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Flower_2_Clump.bin"
+    ],
     "8a2274f2a86ded8f3f6e3d2fcebb7d2e0449c9d3d3733f86c11e09dd8e4e6804": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/CommonTree_2.fbx"
     ],
     "8a3d8d56961f5ab004a6f66ef6050f9e0f815a298cf89fa35fd866b6f56bee8b": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_UnevenBrick_Short_L.obj"
+    ],
+    "8a4528a092d63b32c9e678f56474dd347dba9571a2ffec9348f63daa62a27349": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Flower_2.fbx"
     ],
     "8a4decd4e28cd500c4023d453e83a13f1eb37aa53d3e5ea55675569aafbd2a0e": [
       "kenney_animated-characters-protagonists/Animations/GLB format/run.glb"
@@ -4895,8 +5462,14 @@
     "8b44cbc494a8b8c2dfb2df6a08bbb3831adf903542155810828f257034453cee": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Floor_WoodDark_Half2.obj"
     ],
+    "8b52511c62dd20a5968692b631333519595b61e7a5fa7bec033ae6dd92d7fe5d": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/DeadTree_2.blend"
+    ],
     "8b5f986d0a0af83827a8a84cd9ef189a6d70a20a6256801daecca8ab963f37b5": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_Slate_Corner.bin"
+    ],
+    "8b674a02017d987f8ec0448bd2a52ad788d1235f91b7f00499b4ca071f8e69fe": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/BirchTree_Leaves.png"
     ],
     "8b7f980e6023565b2504166ad8ff4b4b2c47b5dabb23e2abc24d81319e7601d4": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/17_Rebirth.mtl"
@@ -4946,6 +5519,9 @@
     "8c863fe4c1cc4b2327f0ccc549380d9a3e9c830eff2e376caf0e3feee7c19d1a": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_Slate_InnerCorner.bin"
     ],
+    "8c90a47cea53fa221d87a62302d42a5d83baca575cc5c70154905750992c43d1": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Bush_Small_Flowers.blend"
+    ],
     "8cb77073d5d3e56c5a1e82691bcf7601c3ee3ea803c2a2bbdeab0b6d6be00ce0": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Stairs_Exterior_SidePlatform.gltf"
     ],
@@ -4970,6 +5546,9 @@
     "8d2e6db247268ec775e758d53e9bc786b64f5d96926dfef8eabd079ca3061447": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Floor_WoodLight.gltf"
     ],
+    "8d3e0b49043639089ec68a36058c5b2ceea3fadded773adf7d9acbd006c49e1c": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/PineTree_Leaves.png"
+    ],
     "8d430051d60c29aef48e76abedafc075c38ad2cf0bc44fc44a2649b4e99e88b9": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Roof_4x4.fbx"
     ],
@@ -4985,6 +5564,9 @@
     "8d7d18a89100cfe3c6d2ea853f6e10f9fe13b77e99237fd234c4fc1bd4f9fb65": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Metal_Column_Small_Center.bin"
     ],
+    "8dbf9fd8b6402bfffdbe370a8c4337e8dae27fa3da5fbacbfd4fae6482ad50fa": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/BirchTree_1.gltf"
+    ],
     "8dce54037272c4144bc78cb5754c91baeb04bb2b7e1debe04413f5cfaf458a78": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Unreal Normal Maps/T_FantasyHair_Normal.png"
     ],
@@ -4999,6 +5581,9 @@
     ],
     "8dff949a2574191740bbfd9de80cc4a7f54d33e1b327abeeaf792e05127eb7df": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/HoleCover_90Stairs.gltf"
+    ],
+    "8e18fda1145b2fa9c8516e62ee89e563c5af2bd682b1bde95398b891f8400107": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/DeadTree_5.bin"
     ],
     "8e24502c281bda13993edc3fb3c0480bb39c6ad02afd3cb1ce01a2b8b69b2056": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Pine_4.mtl"
@@ -5069,6 +5654,9 @@
     "8fde3e49385c3b3dc214bfe2bc61dde6f873a06f57cab9b245c8fc2543bc7496": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Godot_Setup.png"
     ],
+    "8ff475068e1b682ed022b4bd450cfb050fe6168aceb62bd34a9c49c845af414e": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/DeadTree_2.obj"
+    ],
     "902a34386266856043da6fb507f79f56a3779e2df388145bcbaacd53c636cf68": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Prop_Vine5.fbx"
     ],
@@ -5117,11 +5705,17 @@
     "9131324058aaa55a7afbc7a4ea58b1b17756f444752f1c660f320e43f3b48bce": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/RockPath_Square_Thin.fbx"
     ],
+    "913946ad004e1147ae037e6e0eb496c390bf640705c2b3a2f09c840d191a59e6": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/DeadTree_4.mtl"
+    ],
     "914768bf5f374c9a918aa41ea707bf939ff1a7a3ace6bb04b74e805eb4f6c33f": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Metal_Plain_1.fbx"
     ],
     "914f8c886f5cbeaccae82792642a2ea111f4f8ac7ec26bb5e23505c35f5a83ec": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/arrow_bow_bundle.obj"
+    ],
+    "915f0836e9889e28032662c7aa0d0eb9601ba999eda042c9a4e38690786d6c7b": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/MapleTree_Leaves.png"
     ],
     "91763421d7f193d0a6693094031b251f5aee1c8c689ef04ef43124e5797cfba7": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/glTF/Alpaking.gltf"
@@ -5131,6 +5725,9 @@
     ],
     "91c5f14349ab1e14b2906b63e83260b046c9c523e845c9e595051f107a91bb02": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Trim_Plain_3.fbx"
+    ],
+    "920342821aca25413010da5750024445b2e0e41e27c635213cc32ea18ed38b86": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Bush_Small_Flowers.fbx"
     ],
     "920613466dd0a44c8efef6ced1ba5c9ad7d8c62226a1fc82296f690fcfde9e4d": [
       "Downtown_City_MegaKit_Standard/Preview_3.jpg"
@@ -5155,6 +5752,9 @@
     ],
     "92715a575affccb26c454bd644b28fb1ccc5c776299bb74b3e2320dc54282ce4": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Pebble_Round_1.mtl"
+    ],
+    "928ac393bd7968707b9b2e28f287dcb093dbedadded955c6d7972221fe75f26b": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Plant_Flowers.fbx"
     ],
     "92b6f11134949c894d8ec4bb7941ceab5d4ef77205878a07412ef136d5cb2201": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_6x10.bin"
@@ -5206,6 +5806,9 @@
     ],
     "94023e7e6bd8145d425c88ed53de281fc0dada77addafd4d4a48b09b15ad4936": [
       "Stylized_Nature_MegaKit_Standard/glTF/Pebble_Square_4.bin"
+    ],
+    "941d95cd57142962378e84c3b4ad580c75ddbd39841e2f1be20abafd65373032": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/PineTree_Bark.jpg"
     ],
     "9441cb5f671bf45a1cd00a37f213c1df92e20349c10f4981cc0a8e47dafac34f": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_SingleSide.obj"
@@ -5315,11 +5918,23 @@
     "972a45e2f7e1443c90a7924126dd5f4036bdc4e5b3216007c852e29167839781": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_Crosswalk_Wide.fbx"
     ],
+    "973dd9caa72ed1cf680b18dfc7eb55ba1f77dd1053de1b405d264ac37cd72397": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Flower_4_Clump.obj"
+    ],
     "974d25a3d6f29e7851de17db814ea8bcd09e8e4b6dba15141baa33a04984282e": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Trim_L.bin"
     ],
+    "976673ced38a2fe78d709b4b72d89f713e677a27cb7d320d0f988780a390734a": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Flower_1.fbx"
+    ],
+    "976a49ba671b8a1e198fbfadbea9811f4885a40f4925e065c05e6f6d42eb3151": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/DeadTree_5.mtl"
+    ],
     "9779ff35883ddf0afea041d4e05628e2233d374472d242310ff2d31c7c0a5108": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/glTF/Alien.gltf"
+    ],
+    "97847e5111e27e2c87016c9e94e58e19e4907ab344abb27281f7f8249f3aef5e": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/MapleTree_1.fbx"
     ],
     "979b6024af70ca61270ce07c89e0996d2eb2debf1357e7ca10d5fc559d6b2c90": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Crosswalk.gltf"
@@ -5338,6 +5953,9 @@
     ],
     "97dfe9e14f580f1e95f13b32d1fecad617ab5cfbc379eeb955ae7810863ace4a": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Exports/FBX (Unity)/Elf_Female.fbx"
+    ],
+    "97eac23db7fb54f17d72bcea99330f703b4396cc56dde00ffff4fcee23a6d7cf": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Rock_5.fbx"
     ],
     "97f238589a028768757f9864c7df76f6b9b3b6508408a0f6b70f8e61d8b9ce4b": [
       "Stylized_Nature_MegaKit_Standard/FBX/Pine_5.fbx"
@@ -5372,11 +5990,17 @@
     "98a1b7a5d5d98b6de2f914f810cf75b359d7e11c62f33197948cf4c17c2c95eb": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Ranger_Arms.gltf"
     ],
+    "98d3a00145beeab868c0e7eb8dbb1118115cb00a44a8a801244eae837805d602": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/BirchTree_3.bin"
+    ],
     "98d8526a4a2fc295b0b5934de02d76599cda6d149dd92b59426e12df9bf732c3": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Overhang_Side_UnevenBrick_Short_R.fbx"
     ],
     "98e8e183cc17a10532f168156ce35035de08a73248456b551bda38b9a6b3dda6": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Door_RoundInset.gltf"
+    ],
+    "98fb29a17c64b90f3ec908f537e17cdef330c7d5c559c0b8616b5b1d7a1f7fe2": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/MapleTree_3.mtl"
     ],
     "98fb32738b356cf376beb960045e7be728056a086acd612e24ad2855f445e7ff": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/T_Noise_Terrain.png"
@@ -5386,6 +6010,9 @@
     ],
     "9932eb1696a9da1340bcaab98615a9d53a1c9d4ef8012ee8e2828588fce189ba": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/23_Element_Water.obj"
+    ],
+    "993e60cf8bb172b0a58e620853d5f17d77b69dacbfaea2e7e4ea1621757d7603": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/PineTree_1.obj"
     ],
     "99400c34093727a7fb82345c1afc9ae151797c1d4452ebf32fdb314ce85ea0aa": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Window_Wide_Round.gltf"
@@ -5434,6 +6061,9 @@
     ],
     "9a124893c015dea52477bc1162f3dc8b8c539b2ce45c6e88ad9cf02a18869202": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/19_OceanTreasure.fbx"
+    ],
+    "9a4e70709b4b0e582e3599c7e5205441226473a9116f588a9513f1ad6cec46e9": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/PineTree_4.mtl"
     ],
     "9a52e0435a50a18677fdacbbd560f46bd9141d09c04b0b8fd1ea6d7af3217018": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Window_CurvedDouble.gltf"
@@ -5635,6 +6265,9 @@
     "9f6261c81134915e73cf35eb4e37076238fd1e79434515ac686d15cbd1f779ab": [
       "Stylized_Nature_MegaKit_Standard/glTF/Pebble_Round_1.gltf"
     ],
+    "9f662296a285ca56b1ed56e952a198b93b466ae39ab7b6ee1c1ac1bd1c46242f": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/Bush_Leaves.png"
+    ],
     "9f670e6faa4789861c931f873a6c190504a0948d2e6f52bad3f1f390b3063ff9": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Prop_Brick4.fbx"
     ],
@@ -5643,6 +6276,9 @@
     ],
     "9f842c2ff1d53db7dcfe3f95b704955e27bff877d3a78791e855d77f0484b81b": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Wooden_2x1_Middle.gltf"
+    ],
+    "9f9339b3a2abf4eda4a35c94ee8a9862da80e43d4c48a28acd87d00782f288b6": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/BirchTree_2.mtl"
     ],
     "9fbca3ea02f89571ba5146a0d56e6ab4a40335d5b093c64ef2711b9cec00e4c3": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/9_Hypnosis.fbx"
@@ -5658,6 +6294,12 @@
     ],
     "a02c689cbdf5cc25760c50bcddf0fb25d6e20a0621b327a2b78fedc601ef8e9e": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/28_RollDice.gltf"
+    ],
+    "a03195deef2ed00d77e33930b88683f35852e6b4ee35fb9cede73b4bad4a8126": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/DeadTree_2.bin"
+    ],
+    "a03347461f141d8186aca1d1428c7a213f13e40a70ec0e091e9834e0df6bc39f": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Plant_2.obj"
     ],
     "a03432dc29d99ea378b6111f233b34d447041340dcfe5478a954e5a60b4d2a7c": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Building_Large_2.fbx"
@@ -5689,6 +6331,12 @@
     "a111646cf8982c0bea6d127c15a834d54a585cbc3d9191ad9b868f8c8ff5fb77": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Clover_2.obj"
     ],
+    "a1adfb4daffb0d5632913a762a545ff18530db0cc82d763be7be6b5db83f41b2": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/NormalTree_2.fbx"
+    ],
+    "a1b14d1c82ebb8153991de4156b77ceaa1143d64469679147c0ee249c8b90b83": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/BirchTree_1.bin"
+    ],
     "a1d5028ba98e5b8eb6998de04ada26935a464d842f00b748bda20bb0896cdc3e": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/RockPath_Round_Small_3.fbx"
     ],
@@ -5715,6 +6363,9 @@
     ],
     "a23c599b03da84df467c6c71d2e075e1b57a3ac6867716e584dddff5085aa320": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/7_StinkTrap.bin"
+    ],
+    "a269cb0296f08677b29162aedddc3e23c02302c5582d7a83c8960cc7c547d183": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Bush_Small_Flowers.gltf"
     ],
     "a273d69de31a675a9d7e3eb3c43f804aef2d1b031692111b9e76eb3b0b686d0c": [
       "Stylized_Nature_MegaKit_Standard/glTF/CommonTree_2.bin"
@@ -5746,6 +6397,9 @@
     "a2ccd1c16465d1387782489b7a2e4ac0e9c7eac1e453f4d2e42afde621a899d5": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_Side_UnevenBrick_Short_L.gltf"
     ],
+    "a30936641552e8a13cf75f690bfd07c3d6d1edd0fd71c59c00ab69a7f0792b6c": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/DeadTree_7.obj"
+    ],
     "a31be51d5d6cc36a290b94c1412f802f9a0a59e1f1e4a3dbd47eee5867c56ba0": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Decal_Bikelane.fbx"
     ],
@@ -5754,6 +6408,9 @@
     ],
     "a3268a895c14d8c29adf1a8e8e8ddcb521bc84f8d2624255a1034271af375ca2": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Window_Thin_Round1.obj"
+    ],
+    "a3303960f75fb3cbbff4329f16fd020eb5fc47520eb855a838fc77174181e6a4": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Rock_4.blend"
     ],
     "a33d41c743c8ff6b835de3fc3284b3e8ab8cf3c7b1b2c113e16e5fe05a4c7449": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_4x8.gltf"
@@ -5772,6 +6429,9 @@
     ],
     "a3827f56264e48e096996e27a95b00b7ad4abdd1763ab2cfe846cca74ff2d370": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Wooden_2x1_Center_Mirror.gltf"
+    ],
+    "a3ad2f353aa7160ce594e1a76276f3ec30be3cb4c674d6e3d33443093efdbaa1": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/PineTree_5.blend"
     ],
     "a3d8e8430b7d301e0f76dee5e3ab2498821eca283a1b95cdfe434839217d75e3": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/13_SeaMonster.bin"
@@ -5802,6 +6462,9 @@
     ],
     "a49aefa0536a12332b9001723ac9b0dd25a9620a096b14b15ea67c49deb6dc6b": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/6_King.gltf"
+    ],
+    "a49fb4ba0a9c4dc80823e76ae963b5d43521ce842ac65a450e6a8b3ce2d4dcca": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Petals_3.obj"
     ],
     "a4a6514e043eee868b48fa592ec50cdeca18008e63ddf961aad95bf4b21032b6": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Floor_4x4.gltf"
@@ -5857,6 +6520,9 @@
     "a60ceefb5f7784094174856a0a1deb355f140d3255c60cae5d7ad08200c34949": [
       "Quaternius_Nature_Village_GLB/village/Bonfire_Lit.glb"
     ],
+    "a619bb2e96f6e6cc17ecd0f934be5cda923ee520c6c0f96eef52501ae89a1431": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Flower_1_Clump.fbx"
+    ],
     "a6491c622197586749240c08789623f60fb27553ccb1a757171e28eeb3bd0174": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Trim_90Angle_R.gltf"
     ],
@@ -5865,6 +6531,9 @@
     ],
     "a6651fb8b9723e1a85a6c55998eeafb713cfbdde699586bf5e4c3b752d5d1fc5": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_InteriorWall_1.bin"
+    ],
+    "a684626511c7ecfe64b6e1c15d5e2b7d2b6665cf2ec84a569188e941cddccd29": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Plant_Flowers.blend"
     ],
     "a685c523d30c796c4f0179ada638d16453ca7de2c3460a695be527b7f553853f": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_HalfColumn_Bottom.fbx"
@@ -5893,6 +6562,12 @@
     "a753b10a12b2730de3a52a8c87814389d2da9dee494d0de08eb102626a591f00": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Wall_Arch.fbx"
     ],
+    "a77ac12e7bab9efa747fe887dd49b7c3541d9e996fcc2671ee4924206a53aa6d": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Bush.fbx"
+    ],
+    "a7a3587a097106ab2976886b6c043fa1af3bec95eb628899147ba5679e10a8ab": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/PalmTree_2.blend"
+    ],
     "a7b529cbab0c57986a8aaa9fb24b78187af70624c4ef81c8665e60c95fe7b154": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/8_LightningWizard.bin"
     ],
@@ -5905,8 +6580,14 @@
     "a803382671d55fd5e01c262395fa0739d06ace51139405110a152d1f465d1831": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Sidewalk_Straight_3m.fbx"
     ],
+    "a8070e4c2cd4d72a7b75508331e942a19cd0c60b751915734679f52cc07bfb1b": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/DeadTree_3.gltf"
+    ],
     "a826527c9ab5f01b5f9482df970fcfa1f3a567e0c326468839883406dbc5c238": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/22_Element_Air.obj"
+    ],
+    "a8675ba29020a0d3782f82a102391b9947dee8b7a9a78ac8c9366698fa97d4f0": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/BirchTree_3.obj"
     ],
     "a88bd316a38553b4a9dec15a423d54e878ca0ab611ff9454ccb4ff3f7e496f3a": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Corner_Exterior_Brick.fbx"
@@ -5928,6 +6609,9 @@
     ],
     "a8fd86d091e20fde9411248eea913738618dd608ec604c57b9e7a605d9571dd3": [
       "kenney_animated-characters-protagonists/Animations/FBX format/crouch.fbx"
+    ],
+    "a8fe2d0937bdba5197f1a80e0371c007965bace0ac07c64f0d567e74abda99a1": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Bush_Small_Flowers.mtl"
     ],
     "a90f263707278d79fd0e3f8c641f3042a789fc64ea2b4accb0b843d73e4b1e27": [
       "Stylized_Nature_MegaKit_Standard/OBJ/TwistedTree_2.obj"
@@ -5952,6 +6636,9 @@
     ],
     "a98c4e2a80d92946813eb950b4a75fb3736bb4c2959655f2bbdd3fe6d72e4168": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Unreal Normal Maps/T_Elf_Male_Normal.png"
+    ],
+    "a9acb20e27c32548dd7239d4103f99d366ae94623e171ca298267ef4e7bef3e0": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/PalmTree_1.fbx"
     ],
     "a9d21b06fbef9f1a588759d5401bc32bc9ffd4e8dcd9fdff34c87a2f87b442a1": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Sidewalk_NoCurb_3m.bin"
@@ -5992,6 +6679,9 @@
     "aa7eded237f0360958ab4897614f690a3dd4a9dfa92e6266d2038903f390218b": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Roof_2x2_90Angle_R.fbx"
     ],
+    "aa996029c1f6500becd4ec3950bf8410d84f74217152f321e180a5b5051db117": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Bush_Large.blend"
+    ],
     "aaaf21a0a3ebfc1fa58c97b6c8b4e830de2b6f418468969379259263a7ade980": [
       "Stylized_Nature_MegaKit_Standard/FBX/Grass_Common_Tall.fbx"
     ],
@@ -6006,6 +6696,12 @@
     ],
     "aac657b1cd0d151f327073c0e75bef7214c090c6d9fc4f2b235bde19aedf30fe": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/17_Rebirth.obj"
+    ],
+    "aae075e90e9117c88cd3674d671ef415510002a60f4adcff8d2e729c5be2b8ac": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/MapleTree_2.bin"
+    ],
+    "aaf5f948a41d9f91eff94c3116735db54a2fb5e9271595864fe238ee420ab6a5": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Flower_5_Clump.bin"
     ],
     "ab0411b77f79e22ab181ff478f505bc911fc87c40fc2d8fe0c93e88b0771b574": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_SidePlatform.obj"
@@ -6139,6 +6835,12 @@
     "ae5a66d919bac7debd44faacb00d320243105d103a3d8e51912f60303218e3db": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Roof_2x2_90Angle_Center.fbx"
     ],
+    "ae698ee87746eb81b49c57dfcff211386071c59701d9f602d3617604c15b416f": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Preview.jpg"
+    ],
+    "ae6f83fa16e9c97a97f33bfed83a6cb6c00de198d4ef9df7b4d1406873e6672e": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/NormalTree_2.obj"
+    ],
     "ae6fae77b743a069c94de27005033bed5004e2b3bf4e637553dfac2f15ae5df8": [
       "PolyHaven_Terrain_PBR_Textures/sky_equirect.jpg"
     ],
@@ -6171,6 +6873,9 @@
     ],
     "aed5d27bb5a06e0e174d927e6c9850d8567f1b72820d2150323ca9374c3336bc": [
       "Stylized_Nature_MegaKit_Standard/glTF/Plant_1_Big.bin"
+    ],
+    "aee637b7fd5eb12aebaefab2957ec96d2bb205c85d13f507f1ff8c28f250c97f": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/PalmTree_1.obj"
     ],
     "aeea8fb245b364d1d8ca5fb2fb8b297ca6792045f75aa03a9f464b960137af21": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/WindowShutters_Wide_Round_Closed.fbx"
@@ -6286,6 +6991,9 @@
     "b19fc078dcb09e2fdc325f0d8b892e99bd33b90333d44b8b6ce836b01832e340": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_6x12.bin"
     ],
+    "b1a514c71947c42c99cf3a28943271e36745a345f314c3291fc5ba5e2d4891ea": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Bush.obj"
+    ],
     "b1a6de1f0f2d1d68a68b3e70b38325c7f2293ab88e2b2c26d9d426407682b26b": [
       "Stylized_Nature_MegaKit_Standard/Textures/Leaf_Pine.png"
     ],
@@ -6319,6 +7027,9 @@
     "b2b72ef925b72f38e60a8f75a2de5b42baee479e8ce60f06a7c74d8dbf3fb25c": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Prop_Bollard.fbx"
     ],
+    "b2c96a63d5a95e8d1b77de54036a1160c36c491a550844cd594a179943ac6046": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/DeadTree_9.fbx"
+    ],
     "b2e4b0fc7ab3c619e7f37d36545633ad32d2e8b8f89e1431589421294ad5568e": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Unreal-Engine-README.txt"
     ],
@@ -6328,6 +7039,9 @@
     "b3019ff317ee3d5b9c8d3b0f10b875677f6b1db630b9f320c57dd1c2c4a45e1b": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/HoleCover_Straight.bin"
     ],
+    "b303c53cbb8e4faab2abba4d3639b5815adde279debc0b1829d219c4ba9ad4fa": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Petals_2.blend"
+    ],
     "b311adc4cdeb84543c103c9e25c94c89da2ea73950beb182972fb7e7b068312a": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_Curve_2Lane_Stripe.fbx"
     ],
@@ -6336,6 +7050,9 @@
     ],
     "b32b17ea5ba6e970231295ebf2dbc3af5a54c2f4b592a8af7514490933e9ba47": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/GreenBlob.mtl"
+    ],
+    "b32ed09e1de43400daa9eecdbfed027510d3d85d38cda86a1c658174efe9776c": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/PalmTree_3.fbx"
     ],
     "b3304d8f85b7ab4deac439051a56a379b851d613b332264d5e89fc47b31fc108": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Corner_ExteriorWide_Wood.gltf"
@@ -6403,17 +7120,26 @@
     "b4f4e07575a07793ded34bc07ff3e142498496079602a22f689f684ecf91dbca": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/27_Book.obj"
     ],
+    "b514c5d225588cf3e0288bf2123be31b5b78960ae927b969556cf53cf7efaef0": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Rock_3.obj"
+    ],
     "b51682ed8ecbca1ec7dd5ad2242e50307f8d8b0d9ff69b5f00ff3c310011a72a": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Cornice_Brick_Center.fbx"
     ],
     "b51cdea6545edb51d102dd6c27caafe62aa75e3c328ac8f9039f4e7bfd690bfa": [
       "Stylized_Nature_MegaKit_Standard/glTF/CommonTree_1.gltf"
     ],
+    "b529e4e1bf8cce6a3b088737837afc774b2cf07dbdeecaea6c3c61de6b2831cc": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Petals_3.blend"
+    ],
     "b52fb0f380f2bfbf3743952e1fddba7c7ccd1fcd6f28f88540d0ccd43bb7c19c": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Window_Thin_Round.bin"
     ],
     "b542ed3109c383ec079ac4b8e72555ab5c593ec691cf96af4520b5dff24857f6": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/20_Element_Fire.fbx"
+    ],
+    "b55b62b2913234c50bb506b1aaa7bee183c0d478c5da3631824413712282c7f8": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Grass_Small.bin"
     ],
     "b56c5a6b14535a168b8a7c71671d636937aaf758b73387e5a22de4bd710bab47": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/11_Polinization.png"
@@ -6429,6 +7155,9 @@
     ],
     "b5ba48c6ea83bcc6f5e4cb2433556071526be395838b45189cd5745caf5d366d": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Curve_2Lane_Curb.gltf"
+    ],
+    "b5cc615a47f372ed464ef62c4896d9705144dfe8d203f807b8881b59824de55d": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/BirchTree_2.gltf"
     ],
     "b5d1cc33ccdbd6fe1959c49f0759ac703fdc851fcbfee8e896baf5a1276c5825": [
       "Stylized_Nature_MegaKit_Standard/FBX/Clover_1.fbx"
@@ -6490,6 +7219,9 @@
     "b7ca9e90cbd8e8e3b3b17fd9c8fd57184ebf4986ff433ee3f2212f37f3114469": [
       "Stylized_Nature_MegaKit_Standard/glTF/DeadTree_1.gltf"
     ],
+    "b7d45886fcd23b36f81e9c686043efdafbfb37cc2d56384cc4706e8b8bba3e63": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/DeadTree_7.bin"
+    ],
     "b7dbddf64868c84abd62515caac55ac1a9cd70d897d9bf8a6b9b7191210365c4": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Prop_Crate.bin"
     ],
@@ -6514,6 +7246,9 @@
     "b90a7cbf514ae4d84d9abc1548efca71136a4d73778b8be727e19d5b403bb4d4": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/29_Block.mtl"
     ],
+    "b90ecb34452bfb981a217de3fa2ea74e372416f28913839cb2ccc27aedf58f16": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Grass_Large.blend"
+    ],
     "b91ca6a5a9d6060f5b5243f3c7814cf4d320b0543f7dcf4ec1cf89d9e4fad095": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Female_Peasant_Body.bin"
     ],
@@ -6525,6 +7260,9 @@
     ],
     "b95d6191e8d11d5e488fdb54c9a6df0204834bb912e5a5e3df331f306af1e5e5": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_8x12.bin"
+    ],
+    "b96113a52ac82732317d587b12f6ea18eda2573add3e398a2cabcdcae0d143ff": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/DeadTree_6.blend"
     ],
     "b96361e8395701d05fdf86abff7a77afc5e321d61020c392ec0e698bcf12ab91": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/T_Elf_Male_Normal.png"
@@ -6540,6 +7278,9 @@
     ],
     "b97f978da090366592be77151249c4a7daa4e8bf132df729161f3b0b29f8eb0e": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Wall_Plaster_Window_Wide_Round.obj"
+    ],
+    "b993110a3207bc9bae81e3d7edf63abf126bb9f3a13e36ac73be177357930433": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/NormalTree_5.mtl"
     ],
     "b9a24d70a6bbfa68ed1be76b5e20438dedff7b8b1024f2586ca51680deed23c2": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Male_Ranger_Head_Hood.gltf"
@@ -6600,6 +7341,9 @@
     ],
     "bc018b8251fae18c7c2cb247ad9492344855ee53df974447534967c8d7c59ba1": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/sword_1handed.fbx"
+    ],
+    "bc233c6ac05d469b8c40163131ab0a34579a2cdae49b163481dafe9c922025c5": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Rock_2.obj"
     ],
     "bc2a87647e144c1321c7def327ac3fa5f11dc51ed9a7f8bd5deb76e31e30241c": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_Roof_Plaster.gltf"
@@ -6669,6 +7413,12 @@
     "bdc0832758c7c278ddfb71f3df557f21c2bec3b6cf3bae9a47ee82bb1163f5bd": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Floor_UnevenBrick.obj"
     ],
+    "bdd9e43bc53227b8098087ab6b54d10ec55f8d42b360fc3a5bf341c2e253fa35": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Rock_1.blend"
+    ],
+    "bdf2e1643dd1114c0743e5dfe8e42d1daac48ab38187450ff1fe82a9bbf4fe4e": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Flower_5_Clump.obj"
+    ],
     "bdf612f6c96eedfdcb98edcebe6387938e44d0f608a22d6e97e215917850086a": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_ArrowForwardRight.gltf"
     ],
@@ -6681,6 +7431,9 @@
     "be17636c061a7c6c4f4bf23c3887a3f894da0e88394e233926e816c735a49244": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Concrete_ORM.png"
     ],
+    "be24723983a359e2e3fb9a88f7819b2e3c73fccf138b71e110cb450e6f83cf0e": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/DeadTree_7.gltf"
+    ],
     "be3267321bf3eacfc79b088bca0876272f74c49643c03e677f0a33b3cb5e1694": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Pebble_Square_2.obj"
     ],
@@ -6692,6 +7445,9 @@
     ],
     "be684571ed655a1b892c2c07e6e2aeca053b606c442d34004adaf1d944090d01": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/Unreal-Godot/UAL1_Standard_RM.glb"
+    ],
+    "be9d53e27f5af458a8122bfb6a88c93020fd5707f697d2288ea0af04b3019a97": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/MapleTree_Bark.jpg"
     ],
     "bec1da9a798551b0318d20f65190c718e60eba5789d2759cc131ae277329fcb9": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_InteriorWall_4.fbx"
@@ -6729,6 +7485,9 @@
     "bfee5e0929ff82c45295be41924945ad3b4471a6c84f6604a9d3e3b1b33f3fca": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Petal_1.obj"
     ],
+    "c00a000bf08714baa78245238fd25432bfddceaf39451e36eae25f0e2c8eb040": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/MapleTree_3.fbx"
+    ],
     "c01be0f73aec0ff498518b7fab049a1e5f888143948598b1d5855bda2bb1f1fc": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/Blends/Dog.blend"
     ],
@@ -6740,6 +7499,9 @@
     ],
     "c05340bc02773198d1d935cab8e0a7fb6b74248af02cfa89ad0861bbc55e9105": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_CornerColumn_Cap.fbx"
+    ],
+    "c06ad767e9d31a69a5de6d4bc4aa5eb8fc3758c5a1cd8da7b5dcb0a2805042c6": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Grass_Small.blend"
     ],
     "c093bb3e81cfdb323465c9c550f1a5cf15d0af8b2bb8072e59cca1b585625f76": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/Blends/Yeti.blend"
@@ -6756,8 +7518,17 @@
     "c0dc36072fc3af9c3e507a5e71ac5723bc2de7b3e33f2ccffc50f267fdac4133": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Cornice_Trim_Center.fbx"
     ],
+    "c1176fee60864e7d47c342309bbaeaf04e4d7dea3821209bc2d35f0a0dd9fd3b": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/NormalTree_Bark.jpg"
+    ],
+    "c13b4a772246f7e530301c47ea58d0832310a87c7c9bfd8a72d6d437bf0098ae": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/MapleTree_4.bin"
+    ],
     "c146cd418bbcbfcda956c94f58e02d92dbf0e7b1b7998917e1a7c5cd49939bfa": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Floor_WoodDark_OverhangCorner2.fbx"
+    ],
+    "c183a3f66ae181461355f0ab2f882be397fee9c34f72b52b29a11a24cdf7916d": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/MapleTree_1.blend"
     ],
     "c18ba1c95bf6bb2abf64636f0a463d95ef94e304c7aff4b19f054848ce6c8347": [
       "Stylized_Nature_MegaKit_Standard/FBX/Flower_3_Single.fbx"
@@ -6767,6 +7538,12 @@
     ],
     "c1aa6b307d47386b63e775ba88d82992dd0aaf34f1e4c2b7824002e3cc0a795a": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Ornaments_Normal.png"
+    ],
+    "c1ab5deb50ff62c4b9585921dbe0c109b474beca05936483baed9fd9f86ffab1": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/PineTree_3.blend"
+    ],
+    "c1d61256ad558f137039afe632067264c0bfd418e6ac4839a9a6b210af234028": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/BirchTree_2.fbx"
     ],
     "c1db0ce46893ed5028f743c202be05c8d6e7a5a6c3c6ffee89af6fabfff5f3b2": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_UnevenBrick_Long.bin"
@@ -6795,8 +7572,17 @@
     "c2489976937747aae13bcc925c05c64b0cc008162f1f43eaa09dac4e7494fb04": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_Wooden_2x1_L.bin"
     ],
+    "c253f4446b7e2c1aef31a4eec64d7bfc650bf24e3403dc1d6ea9e4547a764eef": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/DeadTree_8.gltf"
+    ],
+    "c26fd0be6947b3d955a1b64e3f7a57d2d521d652618380d354042621c1b23be1": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/MapleTree_3.bin"
+    ],
     "c27a070f9c349501ad3f6b181377d2fd3a6ce6bb4c8aba0cde1734eb2fe1ef3e": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Stairs_Exterior_Sides45.fbx"
+    ],
+    "c29d02452cd388b7a0b1f0d96722ce6ce169dbcf013db7a2e9295ec9aeeafec6": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/NormalTree_4.blend"
     ],
     "c2a4d9369513e1c3cb1b992d5ae036dd86bd39c402a782ce3fe97f9b1a34d8e1": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/Flower_3_Group.fbx"
@@ -6830,6 +7616,9 @@
     ],
     "c3a4b1857e9f3ac96cc0bc0284bdc1f188815b6dc60addc3700d96e506d2d9bc": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_Plaster_Corner_Front.bin"
+    ],
+    "c3ae4b6778617c2a6e9a3546a2758b4efd194afcbde32a6776fe25b88a1cd49f": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/DeadTree_8.fbx"
     ],
     "c3b34f87f6e58c490f7e1ceed0462215a8456ef35ee427d54d40715a65469abe": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_Platform45Clean.obj"
@@ -6890,6 +7679,9 @@
     ],
     "c58cecb52c781bed48ca5392a0ea1f94d805ef793c603031775a9b6e1ccae2dd": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Overhang_Side_Plaster_Long_L.fbx"
+    ],
+    "c5a7a58416012d734faadab83acb497674d94f1dfc803a2f9870f0879dcd5fb2": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Plant_1.fbx"
     ],
     "c5a8e2236c2621c90b6c4f559b1533fb4581221d6a2854c4e88a1d0165c94bf8": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Vine9.obj"
@@ -6984,6 +7776,9 @@
     "c7d3f07f9bc4a494b5159a547b474e664169ef38d49813503e8d944e9a9a85d8": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_UnevenBrick_Short_R.obj"
     ],
+    "c7ea2d1f564ed095f6f196d2ddf7208db45eac206374a66315deaf0908f28e1f": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/MapleTree_5.blend"
+    ],
     "c7ed8400121b4a5129038e2c48bdf1a2c0c383ee8a8d2f2d32e543ad8fbdbdf6": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/24_Element_Dark.obj"
     ],
@@ -7017,6 +7812,9 @@
     "c8a4226bfc4f026a06774afbdefc860633eab2b3fe750f637cab89db9a6cfdef": [
       "Stylized_Nature_MegaKit_Standard/glTF/Pebble_Square_1.gltf"
     ],
+    "c8a583d0741f37ec5e256d8dfc05d82f94689cf93bf3fb7b95e716d1e05ba11f": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Bush.bin"
+    ],
     "c8a7fbae19c014034209bccb70ee588ce863e9ff65a63fb81d0173f2f2e18076": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/15_Cult.obj"
     ],
@@ -7034,6 +7832,9 @@
     ],
     "c8d3ac1125696e37ccd804ed621cdd002d24a042c7dbc80d880616b8b9fb27cb": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/crossbow_1handed.obj"
+    ],
+    "c8ebfba58c17b599bc4c6ce9542154874e619199bd68a286dac7e2463d358013": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/MapleTree_5.gltf"
     ],
     "c90c5eb6f313d1d69037002200539c734647e14e6df741ac7c465015f7a34b85": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Yeti.obj"
@@ -7146,6 +7947,9 @@
     "cbdd6f509ec8f1021361b53da6fa1a077b95762ebc8bc2d8acae59bb0cb263c1": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_Buns.gltf"
     ],
+    "cc1b82dbc69b0166ab4b51dce2374fa9e24b541cc3278989c85674addcdd02b9": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/DeadTree_3.mtl"
+    ],
     "cc1eb6a851e2164abe1481326ed9fc0481b15e37f796187bdec11d03ccdae7ef": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Flower_3_Group.obj"
     ],
@@ -7161,11 +7965,17 @@
     "cc618b977b9840e14e3600ccb0768402a18c6a126366aca420faec138167da40": [
       "Downtown_City_MegaKit_Standard/Textures/T_CornerDamage_Normal.png"
     ],
+    "cc63ec8946ee072b06d4d57e845042ed9df46efaef8de26b0a640fbe557dda12": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Bush_Large_Flowers.gltf"
+    ],
     "cc7321ba4091ad303433d238adee21b1a7adbc09f521c19cdfb0b8054769db65": [
       "Stylized_Nature_MegaKit_Standard/OBJ/RockPath_Square_Thin.mtl"
     ],
     "cc87f18dfdd109c56eda49a49c3d8a20aabcdf415621747be11e4ca5ffbb0a9f": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Trim_90Angle_TopCover.fbx"
+    ],
+    "ccabdf8936019ffade3677971eaa889140d0d88b047c3fba67b6e81279e53399": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/MapleTree_5.bin"
     ],
     "ccd02718886b5a57f10f0a8911a38cfe10c36880e1d6dfa3445923fba32d2a72": [
       "Universal_Animation_Library_Standard/Universal Animation Library[Standard]/README.txt"
@@ -7175,6 +7985,9 @@
     ],
     "cd03e23c66289aa0e720e441a163ba723869ce5604ceba1312f95ad7fc17311e": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/HoleCover_StraightHalf.gltf"
+    ],
+    "cd06f0a0e22c545a00304820265a1960c583f4560dc97bd8133517a4710e5a60": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/PineTree_4.obj"
     ],
     "cd16cf310a81682aecef1c9619d214f0488b79b33c5ae65aa9c56612d74f95f8": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_MetalFence_Ornament.obj"
@@ -7188,6 +8001,9 @@
     "cd5cb711b2cc4f59a846604309cb0d312596b0e178b3aa2cd56e3a2f84d9471b": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_RoofSlate_Normal.png"
     ],
+    "cd686221ebf64aa71f806598b79eee171f912c886a9ce3267dfc79f924d45873": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Flower_4_Clump.fbx"
+    ],
     "cd74741395adbe51f8a1271f764c53e0b73930f4982bf9b0c9106fcf1ba2a023": [
       "Stylized_Nature_MegaKit_Standard/FBX (Unity)/Pine_5.fbx"
     ],
@@ -7196,6 +8012,9 @@
     ],
     "cd7e9ae52d6366c8e482a99f30afffdc7930cb88d8a111726a364cf72dbf85d9": [
       "Vuena_CC0_Monsters_Owl_GLB/monsters/monster_10_skeleton.glb"
+    ],
+    "cd9d26fd828d305e730d6f1c51f4e672b7c0328c0a049deafd6e231210f8b247": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/DeadTree_6.obj"
     ],
     "cda515067d781c1358770c9bf10487ddc7fce7bf3918193c8a36633547aa28a1": [
       "Downtown_City_MegaKit_Standard/Textures/T_Blinds.png"
@@ -7263,6 +8082,9 @@
     "cebc649f767ff3e272f090d2679034be5f1fc650092c1f0046c5854e26ad8635": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/Pigeon.obj"
     ],
+    "cebfd6d7a13c1dc363d54c03fd9585c63e9b0960da40eeaa47b939391f0142e0": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/DeadTree_10.obj"
+    ],
     "ced6afcce12cc72a27e30fc06880401aff2b3fe883a01739299a5b49e5f7509e": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Eyebrows_Regular.gltf"
     ],
@@ -7293,6 +8115,9 @@
     "cf922460b43ccd31e983e34db05514c9d451dd2f9cdd01a843978e797719f859": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Normal.png",
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Textures/Normals Unity - Godot/T_Superhero_Female_Normal.png"
+    ],
+    "cf93ab8f0bbc5e1a64ff229eb4431111fb83567beae7968c1b1d2dd8c3e9d4db": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/DeadTree_8.bin"
     ],
     "cfac44667692361f46b9c73c7faeb421d0c77ba70f1275df88352850018cb8e8": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Prop_Brick2.bin"
@@ -7330,6 +8155,9 @@
     ],
     "d0a101b7ef778344f3d942c80c61b5bd4b2eb79d92c575842ed97b2b2d2109e1": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Prop_ExteriorBorder_Corner.bin"
+    ],
+    "d0b734b66250927042c6b00cf567cc11095fac72a5719cb1c05edaad4d665e0e": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Bush_Flowers.bin"
     ],
     "d1027aee520bbfce862393ceb9d89fa2fa838d27e8ef95dbd4f5272d7fe19e8d": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Street_Curve_2Lane_Curb.fbx"
@@ -7376,6 +8204,9 @@
     "d20aa9f249a506eb145d76e264e59667cec4bef66c07e4baace6583a28cc3be4": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_lit_interior_1.png"
     ],
+    "d20b8a1cb75e723ca5063c1079d591834490a63cccd1727d8e7aa1256d6dbb64": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Flower_2.bin"
+    ],
     "d219a29b5e928da26c24218a64284bbf999b88484a508ac6c01e0edad9f1f56c": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/glTF/Dragon.gltf"
     ],
@@ -7384,6 +8215,9 @@
     ],
     "d2338ee402f63a8626995ff7e9b4c057ef45776621c8858e0d3402abcfa0a302": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unreal Engine)/Eyebrows_Regular.fbx"
+    ],
+    "d23c7bbce3f0052ade223d3195c24bc4e8d870b33a23c788c9bd87026fa2c79b": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/PineTree_Bark_Normal.png"
     ],
     "d2422f23943125b397078377026172d36ccfd5a657057ffc3803be4a9e983307": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/glTF/Birb.gltf"
@@ -7406,14 +8240,26 @@
     "d2830f63d0487f0d67db64ee0b1c94e718bf4bdbb89285d336b3d57ae3e12a1d": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Crosswalk.bin"
     ],
+    "d296d0a30059e8162ec1be410a305224a3fc47600eca992281cb038347f4d953": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/DeadTree_7.fbx"
+    ],
     "d2ac58b68c947e660c2277c81489532129a377249c1f43b632b5abbc110f6e74": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/Renders/10_Beehive.png"
+    ],
+    "d2b2b865140057de8617fb823205b4433ee58258a92d63751f48d5e1e566ab29": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Flower_2.mtl"
+    ],
+    "d2b4247dc1a977e45aa0ae5ea3f7aeb6de3d22165893d97be84e2f7f0845cc5a": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/PineTree_4.blend"
     ],
     "d2beabf2bd0313e32c68dcdbb80dca371a6e994fabf96efa97128bf9f14fa57b": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Base Characters/Godot - UE/T_Superhero_Female_Roughness.png"
     ],
     "d2bf9bd8bb88068c79ec6c2bcb0915b0dfc94341f02d9612a4d97da9583e75b3": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Door_Flat.gltf"
+    ],
+    "d2d173e72b57b06663961bfabf7f2e1642219630d9aeb32bea891fdd16577c32": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/BirchTree_1.fbx"
     ],
     "d2d37e85f2a1ee2cf54176db81fb5f51c7c0bb2f60c762ba032405afa2b8be95": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Cornice_Trim_90Angle_R.bin"
@@ -7455,6 +8301,9 @@
     "d3e80aa99e89533fe2af979a45be9004684926176bbeb79860c45cc574cb9506": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Trim_FirstFloor_Window_001.gltf"
     ],
+    "d3edd50b4541eb9513a75f614b371b5458a62bfd8a703b200b0ad4bfd1ab4731": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/DeadTree_3.obj"
+    ],
     "d41915cffe9dbbde1ae88be381eb9c60f7caa2274511436cc78fe4de627468ab": [
       "Stylized_Nature_MegaKit_Standard/glTF/Fern_1.gltf"
     ],
@@ -7494,6 +8343,9 @@
     "d51419c4e483b7aa2a35fcf5b9b76635d11f9af60e5bb3b4dcfd97ba7e777023": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Stairs_Rails_Metal_Straight_2.bin"
     ],
+    "d53708ee35e553ffe8f885ce674febc8a1537d68364b788779bf33506f81bb4c": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Rock_3.fbx"
+    ],
     "d548e707fa34a558f88f477fa98f7b4ad3afbd4ceb7ab954506be694edf0f2ba": [
       "Stylized_Nature_MegaKit_Standard/Textures/Leaves_TwistedTree.png"
     ],
@@ -7521,6 +8373,9 @@
     "d63f9bc78522c3ce9524af8784dcaf46038e1d078d9954e51d3f00662a53bcc6": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_DoubleYellow_Straight.gltf"
     ],
+    "d6597e2342c1ed8f40e70339bc2e7849d85f19b98f7817d6d9747cbe6d171e32": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Flower_5_Clump.blend"
+    ],
     "d67447bc241f443409811bf41500892d0c3c6b11d315277d164bcb2040de332a": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/MushroomKing.mtl"
     ],
@@ -7538,6 +8393,9 @@
     ],
     "d6cb906fc7ca61bc405d3b1b6d19ef71521755b6e2d206050e30f2a6c9882f81": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/Blends/Ninja.blend"
+    ],
+    "d6ce6ec442312466dc5aaf38da4abf55922c4d2d080c4da39ca49a9dd42bd7a9": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/MapleTree_2.blend"
     ],
     "d6d686673647f6ab827c412d92f1284acb42081b989e0c35e2a32bb1937f604c": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Curve_4LaneShort_DoubleYellow.bin"
@@ -7569,8 +8427,14 @@
     "d7aed09650f98c6fd64e550708803131c499d8a07529d5a9f244f2f1e0f8369f": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Roof_SlateCornice_Window_1.fbx"
     ],
+    "d7be49e3a79f2d6e94ae25a3f838010f61858cfc10cd872ad8f7b50d28a0a7ba": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/BirchTree_3.blend"
+    ],
     "d7c57a4ad6444f9c845ecdc13782a7430fcb377594a00f719cd2d37b9434b6de": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/glTF/Dino.gltf"
+    ],
+    "d7d4a658c39db6fd5ca8b455a58e225365ac1f121ed2beef685d5c011c95cc8b": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Flower_2_Clump.fbx"
     ],
     "d7eb20ffdcdbc2af368bcd2f8fd6d9ecfeb8cc836a23fe87734edf2a60b2ee6c": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_Side_Plaster_Short_R.gltf"
@@ -7599,6 +8463,9 @@
     "d875b268f63ddf884257a6f7c7a8c20b48f3aafa30363755a6115963b1a17349": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/FBX (Unity)/Modular Parts/Male_Peasant_Body.fbx"
     ],
+    "d880531671d3e87707fdec6c8eb7a80fc455ec7554410643dc901109337fda94": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Plant_2.blend"
+    ],
     "d88fa064e1c11fadf5c6a1cf15bc3e81a54174e12cc79285de9ec5bbe1f2cb88": [
       "Stylized_Nature_MegaKit_Standard/glTF/RockPath_Round_Wide.bin"
     ],
@@ -7620,6 +8487,9 @@
     "d901fdb0580eaca6fe08cffd355a7987ecd23fa8ea34a7d70cc753fc0736fcfb": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Decal_ArrowStraight.fbx"
     ],
+    "d90bf95d691ab5dbc4c39780ad3da4946c57222dc93c6818ab530ec1cf1f9ab2": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Flower_2.blend"
+    ],
     "d927e96b7646a4faaa474ffe891ff346bd4aecae6a5209cfd2dbd215617f16ac": [
       "Characters_-_Fantasy_Races_Kit_Standard/Characters - Fantasy Races Kit[Standard]/Textures/Variations/T_Orc_Male_BaseColor_2.png"
     ],
@@ -7638,8 +8508,14 @@
     "d99605c254a614384efe607f21854d6ed2d9810b6feb8dc5f3b2cb7138ecd0f6": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Corner_ExteriorWide_Brick.mtl"
     ],
+    "d9993636ddbc682bd945a3fa701514ed74516ad2d0dda008a72b351bd9308887": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/NormalTree_1.fbx"
+    ],
     "d9b380153cbac7850ab3c65c95e831164873f1f7ff696cf8d20a9532c8a45e0f": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/glTF (Godot-Unreal)/Modular Parts/Male_Peasant_Body.bin"
+    ],
+    "d9cf3e4b9d72e7af9d39e49a9dc782665d5e59c4378aa8417b57b4978ea4e1cc": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Petals_3.mtl"
     ],
     "d9d3b6955780b47c2ef34039285eba7b04f65fe3a2490a1d3f6c30640298403a": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Window_Thin_Round1.fbx"
@@ -7692,6 +8568,9 @@
     "da94f919801b128ec422042b8356fa4cbb4e7301af3715eac5ced0cf78e1518e": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/FBX/Armabee.fbx"
     ],
+    "daa5ab88ec334e2f0ff0d85f774126858a7ec23e1cf524eb1a901d14b0441f1f": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/BirchTree_4.bin"
+    ],
     "daaa452abe8762c3bee7b1b30066c76d62077873c72cbf826de1a0f575ac3cb0": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/glTF (Godot-Unreal)/Modular Parts/Male_Peasant_Body.gltf"
     ],
@@ -7718,6 +8597,9 @@
     ],
     "db324dd13443d48b736fe4dba5e24090f4b476dd8d9ee53cf7c6718f00c47e1a": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/dagger.gltf"
+    ],
+    "db3d5c17f4690e0284c1b5e2a65fbb808ac11629a78dc14679fc6c8e768fc552": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Flower_1.blend"
     ],
     "db49354fd6878f6d99756cb8ee1ee1b91f75795e9359274221e3bdefdb8b7438": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_Curve_4Lane_Short_Curb.gltf"
@@ -7785,11 +8667,17 @@
     "dccd81248589fa71810381d54ca105d0ed8851dee6eefddb3d4973959e0990a5": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Big/OBJ/Bunny.mtl"
     ],
+    "dcda0e989e2d0f6325e2fb994589d6be9e71191dd3f888b15d22720d5527fe0f": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/PineTree_Bark.png"
+    ],
     "dd052a109d5a003fa7ebe4641c31e89a5189ad8d606ee8fc969d05e2d99dab38": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_round.gltf"
     ],
     "dd101c597b749a82dccb7567c3a3aafb561b95d35e2cc46f39bd6ed9e4177d7d": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx(unity)/shield_round_color.fbx"
+    ],
+    "dd43342dfa95066a6d33ee15d2b86c93d29d5a2958e13ba18501bf9d2c8fcf36": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/PalmTree_5.mtl"
     ],
     "dd5680b46166c70ad3c0ed6d01484092ce629e355996ea40c9e95c1f56ee3b01": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Rock_Medium_1.mtl"
@@ -7806,6 +8694,9 @@
     "dd9ee535d8108251ba3987eda679da1707b4d691da397b0cc4b0e564a02743fd": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_badge_color.fbx"
     ],
+    "dda48376e5116bdd7b01b7619590935a9e3011417db8af4804ab3d1402dba476": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Rock_2.blend"
+    ],
     "ddcc2dc4e18f6a6b850978ec993de901d62047e3c67550f00d0b585301febaac": [
       "kenney_animated-characters-protagonists/Models/GLB format/character-medium.glb"
     ],
@@ -7821,11 +8712,17 @@
     "ddf7696f72efeb18b4bfd8a3e86c36abd3e4d1f654ceb6bb54fda39cd4239a42": [
       "Stylized_Nature_MegaKit_Standard/FBX/CommonTree_5.fbx"
     ],
+    "de31938adb712092561d2565cb4c01b48e5e36a8a05ddfea1009faf2fd8c224e": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/MapleTree_4.obj"
+    ],
     "de3b8400fd6894acfa862f6781d0827148aae92a494a4f99c055b48311b185db": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Roof_RoundTiles_6x14.gltf"
     ],
     "de41ecec647520ff78457c2323d3a92c8f014274d3d9a1e5ce0c32e01cb42a83": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Stair_Interior_Rails.obj"
+    ],
+    "de5e1ebcd3871a45535558a354b4cde24d2242f5553dac4fba4497dfaf606e77": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/PalmTree_3.mtl"
     ],
     "de615f1d5bd01a6562a91d0f41960e50c4e35712388b38af4e549832b0677e0c": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/gltf/shield_spikes.bin"
@@ -7850,6 +8747,9 @@
     ],
     "ded4f3a0aab515b6ec6b0e779c98db2cc657ba693458dbba8dc62e74cde1b873": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Window_CurvedDouble.bin"
+    ],
+    "dee507fbfdd27512133c105ac99fba3c9db8109fafa55043b628bd8c9c2870ad": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Petals_2.mtl"
     ],
     "df03af23ec22e9890fa8f87bfaa297a973e234457c78d84bd6095a367cd4b812": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/DoorFrame_Round_WoodDark.obj"
@@ -7903,8 +8803,14 @@
     "e0afca21476ba0e8805fa7030958fc3d9874a198ea789b1bf083f692ab799463": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Mushroom_Common.mtl"
     ],
+    "e0c696933d89efeab246ba1ec6166c196f083d0d730c1c64dc586dc454636147": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/NormalTree_3.mtl"
+    ],
     "e0dc086cfc9c20eff1449461146c070b061fa8126056e7a79f900214bfe598ae": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Origin at 0/FBX (Unity)/Hair_Buns.fbx"
+    ],
+    "e0edf4f4b4d6a845a544b73580fb36bdde01e419ebafc62c0494aee47385e301": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Bush_Small.obj"
     ],
     "e0eebe279327c2c582f605a9b915ff6ec4c6f2c6c76e3a294cb70dbe715440ba": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Stairs_Exterior_NoFirstStep.obj"
@@ -7966,6 +8872,9 @@
     "e215753b0a052a9e168b2ff5274739ab3589ab83e20de302f1ff9deec9270f1c": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/WindowShutters_Wide_Flat_Closed.bin"
     ],
+    "e22a2bd168f05e9b949ee49b4ad56b312c065516d2c86e8cb8367b49bf27c3a7": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/NormalTree_1.blend"
+    ],
     "e23f9c38b5f8caa4b95f30e0007064743ea9e02fc69ee8686d1cd9d497963c92": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Stair_Interior_Solid.fbx"
     ],
@@ -8014,8 +8923,14 @@
     "e2f541ed4594f426ef9c53d5f0a8b9b2934c2f3f943fc08b4912a8ee44adb1c0": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Street_Asphalt_Curve_2Lane.fbx"
     ],
+    "e30ee9c7561742523340d5657056f8392bc0f944da5145f0af7690cd1d2e6a11": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/BirchTree_Bark_Normal.png"
+    ],
     "e331f36554dfe989afbedf21a0a6b21bf5b031dafb9b75945e188bbe0ede5466": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Corner_Interior_Big.fbx"
+    ],
+    "e335f2ab60efcc30a02ce876582985426b45877ce390e6eec7460ddbfa2513ed": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/DeadTree_1.gltf"
     ],
     "e35adb03ed6f146fb549e6da9ddf0e9527c275ee2bd6b4b45fc209a94731f386": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/spellbook_closed.mtl"
@@ -8028,6 +8943,9 @@
     ],
     "e3e27fed8797b828b3bc74640c0e02bb544b314670e0ff06c87c5de714fdbcdf": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/HoleCover_90Half.bin"
+    ],
+    "e3eae3684c13e67a3be481ab94a9cdfa78ba72e8fc69e96ed83ee2cb44975002": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Rock_5.mtl"
     ],
     "e3eae7217cdc22382e0e0c060156001eed7d03c842d0d7262e411f7d4a2bab6d": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_Plaster_Corner.gltf"
@@ -8080,6 +8998,9 @@
     "e4de917d2506bff4b17d44380a136336cf16e5ea828edfdb8981f4f27e30a86a": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_Concrete_Normal.png"
     ],
+    "e4edfe7fdeb03dc6f3398e1778653e6d156b75935bd57357ab3ff4182bd48144": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/Grass_Small.fbx"
+    ],
     "e4f22e499d490173b248f1a4f2802c1cec9b0b83fed0dadbf6b2026e3bc4a065": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Roof_Wooden_2x1_Center_Mirror.fbx"
     ],
@@ -8128,6 +9049,9 @@
     "e635461fc8dace85ec67a7f7941e949a7c3f108b51ae4d2da1557e6e01749df8": [
       "kenney_animated-characters-protagonists/Animations/FBX format/run.fbx"
     ],
+    "e63ea4fa260322b0bedb57dfe69422f856cb99d87b47ca19ad8f891fbaf9db49": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/DeadTree_1.fbx"
+    ],
     "e6502296fb3e77aa8a0611b4d920cb8128f96676e46f39c7b1b367e280c95084": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/DoorFrame_Wooden.bin"
     ],
@@ -8142,6 +9066,9 @@
     ],
     "e6eb69e0da150e3f39f2f49209d74b0d47d8c4381b8e09352e6af904dca281f7": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Roof_RoundTiles_6x6.fbx"
+    ],
+    "e6eb78beb8c6fcb3c60c84f0e1c341e1eda758c8e7ba10fedb08cf80a0e5d05c": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Petals_1.obj"
     ],
     "e6f45c9f58b4fd17c7e646a4f29654b5f702835dbf56c1303fd2f621b79126dd": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/2_TrenchcoatMushrooms.fbx"
@@ -8185,8 +9112,14 @@
     "e795de38c8771076907e01a84863e52823fde5bc7fd0d8e53f1462c0695c94ef": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Inset_Window.bin"
     ],
+    "e7ae6d425739fc0a796e55153c42e6318633dcbb59530fed07d236379ec1b5d9": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/DeadTree_7.blend"
+    ],
     "e7c3692c8b2d2d47fde03dbe073bae554466cff1fad071bc567d47b57f2b7411": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Female_Ranger_Body_Belts.fbx"
+    ],
+    "e7c6c66238c39c177f7960d983419841fc5a69796c8d8fb57592952bb2d3f758": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Rock_3.blend"
     ],
     "e7d6ce7e0b08e43c387ab814ef1c7db6464e80f3f5eeabba224862445cd3910c": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/FBX/Ghost.fbx"
@@ -8236,6 +9169,9 @@
     "e92a19398d6dbaa4b94603764004e5c24d6aee39ec500bb920e264ca7e3ef81f": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Brick_Window_Trim_Single.fbx"
     ],
+    "e92f291c614e011c2aae4f7ab3b11d7b06b399c5aed2f28f4b0894a1006e6a5d": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Petals_4.mtl"
+    ],
     "e965592becce945b4791e7ff949b27c2f920e34e72782cd41b40b7e357c6d575": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Flower_3_Group.mtl"
     ],
@@ -8244,6 +9180,9 @@
     ],
     "e96726f352e599ba2ea69aaeee99282a35cf4eef3ea6947a8ece910c74fac1fa": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Entrance_Concrete_2x2.fbx"
+    ],
+    "e96a33c6481b95179d6a382a4cfa3020bbda6532659d250da45967e1535f45d1": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Flower_1.mtl"
     ],
     "e971c8d8826a45ab921e6545c95a134e6c326925cdfe5fb9c3dd4f47d5ca4a3c": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_Column_TrimBricks.fbx"
@@ -8254,11 +9193,17 @@
     "e976a9a697ef479f4d9490d93e2747661360013af6c9495fc8e878c7f0fba2cf": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_90Angle_R.gltf"
     ],
+    "e988b3db822dada94d86de5fe3b0376ab58f222f33ceceeb20c98e4ed33feee6": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/MapleTree_3.gltf"
+    ],
     "e9bbf4408c8bc8fc39ed43988cbf2a369a4cccc5a827141d55d37f24613fe13d": [
       "Stylized_Nature_MegaKit_Standard/Preview_1.jpg"
     ],
     "e9bf118b08be2f1f90f238452945d4a1c06ae54a90a266cfeeee2123b6dbea81": [
       "Stylized_Nature_MegaKit_Standard/OBJ/RockPath_Round_Thin.mtl"
+    ],
+    "e9c20c2344d92b9014685a7bbe716ab2a61a2da4a242aef857e81fd006ceaa2e": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Flower_1_Clump.mtl"
     ],
     "e9dcc8f8ce517c60648201d3e4bf8768b5152d3dc6906ffbea03cbdedbe8bf03": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_RoundTiles_6x10.obj"
@@ -8287,11 +9232,20 @@
     "ea85bfc02c4c807265a85f7ab50656f7eaa19f6567301d362d78c1d06da161ab": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/T_RedBrick_BaseColor.png"
     ],
+    "eab7ea6d1d6ae1a5d104298aa6d95c595ee93945ff35b51ce937020e9df44ac6": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Bush_Large_Flowers.blend"
+    ],
     "eabd16863b458c30ef5a9a013fa5874f11a0b9cc3fae9018c4e3f6b2841c9e0a": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Straight_R.bin"
     ],
     "eac0102fd2cf3722f917a12e122eb95b8ef353b9721d7844d67e68eb0097535b": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Roof_Front_Brick6_Half_R.fbx"
+    ],
+    "eb0100605fc4fece7080749fcabc70903617bf44d7afe7cb4fd33e5c3d5aaf9c": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/DeadTree_3.bin"
+    ],
+    "eb0f693c6577b2b54478122955a78eb44af85115210afc981733dedcb54ff40d": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/PalmTree_5.blend"
     ],
     "eb13071b8c46f9ef5322a671f0710e7feabd80c164d2d3c0e9ea3e748aeb48a8": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Overhang_Side_UnevenBrick_Long_L.bin"
@@ -8304,6 +9258,12 @@
     ],
     "eba4d61452d5a719d5501416edd64ce6ee51c8f8785d20da715edb7e3fdc8bbd": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Wall_UnevenBrick_Window_Wide_Round.fbx"
+    ],
+    "ebb3d8aeef69735f0430d61919b1daf10f7420a49b96b34a546fe5c7e415d11a": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/BirchTree_3.fbx"
+    ],
+    "ebb83ec1814578c7f78a2044d10457d024151c1c74622de8051217744ae7b769": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/DeadTree_8.obj"
     ],
     "ebcc2a51a754ce9db0ee5f16b663ebae44a202b51dd4b71e0c4643006607de5f": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Prop_Vine2.obj"
@@ -8335,11 +9295,17 @@
     "ec478dab1c6421a4aefec4e8e1a684f7bd38bc1c031ef7ccc90d8c7faa2b6b20": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_Plaster_Long_L.obj"
     ],
+    "ec52c8da0491b743def8adf2ec95fd7bde699fbc8195615e971988afe605a172": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/DeadTree_6.mtl"
+    ],
     "ec67abe10791071f6272bf7bdd55c110a8f2196d9f609ae9e4b0198c391667fe": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/8_LightningWizard.fbx"
     ],
     "ec6fd5004514cb0515a7dc1065f474644d31698861597b32e1745945ffec71de": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/License_Standard.txt"
+    ],
+    "ec86047cef5b4a0d0c3436f2636e5cafc23f66531a4dedde60dc0df03af3d9cb": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Flower_2_Clump.mtl"
     ],
     "ec897834c92171b7bbb9e02a3d775c819731b29733123de9f7a4f16fe2d01b84": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Prop_WoodenFence_Extension1.fbx"
@@ -8368,6 +9334,9 @@
     "ecd7c81959f3985d6254458a440daaaa18a8bfbb1dbe111c68a04a72374d54db": [
       "Universal_Base_Characters_Standard/Universal Base Characters[Standard]/Hairstyles/Rigged to Head Bone/glTF (Godot -Unreal)/Hair_SimpleParted.bin"
     ],
+    "eceef9a725cceccd90e5343b742722cc19fbeb65ae6f0dfbba2aa916886439af": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Flower_1_Clump.obj"
+    ],
     "ecfbe3e9ae586ec5139bd64bb48a6f603e71f3fa7cd1dbf05ae6de8c62b3ecdd": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Prop_Chimney.fbx"
     ],
@@ -8389,6 +9358,9 @@
     "ed41b8a3e4a49d0eb9522e52d3055a85e7c051607c6f1092aeb4242e0c87c77b": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/glTF/Squidle.gltf"
     ],
+    "ed4bb95a0b6de81e31630cb1cc139898bde777cb3604588976a01b847f8a63cd": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/PalmTree_5.fbx"
+    ],
     "ed6ca1d71cf97686eadf3631cab2e9f6bb54d80e42b0a0fbd7f0a12419837775": [
       "Bestiary_-_Dungeon_Monsters_Kit_Standard/Bestiary - Dungeon Monsters Kit[Standard]/Textures/Unreal Normals/T_Imp_Normal_Unreal.png"
     ],
@@ -8403,6 +9375,9 @@
     ],
     "ededbd53ac89896192137185a50d1d4b9812668a8918f8e7cd9689dec9a83a8e": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Prop_Vine1.fbx"
+    ],
+    "ee07cde133dc9163279170c72d1713708e6433eeb60dd1cc23b18f4ebb690eb7": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Grass_Large.bin"
     ],
     "ee0895c90b9869c7794274c75adb6944c74e1d15e1a13f6e6855fb92e11ae85f": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Female_Peasant_Body.fbx"
@@ -8446,6 +9421,9 @@
     "ef540db1d55ace3f0f02d6bc267afb53e7d4215bff9ddf75eb523e0d0872bd32": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Brick_Window_Trim_Single.bin"
     ],
+    "ef60645e171f0fb9a444746b468e0d59bed8da596acd689eb5f1f522830791c7": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/DeadTree_10.blend"
+    ],
     "ef7be35c9cff259ce6aacee8dde65298e3564b2826bee6f7a4393d731556fa6a": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Roof_RoundTiles_8x8.fbx"
     ],
@@ -8469,6 +9447,9 @@
     ],
     "f0322a02bbb6af236ac818a9ead0093f085ec76b7fe22f71b1f4ea7b0c10af94": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_Dormer_RoundTile.mtl"
+    ],
+    "f062d4dcd2448a30753e74c3e3a3bda8ea4f3940e61969002fadfc47fd809832": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Bush_Large_Flowers.obj"
     ],
     "f0676d282e7f5a927701699b48a6f561185628aa1227fe7161b5e3854da1cbd0": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/crossbow_1handed.fbx"
@@ -8506,6 +9487,9 @@
     "f142f1c0fee43d0b1a635928469289dff2abeaaa2c3daf95dd7b74a8044b244e": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Legacy/Exports/FBX (Unity)/Outfits/Male_Ranger.fbx"
     ],
+    "f152f123cf523646ef8ccff66407890ad8ef259d1994dd4c42d2122287dadc7f": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Grass_Large_Extruded.gltf"
+    ],
     "f15b477dc597969ea0691fc75002861e8045e7ce22abdc37b29b1ef26ed1e1a3": [
       "Downtown_City_MegaKit_Standard/Preview_2.jpg"
     ],
@@ -8539,6 +9523,9 @@
     "f264e6f4aeeb222643da259e1395e30531da3aa4295352a7f7241c5c7cace0ed": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/OBJ/26_BloodRing.mtl"
     ],
+    "f269dfde65de58dda359dbdf62d4208e49321e9b5ed227ef639d703df069b2ec": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Flower_3_Clump.obj"
+    ],
     "f270d908581df06e40add9ae094caab02193a24f29d477fd4912c384e72d9763": [
       "Vuena_CC0_Monsters_Owl_GLB/animals/animal_owl.glb"
     ],
@@ -8553,6 +9540,9 @@
     ],
     "f2896dbea0bfba2b9ec34ea68a60cf322bb8a791232bc4ee6453a9ba90c20098": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/mug_full.obj"
+    ],
+    "f29acc4d99645270b339cd87e9e1c637d50822ca8553c9318217e97523cf4a6b": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/MapleTree_1.obj"
     ],
     "f2ad540bdcb2e7f254ff20d1a9488681601918fec12a41490c396b0cffbf5957": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/glTF/5_Steal.bin"
@@ -8608,8 +9598,14 @@
     "f3ef1b10390061bdcc73902e89f41350401945fe32e3a0336bb65f58c889cc3b": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Street_4Lane.bin"
     ],
+    "f3f6ccc88b0b17ec8aab8e4aafbfab40cac4cc02be7c13b3892ff7f74df9e9b2": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Plant_1.mtl"
+    ],
     "f40d52878a0166b6b971bb8c8c4fa62c80808fa0c91d930786b206e67b40da81": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Grass_Common_Tall.obj"
+    ],
+    "f417b395872a417e957b7ec73d17d1cc163bf5a057da34f58b2c6c6faa733682": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Bush_Flowers.mtl"
     ],
     "f42457e1d39744f1ccfe7e1459052e2acbb74f076baaad9f62059d53b661d3b4": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Door_1.gltf"
@@ -8644,6 +9640,9 @@
     "f5326422d3ade7268a41a9df5a4600d715043907c8ba6aab532bb4940af5158d": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Balcony_Simple_Corner.fbx"
     ],
+    "f53559c4fea06837b9cb60208e2830c14071914f51ade757bb7d7bc68de19b44": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/PineTree_3.mtl"
+    ],
     "f5482392d66717bed88ed20b5b3228059232d1e9c35b5e4e723ca7e23bed4d6a": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/HoleCover_Straight.obj"
     ],
@@ -8653,6 +9652,9 @@
     "f58deba91c67f26671388d837f24d1e8edbaf9a5a3a0d8f100e329dd063c8b00": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/obj/shield_badge_color.obj"
     ],
+    "f59305154d4ce4ee5f52e56399e7bd92fa46e4cd15ad7bf114aa6ae14b8b3388": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/BirchTree_2.blend"
+    ],
     "f5a23342bc34759f5d86e0a4e08535b4537c340c62e8e1c4c537d08a1cb4fdcb": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Door_2_Flat.fbx"
     ],
@@ -8661,6 +9663,9 @@
     ],
     "f5e9ba0774ba654b39dbae42b9c3fae5deeaed8610c6208fdd566b39ad8d3a10": [
       "Stylized_Nature_MegaKit_Standard/OBJ/RockPath_Square_Small_2.obj"
+    ],
+    "f5f686fae61007e4143739a0239e90bca49178cb7864cdb8de9eebba969f0c43": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Rock_5.blend"
     ],
     "f5f84aece9e708925a087940b53144a06c688c5fe7e82c6cd55e5aa971fb87bc": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/FBX (Unity)/Modular Parts/Female_Peasant_Arms.fbx"
@@ -8695,8 +9700,17 @@
     "f6fbcaac922b33f0a08f5f2cdacd4b821cb9f15b9da7e8baf68ab65a75123021": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Prop_Brick1.fbx"
     ],
+    "f70ab8409bd155b485009ad9444c73bc440a6187e1637ca35b28888cbadae785": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Grass_Large.gltf"
+    ],
+    "f72172f4be5ad30f04ff4c30b81c0c73465f7a3ce0625545bd06084508ea6f92": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/NormalTree_4.obj"
+    ],
     "f72df90a46560ad5e731468bbc4a8f085d99ee168142411500d90ebc245c137d": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Overhang_Side_UnevenBrick_Long_R.obj"
+    ],
+    "f72e286b236c57c5327e33b993d2400791f08003f3845c768aaf0fba822c6263": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/MapleTree_2.gltf"
     ],
     "f74a50d5be9128ddced386374e82ff69ae038b1cc7ac45ae75551f50b819dc5b": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Modular Parts/Male_Ranger_Legs.gltf"
@@ -8716,6 +9730,9 @@
     "f787104e34d233492be866a8f8ee2b0309307e4113779633b80bd81546e8f388": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_TopTrim_90Angle_L.fbx"
     ],
+    "f796f02e47bc5afddd17dc2385bbef53a352628ceb348deb1188ef04fe5deff9": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/BirchTree_Bark.jpg"
+    ],
     "f7a7f876333901f30259a7c984696fcf075ba93c49ab49b43966e1b5b677d3dd": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/OBJ/PinkBlob.mtl"
     ],
@@ -8730,6 +9747,9 @@
     ],
     "f7f2a99e5ab3e6e0d18ad2bda0f4e8ceeb6a254eb366c402331c45f5b8b07234": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_RoundTiles_6x8.obj"
+    ],
+    "f7f96e8013f3ea80c731343fcfea0ab4d53ecdfab2a89fba0503d7f13d658867": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/BirchTree_4.fbx"
     ],
     "f81096f5308845bfa39752b194e220c3f32a681c79678842d72684e2290dfa00": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unreal Engine)/Brick_Plain_1.fbx"
@@ -8782,6 +9802,9 @@
     "f93f82f7e69aa0bf1900f8ab3f252390f091b771f0b84a345c5fefb0f0155cd3": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/Textures/T_RockTrim_Normal.png"
     ],
+    "f9629a3b6f9809358a6cd52bcd5e7ae9abfb5fe83f343266396caaafb8b77d75": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/MapleTree_4.blend"
+    ],
     "f9c352f72f515920d889caea123d6ff5aa7c484c3169a42ade689415a469e567": [
       "Modular_Character_Outfits_-_Fantasy_Standard/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Outfits/Female_Peasant.bin"
     ],
@@ -8826,14 +9849,26 @@
     "fac3955c3b2d3809480430282c3ed9a1bd94240a079d5671383de0313593735d": [
       "Stylized_Nature_MegaKit_Standard/OBJ/Pebble_Round_2.obj"
     ],
+    "facde747020acfefdc84d176dd4037282895d200a66fc20b0d9baca470f310f1": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/Grass.png"
+    ],
     "fad1c4d98e88b21a139fadd74e96c370f1c8ece8d1ae8c4b3bec80d1d7163c29": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Flying/glTF/Goleling.gltf"
+    ],
+    "fad6f6fb060b3c515b963a3b66bd3c006d0d781a6c4d1bd72c580c57a2864d37": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Bush_Small_Flowers.bin"
     ],
     "fadfe8e5e6cd4b12e1444bf2643ace00833d8a49b91ca6b689045d200e944615": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/shield_round_barbarian.fbx"
     ],
     "fae75d689095ad7f9c728adecf89ee3cc0094da3b34fd55f832cbfaf080ab627": [
       "kenney_animated-characters-protagonists/Animations/FBX format/shoot.fbx"
+    ],
+    "fae9aa2f956408c32ff82a14984e60b579c6ca2c81ec288e68cdbc2d3b1c59e6": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/DeadTree_4.obj"
+    ],
+    "faea1a37a9927e3cd16d43b734a64fb80c2f49e26d0da536aa66d2b80322c21a": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Grass_Large_Extruded.blend"
     ],
     "faf9c4b55596b8e7f9b0fdde4edd77eb0fd2be2890cf82dcad128f38e4bad370": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/Floor_UnevenBrick.fbx"
@@ -8856,6 +9891,9 @@
     "fb7061f2bf9fe850870b056431f8f66cd8fdeb443c90695c5efbcf1fe6876d53": [
       "Stylized_Nature_MegaKit_Standard/glTF/CommonTree_5.gltf"
     ],
+    "fb759a41c99dda8e64ee2e3b91c38a446dd551734287fa20d5545fb7a6da144a": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Blends/Bush_Small.blend"
+    ],
     "fb7e93f04dc266887bfdcc9d7e74a7b9faa6e1ad8c07c9e3efe9cda2ff79d458": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Decal_Bikelane.bin"
     ],
@@ -8871,11 +9909,17 @@
     "fb9b770f25b45dc0a22e247716149c0621547a499ad0eb9e6d7eb89d04c7364b": [
       "Downtown_City_MegaKit_Standard/Exports/FBX (Unity)/Metal_FullWindow.fbx"
     ],
+    "fb9d4452bb0fbccbf20894deb346759f9316d25fd0ab483508143eae6f4d05af": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/NormalTree_3.fbx"
+    ],
     "fbb918342d3189848a357818465cf2f8abb74e8246d763a4341cffcc4fdcec5d": [
       "KayKit_Adventurers_2.0_FREE/KayKit_Adventurers_2.0_FREE/Assets/fbx/axe_1handed.fbx"
     ],
     "fbc4451caf8f83c6a31df51dfce89220370b92d4a47482289d9bc7db0b6419f1": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/DoorFrame_Round_Brick.bin"
+    ],
+    "fc0a06fc7de80707a9f757a20022c1f5b100ac51ba9d02fb45e3c8f4e706980c": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/Bush_Flowers.obj"
     ],
     "fc2e8406c3ad8515dd7a316ec653d7164965c5e814ce0384007ad4975a79686a": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/glTF/Wall_Plaster_Straight_L.gltf"
@@ -8888,6 +9932,9 @@
     ],
     "fc756c7bc3d9b26994c69db7bcd608448260d4449b7760a14d56086621e8aeaa": [
       "Stylized_Nature_MegaKit_Standard/OBJ/TwistedTree_1.obj"
+    ],
+    "fc78529fdffda6eb4d15429abc7fcc1d24cb71d152139de38df22d47b01359f4": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/OBJ/PineTree_2.obj"
     ],
     "fc7c094736755d6fb2e7a4150436df02848c237fbeb5660b3f474d07352ae706": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/FBX/WindowShutters_Wide_Flat_Closed.fbx"
@@ -8910,6 +9957,9 @@
     "fce1c6ec64dacc5887c98dd6ced4b08737381c14927717ce7a49403d0d23a86e": [
       "Stylized_Nature_MegaKit_Standard/FBX/CommonTree_3.fbx"
     ],
+    "fcf2815231a6bf68c454319663b950eea60fb30f7331e56be8767bd08dda3842": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/FBX/PineTree_5.fbx"
+    ],
     "fd018343a93b8d625a5882245454957427463cc514434163bb655bdf2d7b4bd3": [
       "3D_Card_Kit_-_Fantasy__Standard/3D Card Kit - Fantasy [Standard]/FBX/6_King.fbx"
     ],
@@ -8926,8 +9976,14 @@
     "fd514b8fa2368443a257bbd0f60dfa2f188a701407ad4fdca325a2d08e7b6c2b": [
       "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/Blob/Blends/Mushnub.blend"
     ],
+    "fd7b6e6d2237e1cb2c729d38a1315c41c330dc30bb9e56f6fb5de0ed9bf38ad7": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Flower_1.bin"
+    ],
     "fd7d634c1bad3ac6a9820f2951e8a346c7f291db5ac5c230904fa608ffb0bdf7": [
       "Downtown_City_MegaKit_Standard/Exports/glTF (Godot)/Roof_Slate_InnerCorner.gltf"
+    ],
+    "fd7e4efb44e897403235c11271a77732b0f552a46060eec0084d36b3c41749ea": [
+      "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/glTF/Bush_Small.gltf"
     ],
     "fd98f30a7b497d25d07d37959ee47e312b6370bdb47873d4593f84faf392d48d": [
       "Medieval_Village_MegaKit_Standard/Medieval Village MegaKit[Standard]/OBJ/Roof_Tower_RoundTiles.mtl"

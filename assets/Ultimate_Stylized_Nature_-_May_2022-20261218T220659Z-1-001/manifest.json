@@ -656,7 +656,7 @@
   ],
   "totalOriginalFiles": 369,
   "totalOriginalBytes": 471142112,
-  "totalChunkFiles": 646,
+  "totalChunkFiles": 352,
   "files": [
     {
       "originalPath": "Ultimate Stylized Nature - May 2022/AllModels.blend",
@@ -2062,9 +2062,10 @@
       "sha256": "de990ef6fc68cffd7fd1ae342c4d0c823b541b8848d8f76bca5d3339f4de6f6e",
       "mimeType": "text/plain",
       "category": "data",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 150603052
+      "bundleOffset": 150603052,
+      "dupeOf": "Ultimate_Monsters-20261218T215905Z-1-001/Ultimate Monsters/License.txt"
     },
     {
       "originalPath": "Ultimate Stylized Nature - May 2022/OBJ/BirchTree_1.mtl",
@@ -3613,9 +3614,10 @@
       "sha256": "9f662296a285ca56b1ed56e952a198b93b466ae39ab7b6ee1c1ac1bd1c46242f",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 297341453
+      "bundleOffset": 297341453,
+      "dupeOf": "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/Bush_Leaves.png"
     },
     {
       "originalPath": "Ultimate Stylized Nature - May 2022/Textures/PalmTree_Leaves.png",
@@ -3822,9 +3824,10 @@
       "sha256": "e30ee9c7561742523340d5657056f8392bc0f944da5145f0af7690cd1d2e6a11",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 370108666
+      "bundleOffset": 370108666,
+      "dupeOf": "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/BirchTree_Bark_Normal.png"
     },
     {
       "originalPath": "Ultimate Stylized Nature - May 2022/glTF/BirchTree_Leaves.png",
@@ -3833,9 +3836,10 @@
       "sha256": "8b674a02017d987f8ec0448bd2a52ad788d1235f91b7f00499b4ca071f8e69fe",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 392830261
+      "bundleOffset": 392830261,
+      "dupeOf": "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/BirchTree_Leaves.png"
     },
     {
       "originalPath": "Ultimate Stylized Nature - May 2022/glTF/Bush.bin",
@@ -3932,9 +3936,10 @@
       "sha256": "9f662296a285ca56b1ed56e952a198b93b466ae39ab7b6ee1c1ac1bd1c46242f",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 393022187
+      "bundleOffset": 393022187,
+      "dupeOf": "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/Bush_Leaves.png"
     },
     {
       "originalPath": "Ultimate Stylized Nature - May 2022/glTF/Bush_Small.bin",
@@ -4361,9 +4366,10 @@
       "sha256": "23673fc87e55d8f7cbc699581a164cffec505376bd8b0b90b593dc387aa569fd",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 394112310
+      "bundleOffset": 394112310,
+      "dupeOf": "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/Flowers.png"
     },
     {
       "originalPath": "Ultimate Stylized Nature - May 2022/glTF/Grass.png",
@@ -4372,9 +4378,10 @@
       "sha256": "facde747020acfefdc84d176dd4037282895d200a66fc20b0d9baca470f310f1",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 394430331
+      "bundleOffset": 394430331,
+      "dupeOf": "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/Grass.png"
     },
     {
       "originalPath": "Ultimate Stylized Nature - May 2022/glTF/Grass_Large.bin",
@@ -4449,9 +4456,10 @@
       "sha256": "1440d34b8c8d2bcf15216bfe7c3c7840b64d8b289b1c2c588528001860f6a6a2",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 395205624
+      "bundleOffset": 395205624,
+      "dupeOf": "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/Leaves_BW.png"
     },
     {
       "originalPath": "Ultimate Stylized Nature - May 2022/glTF/MapleTree_1.bin",
@@ -4581,9 +4589,10 @@
       "sha256": "2e3d97d57838d6e8203f0fab2858bada8ad1e6d6f240c0e898f8e88c110f2f5d",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 396932453
+      "bundleOffset": 396932453,
+      "dupeOf": "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/MapleTree_Bark_Normal.png"
     },
     {
       "originalPath": "Ultimate Stylized Nature - May 2022/glTF/MapleTree_Leaves.png",
@@ -4592,9 +4601,10 @@
       "sha256": "915f0836e9889e28032662c7aa0d0eb9601ba999eda042c9a4e38690786d6c7b",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 418996581
+      "bundleOffset": 418996581,
+      "dupeOf": "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/MapleTree_Leaves.png"
     },
     {
       "originalPath": "Ultimate Stylized Nature - May 2022/glTF/MapleTree_Leaves_BW.png",
@@ -4603,9 +4613,10 @@
       "sha256": "6398f4fba1d7612526065f0be51d8c285f57cd3e6883bd4e464c9b7e6d1df15d",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 419208914
+      "bundleOffset": 419208914,
+      "dupeOf": "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/MapleTree_Leaves_BW.png"
     },
     {
       "originalPath": "Ultimate Stylized Nature - May 2022/glTF/NormalTree_Bark.jpg",
@@ -4625,9 +4636,10 @@
       "sha256": "8136a8d6dc18e6b055c7cb53cf42bc6bac41319e102289d8ba25ee5837fbc39b",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 419978271
+      "bundleOffset": 419978271,
+      "dupeOf": "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/NormalTree_Bark_Normal.png"
     },
     {
       "originalPath": "Ultimate Stylized Nature - May 2022/glTF/NormalTree_Leaves.png",
@@ -4636,9 +4648,10 @@
       "sha256": "9f662296a285ca56b1ed56e952a198b93b466ae39ab7b6ee1c1ac1bd1c46242f",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 439065911
+      "bundleOffset": 439065911,
+      "dupeOf": "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/Bush_Leaves.png"
     },
     {
       "originalPath": "Ultimate Stylized Nature - May 2022/glTF/PalmTree_Leaves.png",
@@ -4647,9 +4660,10 @@
       "sha256": "6702bdeb0d5496527a049145583c98c4fdaee9fc55ea5d33a3ca2a9014a0cc74",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 439140739
+      "bundleOffset": 439140739,
+      "dupeOf": "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/PalmTree_Leaves.png"
     },
     {
       "originalPath": "Ultimate Stylized Nature - May 2022/glTF/PalmTree_Trunk.jpg",
@@ -4669,9 +4683,10 @@
       "sha256": "3d93f46d0b12b0007ce9b6b396e2c582092f1e46747d951c0e3008e48d601c78",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 439869120
+      "bundleOffset": 439869120,
+      "dupeOf": "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/PalmTree_Trunk_Normal.png"
     },
     {
       "originalPath": "Ultimate Stylized Nature - May 2022/glTF/PineTree_Bark.jpg",
@@ -4691,9 +4706,10 @@
       "sha256": "d23c7bbce3f0052ade223d3195c24bc4e8d870b33a23c788c9bd87026fa2c79b",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 449074898
+      "bundleOffset": 449074898,
+      "dupeOf": "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/PineTree_Bark_Normal.png"
     },
     {
       "originalPath": "Ultimate Stylized Nature - May 2022/glTF/PineTree_Leaves.png",
@@ -4702,9 +4718,10 @@
       "sha256": "8d3e0b49043639089ec68a36058c5b2ceea3fadded773adf7d9acbd006c49e1c",
       "mimeType": "image/png",
       "category": "sprite",
-      "chunkCount": 1,
+      "chunkCount": 0,
       "chunkPaths": [],
-      "bundleOffset": 470012272
+      "bundleOffset": 470012272,
+      "dupeOf": "Ultimate_Stylized_Nature_-_May_2022-20261218T220659Z-1-001/Ultimate Stylized Nature - May 2022/Textures/PineTree_Leaves.png"
     },
     {
       "originalPath": "Ultimate Stylized Nature - May 2022/glTF/Rocks.jpg",
